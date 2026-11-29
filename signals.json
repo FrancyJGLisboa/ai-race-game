@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-11-29",
+          "title": "Sber lança o GigaChat 4, modelo de 708 bilhões de parâmetros com licença MIT - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHNsX2VyMTR4MmNHZUJ2TDViY2FPaE9HQXd3QTBXTTV2TU1uYUo5WVVZNkI4c1lkZWtaS2ZKdjVJYThPbGJQMXlyZEZVUVl3OUh5ODY5ak53LUpIaWtNQXo0X21mLXFMVWdzTmpaU0I5ZkQxVnctOFkwOGY4Z1A1dFBkNUY3TXppQ3BsS2pybGpQdXpLa2VsNWlUX0lWd1Y1VVE?oc=5"
+        },
+        {
           "date": "2026-11-26",
           "title": "DeepSeek V4.1 Flash 1017 Lidera: 70,1 Contra 69,9 do Kimi - shattered.io",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSS1iUzNMaFRvS2d4b3lwZW9TTEdLUnZpMUpXYWhiODRINU4xekRYTmptV1NEdTFGR3FMREs1NEQ1bXRJb3JvQVFhdTVkRFlleFdBR0E5SWxiRnp2c2ZwMjNleHlxNUhlOWlGcXg3TFpGYTNWOWtqbjMwdzZzbWFtVnpZdmtDa04zSWRRaVFiODk?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-11-19",
           "title": "Governo dos EUA avalia a obrigação de declarar o uso de IA chinesa - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc3dBN0lSaGtpX29QS0l1YUtvcXpYUzZLTjMweXJkMG9JWUVVTmk3c0l0aDJXVF92OFNoMF9oTU90VWNBMURJUzh0UElkYVJTcXMyWUxLNVJ3elY3TS0xdEdGMmpuYXFxMzByUVlzc1FmUEtzZXh3MW9OXzZVRGMtdzNXQlRwazRYelQzWVAyNGgxV1NTY3g1c0QxUXlfdFFk?oc=5"
-        },
-        {
-          "date": "2026-11-17",
-          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-11-29",
+          "title": "Ant Group lança o Ling-3.2-air, com 124 bilhões de parâmetros e licença MIT - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzExelNyZlUwVFJtcU5rSm0wQWk0NzRBMzV4MDVVNGx2R055cE9OT1NZTHQwQ0dYVjY2RXRTYk55eFE0aVVwd3d4bW5VdVNHOUlPLW93cThpS3FGakVPT0VfREZ2ZzNnTTFzakJBd3pWeG5Dd3FIVGY3eW5rX1RZZm80ZExoS0lUX2lZeQ?oc=5"
+        },
         {
           "date": "2026-11-27",
           "title": "Qwen 4: data de lançamento do Qwen4-Max (16 nov. 2026) - Fello AI",
@@ -160,11 +165,6 @@
           "date": "2026-11-18",
           "title": "Aion-1.0-Instruct-2.3B vs Qwen 3.8: Um componente do Windows encontra um cavalo de batalha de 27B - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PNnNRTGN6SlVWT1p5T3Y1aXJDeE9CQ2FZSm5Nem45OTZzcVRWblBFblAwVXkzb3NzTU1vOGlRTkltQTNqcVEtXzJqY3RNdTFBMk1mamZ1RUc2Ni1UVk9KdjI0TU9QVDNGUTZobTdGRkxfY3dDV3Jv?oc=5"
-        },
-        {
-          "date": "2026-11-16",
-          "title": "Sage-S2.1-Flash vs Qwen 3.8 Flash: 645 GB contra $0,15 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50eGRWMUU3UGxWTUJndUZIM0U0SWZxQWxWUkQyLVhYeEE0MjM3TWxzVDY1MWdPZU5IQ3gwTWU3bzd2a05rWUJENFNNYTJhU2h3WWxYQVZvZFUzTnNTMWtDdHdhTGdjZ3Y4Wl9FcU5zRnZ2Um9LUlE?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -332,6 +332,11 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQktQYnN3TUFDaGo1YTdqZ3JmQ1Z3X0x0U3ZsNndSU0pvaEY2WlZEUDdfMDUyNGRMbjFKeFg5YS1MLUxIa2lUZ3lUZVpUc2FwYktodUhPSW5sTHlBSGh5a3FxU1dveE4xbERRUEpGajdtMi0ydVhHejRyd0RPRWZZaHVsZ2UwckMwTU42c3dzVk1uaU5CTlpRLTM4ZGJWeVVGRmhFN0tHTy13bXJvRy1TeDFEVFJidjZMbm9IMmJlNA?oc=5"
         },
         {
+          "date": "2026-11-26",
+          "title": "Avanços da China e EUA na IA podem criar “abismo colossal” a nível mundial, diz ONU - Público",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmlGTDlseEM0UVpiNGtHTk1qU2ZaRHFPYWFmLUpHWmVpTjJYbC1hV05OZVJ0Y2JqdnBlWlppVTZFZDBhU0N4Y1J2dEpudFVYLS1JVGloLXpuaDJHQThaSFpJM0F3TFkxbFFvVzN1dG9sWWJlWHpwRHd2S0lXWTBPdE5hZXNaY2lPNG1iaGh2a0pYQTZUTjc5aVUyWENVOVY4UUVmaWFnYzdLaGpfbUhTRWh6ZmdxNVhROWVUZGFpLXBxdzlwR1FDdHRjQkROaGtnZEZnWEZFU2dCZHlDU2g3eWtJUVNtV2k0Mnc?oc=5"
+        },
+        {
           "date": "2026-11-19",
           "title": "Xi Jinping confirma apoio à IA de código aberto, mas o discurso é de julho - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVnZfRi1iMG1JbGlWVHdkM0dEMm8zam9TTjFaenlqaGlfYnkweFVRcWF1Z3JyeElMcVpCbU5JWExBNWdibFJpaWNJdllxd01EMTRqT1NIOGZibDNkYlVQY250M01qbnFhUUZKc0xJaTNYNmVzSFBYaFNwN1laMF9fMHpfa0N1OFFWYlM3Y3BHNkk2X3d3U2FqdW9zb1hLNjRJZEw0?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-08-01",
           "title": "Brasil deve aproveitar aliança com China para fortalecer soberania digital em IA, afirmam especialistas - Opera Mundi",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3hudVRNa1FrMjJ2NWRBZkVRY1FiT01iakdRX3daSXRiaFRIeWowX0tVay1LS0NXb0x4dmxyMkFGQVhyZEtYZnNKWnVpWHJRQXAxLVRyN25Ga0pVRmgtTzFHdUtzMTdpbENkekR4eTVJMW0xdldFMzl2ak1rME1FTGJwaE85ekoxMW5wMXA4aDVGY19pcURCQnl4TnlGUVpzQ1lNSGpIOWdEc1pNLWhDOFlTTEZKSHhQQlhqaDZMZEg2Z2NNb1dueWVxMHoxS2lKNmNpSks1LTJTaTlWRzFhV3JhYS1ZVTRabnc?oc=5"
-        },
-        {
-          "date": "2026-08-01",
-          "title": "Brasil entra em organização internacional de inteligência artificial liderada pela China - Diário da Guanabara",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnRiN3VTOFZ1bVg5RDYzNUYzMzNtOXJ6eDdxeE1aSmZtZGZxZVNlRWV0TE55S0h6VG1CbTltUG45M0FuTkNpN0hrMGpwYkotMHNfVjJhLWtBcU41QUotaThiQUFpMFRGV1BjbVRmcTIweTVkRXZ6VUhTQnZuSUxGOGp6emNnX18wT1FNMk4yS0pPM0VFTXc5Z21paTFnLVFNZk1kOE5IZXFadWZlWXAzYzNkdzc?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
