@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -67,6 +67,11 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTlVenVxSFRvQTVoY3BPZmdZdUZrV211b08tRTk1OHU0LUZBUXRBWlV1Y1ZmdXBaWUpGenRRY3VBWlViQjJhckVkVkRKbzJRZHVpVFpMendibUZOdzhNMHFocFlMSGRzdzN3LUlOaWNtcEpLN3VmSkJBNFBOQlJRcTN5dnNQWlV4Yll6aWF0Ti1CN0hQS1RvOWpsVjk1NUduQ1FLX1Z6Vlp1Zw?oc=5"
         },
         {
+          "date": "2026-11-24",
+          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
+        },
+        {
           "date": "2026-11-23",
           "title": "GLM-5.4 vs Kimi K3.1 Pro: Pesos Abertos vs uma Licença Paga - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TSWY0aHdRS2MzQVFVOE5NNnNnczIzUzd6elhUSjVGUkp0aVIxYjJIUTh6SXJpU2FjTlVpVEE0STd6TlR5SW0tRjR3RkpRV3RpTG1IdXhrTkJHRjVZdmczbFM2SERsMzlnOVE?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-11-19",
           "title": "Melhor IA Grátis para Programação em 2026: DeepSeek V4 Pro, Qwen 3.6 e Kimi K2.6 Testados - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4R3h0bjVYYk1tWGktYzJaX19XM19vUWJYNVBhZGVHbS0yYnc4aWVaWFMxTkRGWDhMckpZc2E4TW13cFFQM01uejhMNEV0eTBycURmaVRITXJfTmlJNkFkZW53T21lczNX?oc=5"
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Governo dos EUA avalia a obrigação de declarar o uso de IA chinesa - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc3dBN0lSaGtpX29QS0l1YUtvcXpYUzZLTjMweXJkMG9JWUVVTmk3c0l0aDJXVF92OFNoMF9oTU90VWNBMURJUzh0UElkYVJTcXMyWUxLNVJ3elY3TS0xdEdGMmpuYXFxMzByUVlzc1FmUEtzZXh3MW9OXzZVRGMtdzNXQlRwazRYelQzWVAyNGgxV1NTY3g1c0QxUXlfdFFk?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "title": "Olmicro 1.4B vs Qwen 3.8: um banco de testes contra um produto de 27B - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XWXJJTzZ6d2trdGVaa1VHS1pORk44QWw5REMwYzh0UVl5dGo0ODgtV1dMMml3SmRydXNHRml3eU1RNnRZcFlxVHlDYnBPTUNkTEk4UHpCM28zREUwODRfTEpB?oc=5"
+        },
         {
           "date": "2026-11-29",
           "title": "Ant Group lança o Ling-3.2-air, com 124 bilhões de parâmetros e licença MIT - Pasquale Pillitteri",
@@ -160,11 +165,6 @@
           "date": "2026-11-20",
           "title": "LingSante-Pulse-1.0 vs Qwen 3.8: Codificador ou Raciocinador? - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xMFQwTnVPdTRRcFJQT1o0aWxlb3dkYTNoMmhTS0g3VHhFdlJzeEVEc1N3anlDdnpVT2JCdGdJdHVseTN5ZHdtQzh0eWJIZHFmd1BDNVBwMlZMYVhGRWJHMWptczlBSEhzbUI1QVZSMzlpMUE?oc=5"
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Aion-1.0-Instruct-2.3B vs Qwen 3.8: Um componente do Windows encontra um cavalo de batalha de 27B - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PNnNRTGN6SlVWT1p5T3Y1aXJDeE9CQ2FZSm5Nem45OTZzcVRWblBFblAwVXkzb3NzTU1vOGlRTkltQTNqcVEtXzJqY3RNdTFBMk1mamZ1RUc2Ni1UVk9KdjI0TU9QVDNGUTZobTdGRkxfY3dDV3Jv?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -397,6 +397,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-11-26",
+          "title": "Moonshot AI começa a destilar modelos do Google e da Meta em meio a atrasos - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXJFM0x3aXFweDB3bnd5Y0RnOFY3ancwMGQwc3JSN21WdGs2Yk5WTDR5RWpFcjd2ME5YdmhyNzdMZmVncEc0YUdpcmFtY0pVU3NidVZTTnRIb1AtcWRNLW9vZWZ4dnBORTJad2pTMk1FNU5uT29VN2NEOVNDeWttZXlVb19wTUV0UUstV3RNcGdkbzFqMGdyVUhR?oc=5"
+        },
+        {
           "date": "2026-11-25",
           "title": "As ações da empresa de IA Anthropic caem abaixo do preço do IPO. - Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYTWlrekN4dVY0UTN1OFNpTThsbHRicTFlSnJvR0NaX1RWRlgwYmgtU1RDelo4OWpZRDFiVlpnaDBlWjVjbjh5S29fbzJ2OGRTdnBBTjF2S3ROTnRoNGVjS01Nci1KT0k0cEpNaUVJQ3ROZmprTWRWYQ?oc=5"
@@ -440,11 +445,6 @@
           "date": "2026-10-22",
           "title": "DeepSeek capta US$ 15 bilhões e acelera planos para IPO na Bolsa de Xangai - BPMoney",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1A5Q3RVWlViSDNPQkFKT1E5WlNsbF9GNzRVc0VSUWQ1TGVTSDNPNU5sdVg2SzJ4ZS1qZ2FYekd5LWphelVORUdMSmwtWVQ4QkFZM0ExWWd2dm9ma09XSkV1eDBwek51TFlyTi1oMnQ2bmg0Y3RNRUdrMWRCZ25DWWU0bHYxX3dnVGpkUzRYR3NEdzN3a1JIcVRLVzJZVWwzLTlfT3VCY3ozLWNTRTNTVkZVSEp0bUNBNVVkNVR1TFdidw?oc=5"
-        },
-        {
-          "date": "2026-10-22",
-          "title": "DeepSeek capta US$ 15 bi e acelera planos de IPO na Bolsa de Xangai - Bora Investir",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzV2YnphZU1tNDdSWkgtLThCM1JhbExkQnpZMmZsZm9sbE52ejB5X21nQTV0SDRVZHc1SkdEbEdsTFFuSFhzdWNDRjc0YWlYTVZvWi11akdmT2V4SHc0YlhnZ1d1V3JoaGYyci1NakVJTG9TS3Q5Q0NBZ3dlLXNXOURaeTV5UDBvMFdtbS1HYWVDY0ZONTNHcFlxQm5pRjVTeWtGZFVveDVnSVRCUFRtYkxySUFZdw?oc=5"
         }
       ],
       "title_en": "Moonshot IPO prices at target (~US$30B+)",
