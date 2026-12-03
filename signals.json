@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,31 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-02",
+          "title": "Amazon lança Ergo, modelo de IA aberto que mira DeepSeek e roda em chips próprios - iMasters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWJZbGI3U1R2Nzgwa0FycXh0cGJlYVJuVUJwTUh6cExlMF8xQkJ1ZzMyZjFTcE1BVlNQd0VERmRySzhfNVlvbi1wTE8zYkI5MEctWU5OMHRnMjZwbl9xMUJwUzJSRjFyWEkxVnk1WEcyNXdMXzNWN1YzdTNPdEc5WFpTY0NTbjI4T1pTa2M1eWhibXQ0REJobVlsVkpfQk5XOTAxZGRadXpKUDlTNXJfNnhR?oc=5"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "A Amazon apresenta o Ergo, seu primeiro modelo de IA de código aberto para agentes com alto desempenho e baixo custo - Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS0tMSUhXa1pYZjZnenlzVFBfRkQ1Z0wxbDA3WlllYVdacUtNTkllSnE5WVZrQnA1cm9aay1fdGZ5ZWRQZVhIYTkyUkFhMjdKaEQ1eHdHaE5ibTJRblBGNDZwSUc5WmdqRUtWcVQxRGM1N3Z5MFBPODdyWnVQYzJhMmlkckNGaTlWeFU0S2ZwRGVabkVSbVl2ZjVMTWRrU3pJZm9iVXRKelU0MkdlY182Umk0Q1kyU1FMc3BIUEZ1RlJyNjc2aUFxdU9KbHRCY0V0Z3pqTEFEekU5ZW42akEtblV4SkJSeTQxTmg0UktB0gHuAUFVX3lxTFBLS0xJSFdrWlhmNmd6eXNUUF9GRDVnTDFsMDdaWWVhV1pxS01OSWVKcTlZVmtCcDVyb1prLV90ZnllZFBlWEhhOTJSQWEyN0poRDV4d0doTmJtMlFuUEY0NnBJRzlaZ2pFS1ZxVDFEYzU3dnkwUE84N3JadVBjMmEyaWRyQ0ZpOVZ4VTRLZnBEZVpuRVJtWXZmNUxNZGtTeklmb2JVdEp6VTQyR2VjXzZSaTRDWTJTUUxzcEhQRnVGUnI2NzZpQXF1T0psdEJjRXRnempMQUR6RTllbjZqQS1uVXhKQlJ5NDFOaDRSS0E?oc=5"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Amazon Ergo marca 38 no AA: o melhor modelo aberto dos EUA - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83NDZZNl9UY2M0U3R4cU80QktuQnNNWTBaek93S0ZvTjNkYUt6VmYtZERjRnFpTGY0TFl6eVgwc1UtRUFsd1RmaWNxU19nN1FLejJxdmlYWVVmRmxkeXpPTlgyU195ZTBLRmtMM2pid1huTF9oeFZj?oc=5"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Ações da AMZN: Modelo Ergo da Amazon Enfrenta Rivais Baratos de IA - FinanceFeeds",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xT1BIMnRwR1g4VXNFRUtUd2g4cVUwZHpwR2h5RVJnLTMteWdMSTd3NjBCNGhGczVTS1IyNUNubXBENFk3ZUstcXB3UFc0cHVjWWlxS1VrYVlycFpkSEZYSDl0TU9NMWpaZ1VFZzEwdHY?oc=5"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Kimi Pro Latest chega ao OpenRouter e aponta para o K3.1 Pro a 0,24 dólar - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3cyRElYY09VM0pKUVM3NU5qWUtRVVAydE02NEpOYWZHeDBDSUZpMXFENF94MHZONXhpTXZodzN4UFRkcl84amNlNFZ1RVl2LUphcURDOG14cVhaU3k5SHJsVU1Da2pxbllTa2p4UUhnbTdZS2w1TDhLX29FR0xNRmFmMGJkWmlFNmxka3FUYW1JWGhCZXBj?oc=5"
+        },
+        {
           "date": "2026-11-29",
           "title": "Sber lança o GigaChat 4, modelo de 708 bilhões de parâmetros com licença MIT - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHNsX2VyMTR4MmNHZUJ2TDViY2FPaE9HQXd3QTBXTTV2TU1uYUo5WVVZNkI4c1lkZWtaS2ZKdjVJYThPbGJQMXlyZEZVUVl3OUh5ODY5ak53LUpIaWtNQXo0X21mLXFMVWdzTmpaU0I5ZkQxVnctOFkwOGY4Z1A1dFBkNUY3TXppQ3BsS2pybGpQdXpLa2VsNWlUX0lWd1Y1VVE?oc=5"
@@ -70,31 +95,6 @@
           "date": "2026-11-24",
           "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
-        },
-        {
-          "date": "2026-11-23",
-          "title": "GLM-5.4 vs Kimi K3.1 Pro: Pesos Abertos vs uma Licença Paga - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TSWY0aHdRS2MzQVFVOE5NNnNnczIzUzd6elhUSjVGUkp0aVIxYjJIUTh6SXJpU2FjTlVpVEE0STd6TlR5SW0tRjR3RkpRV3RpTG1IdXhrTkJHRjVZdmczbFM2SERsMzlnOVE?oc=5"
-        },
-        {
-          "date": "2026-11-23",
-          "title": "Qual a melhor IA atualmente? Melhores IAs em novembro de 2026 - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OeVJRbkU3NWhYbWJfTUREa2J6ekRyT2JaNDExd0JpX0dYd2prLUNGb2dOSUZRdkZobWdZR1hvdDBYY0hCMkhrdXYwOEJqTk41UldJclVyM3ZHUQ?oc=5"
-        },
-        {
-          "date": "2026-11-20",
-          "title": "Cursor avalia deixar de usar modelos de pesos abertos desenvolvidos na China - NeoTeo",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTN6R2J0YUZkNGpxZllLZndzQmZJdjF3VXlRVEFnVlRtRXlRaUNqOEtGZ1FSdHExcEpZZy1pZ1RHUWN2MkhUVk5ud2RiT2s3T3VWMGs0WFRtdWg4VHRBY2JBUVZBUTlxd29GQk9Ub2NUQjRqZmRmeEMwYjI1V25CSjV2QTJ6MWVSZHNRX2Ewd0JScTd2MDBlV0V6S3ZvSVR5TWRhQQ?oc=5"
-        },
-        {
-          "date": "2026-11-20",
-          "title": "Anysphere avalia afastar o Cursor de modelos chineses de pesos abertos - Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaXpkTHM1QWlYWVM1NVRlYlNEdzdHa28tV2xyeVppQmZJcUZCLVUyUGJaakxMRlk0b0VjUk1SdjkzemZpZzBFNHhEVnMwaUh6SHRUV1otbDIweEd3eGhRZE5IcGFDTnZ0LWs5QzhRWEM5Zlc5ZFgzVThOUmtZVW83blpRbU1oUHV0ZWVrUlh3WGJUaVB1ODIw?oc=5"
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Melhor IA Grátis para Programação em 2026: DeepSeek V4 Pro, Qwen 3.6 e Kimi K2.6 Testados - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4R3h0bjVYYk1tWGktYzJaX19XM19vUWJYNVBhZGVHbS0yYnc4aWVaWFMxTkRGWDhMckpZc2E4TW13cFFQM01uejhMNEV0eTBycURmaVRITXJfTmlJNkFkZW53T21lczNX?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-12-03",
+          "title": "DR-Tulu2-4B vs Qwen 3.8: Alugue o 27B, rode o 4B - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85cGNMTENma2tjZTRNanZReXJWZUR0bDY1TWpSeTNvcTBvSkg4cGpJbkZRazlxVXJyZzQ1VzF3NzJHUVhGQVllTzdjYmYyUjZETnROUkcxbEVzZjhNWUJRSEwwQXhTOHNS?oc=5"
+        },
         {
           "date": "2026-11-30",
           "title": "Olmicro 1.4B vs Qwen 3.8: um banco de testes contra um produto de 27B - OrcaRouter",
@@ -160,11 +165,6 @@
           "date": "2026-11-20",
           "title": "Inkling 2 Mini vs Qwen 3.8: a categoria que compete - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTWJWZnJqWG5nOHVWN1JsTE1IdXVDc3JxTUV3OVc4Q1Z4WFkyVkE0Q09YUVMtRkhYbml0ZUh3dU9JemdVdWFyUXpjUTB4ZEV3YTN5Q0oyQmdBWUU0Z2x3Z3cwOTJoSlZwNXJfWA?oc=5"
-        },
-        {
-          "date": "2026-11-20",
-          "title": "LingSante-Pulse-1.0 vs Qwen 3.8: Codificador ou Raciocinador? - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xMFQwTnVPdTRRcFJQT1o0aWxlb3dkYTNoMmhTS0g3VHhFdlJzeEVEc1N3anlDdnpVT2JCdGdJdHVseTN5ZHdtQzh0eWJIZHFmd1BDNVBwMlZMYVhGRWJHMWptczlBSEhzbUI1QVZSMzlpMUE?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
