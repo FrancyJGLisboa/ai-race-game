@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -77,6 +77,11 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHNsX2VyMTR4MmNHZUJ2TDViY2FPaE9HQXd3QTBXTTV2TU1uYUo5WVVZNkI4c1lkZWtaS2ZKdjVJYThPbGJQMXlyZEZVUVl3OUh5ODY5ak53LUpIaWtNQXo0X21mLXFMVWdzTmpaU0I5ZkQxVnctOFkwOGY4Z1A1dFBkNUY3TXppQ3BsS2pybGpQdXpLa2VsNWlUX0lWd1Y1VVE?oc=5"
         },
         {
+          "date": "2026-11-29",
+          "title": "Melhor IA Grátis para Programação em 2026: DeepSeek V4 Pro, Qwen 3.6 e Kimi K2.6 Testados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4R3h0bjVYYk1tWGktYzJaX19XM19vUWJYNVBhZGVHbS0yYnc4aWVaWFMxTkRGWDhMckpZc2E4TW13cFFQM01uejhMNEV0eTBycURmaVRITXJfTmlJNkFkZW53T21lczNX?oc=5"
+        },
+        {
           "date": "2026-11-26",
           "title": "DeepSeek V4.1 Flash 1017 Lidera: 70,1 Contra 69,9 do Kimi - shattered.io",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSS1iUzNMaFRvS2d4b3lwZW9TTEdLUnZpMUpXYWhiODRINU4xekRYTmptV1NEdTFGR3FMREs1NEQ1bXRJb3JvQVFhdTVkRFlleFdBR0E5SWxiRnp2c2ZwMjNleHlxNUhlOWlGcXg3TFpGYTNWOWtqbjMwdzZzbWFtVnpZdmtDa04zSWRRaVFiODk?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-11-24",
           "title": "Kimi K2.6: benchmarks, preço da API e fim do K2 - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTlVenVxSFRvQTVoY3BPZmdZdUZrV211b08tRTk1OHU0LUZBUXRBWlV1Y1ZmdXBaWUpGenRRY3VBWlViQjJhckVkVkRKbzJRZHVpVFpMendibUZOdzhNMHFocFlMSGRzdzN3LUlOaWNtcEpLN3VmSkJBNFBOQlJRcTN5dnNQWlV4Yll6aWF0Ti1CN0hQS1RvOWpsVjk1NUduQ1FLX1Z6Vlp1Zw?oc=5"
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-12-04",
+          "title": "Benchmark de depuração: todos falham na tarefa R5 - NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGphMElSLTZIbmpoeS1VamJYaHJFeVhhX0FBVkx5NFA3eTZXZ3lRcFl0NlN6WTZhTUwzNFNDRWt3UHhNQXhmMUFCRHBaZkcwVWNMOVhZckozSG81UlBKSlBpQXJRWC1lQmg4MjI5WEpSOUJXbFRZMnhYbDFwdm1YM0EwQUNyVjA?oc=5"
+        },
         {
           "date": "2026-12-03",
           "title": "DR-Tulu2-4B vs Qwen 3.8: Alugue o 27B, rode o 4B - OrcaRouter",
@@ -160,11 +165,6 @@
           "date": "2026-11-21",
           "title": "DaisyRose 27B vs Qwen 3.8 27B: O que o RL puro mudou - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR2U2bXBBS1ZES0hTTmZRN2o4MVR2ZGpIT0JlQ0JCclRxek9kTWRVUzJRMEticmRnVk5WRlZrNURtTkx4YmtlZzhkWUhuRVg3cnNRU0ctTmROajFhZEFtc3ZYVnJ3ejdpSVM3MUo4dFg?oc=5"
-        },
-        {
-          "date": "2026-11-20",
-          "title": "Inkling 2 Mini vs Qwen 3.8: a categoria que compete - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTWJWZnJqWG5nOHVWN1JsTE1IdXVDc3JxTUV3OVc4Q1Z4WFkyVkE0Q09YUVMtRkhYbml0ZUh3dU9JemdVdWFyUXpjUTB4ZEV3YTN5Q0oyQmdBWUU0Z2x3Z3cwOTJoSlZwNXJfWA?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -186,6 +186,11 @@
         "banimento modelos IA chineses"
       ],
       "evidence": [
+        {
+          "date": "2026-12-04",
+          "title": "Laboratórios chineses de IA recorrem ao Gemini, do Google, para fazer destilação - Google Discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaldDLU1KVFRnZksxeWJfQkxRNTcxZ1I5cC1iVnR1S2pieFdzeDFIbXFSUWh1am9uZ0lNZzJNdXBfOGZUWS1lcDJfVkFvSnJKUUZLUWxIMmtzOU5nUHVnQlZmOG5HS0F5YUJOc3dvanVjZHVheC1oUDZEY3dPeENvYW5EOWFnbkNUTktwTExtRUZlZ0NmbzZqSm9WYXFzYklCY05yZjZoSmZjemJaQ1NWSUp5WkRYbVk?oc=5"
+        },
         {
           "date": "2026-11-11",
           "title": "A Microsoft se opõe a uma possível proibição da FCC aos transceptores ópticos chineses para data centers de IA - news.lavx.hu",
@@ -230,11 +235,6 @@
           "date": "2026-10-13",
           "title": "Alibaba unveils $450 AI glasses - TradingView",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjRjVEFMR19YRlhBVW9UOTZSLWtqdjM4Y1B3QTIyUUEyOElibFBPNmd4d1JBS2J5VUJzN1BWbTlkTDByVlV4TGJUQXllOEJRdU1jLVBGZDh1Yk43YmtSbUxLSFQtZEZyWGwteDNDbDRWcnRTOThMRy1PUl8tejFGa1BQVXNVWlFyZVZBek9COExueVRfTTA0?oc=5"
-        },
-        {
-          "date": "2026-09-28",
-          "title": "【TMGM Financial Recap】The Chinese And US Leaders Reach An Eight-Point Consensus, Leading To China-US Easing, But Hong Kong-Listed Chinese Concept Stocks Have Instead Declined - tmgm.com",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MY0FNRnozWC1wZ3VVTXBpYTNtX2Nvc1FOblN6Qk9IQU1TV09GRmFWcUUzUnZ4TTdPV3p3OG85dldpdDNHT0ZwVHVDSnpuTUhva2R2eFhKUTBjS0lKQjF1UWJNNDgzci1Na3lWdmVVcWROSHB1N0o4el9oRWc?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -467,6 +467,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-02",
+          "title": "What's Going On With Sandisk Stock Wednesday? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVNFRzlfN2w4dm9PZVdqT0dNdl9DdXgycmNMNHNBS0JpTUp3QUVzUG9Fb3VtdVdqUDN2ZWcxM1k4cWNsNU5Ia1dLQkRjSU1keERDS25HbDhNM1NIM3NtaG1rVUpseDBsT2cwNU9rXzMxQmVHMngtaTFNOWxCcExCMnlrZDdWOEdIYjZwMkZEQzVFQTV6d0FnWVRCelZRYkowdmlrTQ?oc=5"
+        },
+        {
           "date": "2026-11-13",
           "title": "Nvidia: chips vetados dos EUA treinam modelos chineses de IA - ativovirtual.com.br",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUjB1U2M0MFhVblNad3k3Nlc3WUlrbkY5R1ZlZjhlM3Q3M1dDVUN5Sm9vVW15MFBTOE9kN29IUk42M1ZpYk1tOXhDZUo3SEZ2aklXT2QyZmtQNXd3RHlTcHB6V3VhMXJfUmZ5OUJlZWFBZlhfbjJNZnFMVmFzdExCdWk0WnZHSl9wMVN3QlREMzNpTEIwVTBOZEhmNS1jTEhUOU5hLXlDRm55Zw?oc=5"
@@ -510,11 +515,6 @@
           "date": "2026-09-01",
           "title": "Agência de Comunicação - New Anaqua Report Reveals Surge in AI Semiconductor Patent Filings - Estadão Blue Studio",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNczNHdjlWZGN4c0MyZVdVaDdKdmQ0QlRPUkVVbnpqZWJNOXNCczJ2REtPbmp0YjFVLUh0S1pEeFQwcUIwNVNpVGdwS3A4RjU2OURWTVYyOVVEUU9FeFpQd2FXWWhXbVdGZERaV2FWTURldnJIMWl0SHlYWHRvcmRWRzBEVlREaEJPRi1IbVgtZklzZnpkNHh3WWxPZ2NadzJyeDlyYXZGSFBQUllwTEJFd1plRkt6OUxMbWxWX1duaVhqeHJsZUNfdUZReFlRYWx4SDlyci1PZEhyOFRwX3RxbjNR?oc=5"
-        },
-        {
-          "date": "2026-07-31",
-          "title": "Moonshot usou 20 mil chips Nvidia via Alibaba para rivalizar com os EUA - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWNqbEl3YlZHTHlOYWcxdTI5MmVhanBNZTFvaFJWN0hWb2piRHpFMThOLTN2YWhQaU53NElNaGtIamw3Tng3Uk93ajRvZEJEbTYyVjNUd1A3WnZRcnFUMlQyOW9PYWtjXzdQbWV0SGwtNDZNUGJqTVNpT3RzQ1g1MkNlMVI3R2xGdnJpYUNUMDhkalpmdU44RlBaYndmVUhoSzZGR21OVVRscGFoOG1WZXVlSG5fdTJUaC1Ha1U2Y1h6U1RTMlE?oc=5"
         }
       ],
       "title_en": "GPU saturation verified as genuine",
