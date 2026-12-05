@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-05",
+          "title": "BerryLM-OS: Explicação do modelo open-weight não lançado da RWB - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSkRlU0YzQl9oZWp0czVQc3lPMGdjWVF6WDlzOW5wZ0xKLUN6SGFjLW5tTVVPU1ZnYzA2UUJQcy1YNDhPOGh1eWtkbnpuOUMwclY1dk9RNDlZZmFXSDJiTmVvVGVNaEIwMHA4VEdXMVNxMjgz?oc=5"
+        },
+        {
           "date": "2026-12-02",
           "title": "Amazon lança Ergo, modelo de IA aberto que mira DeepSeek e roda em chips próprios - iMasters",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWJZbGI3U1R2Nzgwa0FycXh0cGJlYVJuVUJwTUh6cExlMF8xQkJ1ZzMyZjFTcE1BVlNQd0VERmRySzhfNVlvbi1wTE8zYkI5MEctWU5OMHRnMjZwbl9xMUJwUzJSRjFyWEkxVnk1WEcyNXdMXzNWN1YzdTNPdEc5WFpTY0NTbjI4T1pTa2M1eWhibXQ0REJobVlsVkpfQk5XOTAxZGRadXpKUDlTNXJfNnhR?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-11-25",
           "title": "Kimi K3.1 Pro vs Claude Mythos 5: Pesos Abertos vs um Modelo com Acesso Restrito - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91TmFHRXFKRGlnRFZxT0NqRXZxakZ4MndGNWFkN1cya1kxbWlXdGJKMXZRQ2NWZjlNNlhIUVVSWl9POTFpeWhkWVgzaTByMW5ZcDNTOTVMT2RETHI5bGl0bWg1bUJ6cUxvQS1wTU5lOEpYMlN2?oc=5"
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Kimi K2.6: benchmarks, preço da API e fim do K2 - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTlVenVxSFRvQTVoY3BPZmdZdUZrV211b08tRTk1OHU0LUZBUXRBWlV1Y1ZmdXBaWUpGenRRY3VBWlViQjJhckVkVkRKbzJRZHVpVFpMendibUZOdzhNMHFocFlMSGRzdzN3LUlOaWNtcEpLN3VmSkJBNFBOQlJRcTN5dnNQWlV4Yll6aWF0Ti1CN0hQS1RvOWpsVjk1NUduQ1FLX1Z6Vlp1Zw?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -120,6 +120,11 @@
           "date": "2026-12-04",
           "title": "Benchmark de depuração: todos falham na tarefa R5 - NeoTeo",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGphMElSLTZIbmpoeS1VamJYaHJFeVhhX0FBVkx5NFA3eTZXZ3lRcFl0NlN6WTZhTUwzNFNDRWt3UHhNQXhmMUFCRHBaZkcwVWNMOVhZckozSG81UlBKSlBpQXJRWC1lQmg4MjI5WEpSOUJXbFRZMnhYbDFwdm1YM0EwQUNyVjA?oc=5"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "LLM Open Source Benchmark: Qwen 4 35B, o novo campeão - iMasters",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZk1lZzNPcjNfUktUeDAtRnBTdUEtUjF3eEFRdFpRbUxMbXJFdjJuMldwRjNNcXdjUF9HMkNKVV84VHZTUmFzQXgzd0d2U1k5MWp3SU1rX0xydEdySUVUemdDWC1LWEEzanE3X3JkQndUUFFmMk02eXRmSENKbnVEVW5GWFFKWU5seTczMw?oc=5"
         },
         {
           "date": "2026-12-03",
@@ -160,11 +165,6 @@
           "date": "2026-11-22",
           "title": "LingSante-3.1-flash vs Qwen3.8 Flash: Custo por Caso - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51Mi0wUWszeTlnMkI4S1haOUJFZXI3eC1kM1Uyb1V6S0hSZlNId3lVaU0yNHdTRXd5QVNjVTViQlpQYjZPX3J4LUNXWjJMUlc3RlVEWXpqUTI2cEl6bHJwTGlORlFuYW90bnFhSWdSeVNsTDJ4WXVHa29PNA?oc=5"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "DaisyRose 27B vs Qwen 3.8 27B: O que o RL puro mudou - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR2U2bXBBS1ZES0hTTmZRN2o4MVR2ZGpIT0JlQ0JCclRxek9kTWRVUzJRMEticmRnVk5WRlZrNURtTkx4YmtlZzhkWUhuRVg3cnNRU0ctTmROajFhZEFtc3ZYVnJ3ejdpSVM3MUo4dFg?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -467,6 +467,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-03",
+          "title": "Why AMD and Intel stocks are rising today? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkhmRVJTTEdkYU54bGU3eW1oWkkta29fQWwxWkR0aHJrWXdMU3VVcFI2cF9HY3Q4YncxaUdUaml0VzhDdUUyeTlJTlBoMktxSDdMRmhNc19EbGZBelZ1WUtxcWRNa0hwMURGUGJhWlNxempDa1JGb2VmT0E4YmJLSGpOdWZiZzkyTTdta0Jaenhad3BOaTFfT1NiQ1NZQQ?oc=5"
+        },
+        {
           "date": "2026-12-02",
           "title": "What's Going On With Sandisk Stock Wednesday? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVNFRzlfN2w4dm9PZVdqT0dNdl9DdXgycmNMNHNBS0JpTUp3QUVzUG9Fb3VtdVdqUDN2ZWcxM1k4cWNsNU5Ia1dLQkRjSU1keERDS25HbDhNM1NIM3NtaG1rVUpseDBsT2cwNU9rXzMxQmVHMngtaTFNOWxCcExCMnlrZDdWOEdIYjZwMkZEQzVFQTV6d0FnWVRCelZRYkowdmlrTQ?oc=5"
@@ -510,11 +515,6 @@
           "date": "2026-09-21",
           "title": "Micron, SanDisk stocks face a new test today: CXMT may have found the pressure point - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGRLX2hKcTluSTZVeFdHZXJxWWtuVjV1aXVralZmQmZKOWl0TF9NcXp5SjJEXzd4UW10Z3MzRWN5Sk1Vb0s1Ti1McXI2b3gxMmh5VGJITEFrU3VuMFBZa2docWlXSzFRQ0N6aWZ1akRjRXJaRTY5bXdqVDNpRlpad3RUQTlwalV2S3h2Mk8zMTV3RGtNcHljWEppX1JabmN2UDBRa1BjT3N6emZqMzhGZ0hLcGtOVDRuSllFRGtnc2g4a25iMWNPRkMydFp0OC1Ua1MxZQ?oc=5"
-        },
-        {
-          "date": "2026-09-01",
-          "title": "Agência de Comunicação - New Anaqua Report Reveals Surge in AI Semiconductor Patent Filings - Estadão Blue Studio",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNczNHdjlWZGN4c0MyZVdVaDdKdmQ0QlRPUkVVbnpqZWJNOXNCczJ2REtPbmp0YjFVLUh0S1pEeFQwcUIwNVNpVGdwS3A4RjU2OURWTVYyOVVEUU9FeFpQd2FXWWhXbVdGZERaV2FWTURldnJIMWl0SHlYWHRvcmRWRzBEVlREaEJPRi1IbVgtZklzZnpkNHh3WWxPZ2NadzJyeDlyYXZGSFBQUllwTEJFd1plRkt6OUxMbWxWX1duaVhqeHJsZUNfdUZReFlRYWx4SDlyci1PZEhyOFRwX3RxbjNR?oc=5"
         }
       ],
       "title_en": "GPU saturation verified as genuine",
