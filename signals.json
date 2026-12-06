@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -52,6 +52,11 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSkRlU0YzQl9oZWp0czVQc3lPMGdjWVF6WDlzOW5wZ0xKLUN6SGFjLW5tTVVPU1ZnYzA2UUJQcy1YNDhPOGh1eWtkbnpuOUMwclY1dk9RNDlZZmFXSDJiTmVvVGVNaEIwMHA4VEdXMVNxMjgz?oc=5"
         },
         {
+          "date": "2026-12-03",
+          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
+        },
+        {
           "date": "2026-12-02",
           "title": "Amazon lança Ergo, modelo de IA aberto que mira DeepSeek e roda em chips próprios - iMasters",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWJZbGI3U1R2Nzgwa0FycXh0cGJlYVJuVUJwTUh6cExlMF8xQkJ1ZzMyZjFTcE1BVlNQd0VERmRySzhfNVlvbi1wTE8zYkI5MEctWU5OMHRnMjZwbl9xMUJwUzJSRjFyWEkxVnk1WEcyNXdMXzNWN1YzdTNPdEc5WFpTY0NTbjI4T1pTa2M1eWhibXQ0REJobVlsVkpfQk5XOTAxZGRadXpKUDlTNXJfNnhR?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-11-26",
           "title": "DeepSeek V4.1 Flash 1017 Lidera: 70,1 Contra 69,9 do Kimi - shattered.io",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSS1iUzNMaFRvS2d4b3lwZW9TTEdLUnZpMUpXYWhiODRINU4xekRYTmptV1NEdTFGR3FMREs1NEQ1bXRJb3JvQVFhdTVkRFlleFdBR0E5SWxiRnp2c2ZwMjNleHlxNUhlOWlGcXg3TFpGYTNWOWtqbjMwdzZzbWFtVnpZdmtDa04zSWRRaVFiODk?oc=5"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "Kimi K3.1 Pro vs Claude Mythos 5: Pesos Abertos vs um Modelo com Acesso Restrito - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91TmFHRXFKRGlnRFZxT0NqRXZxakZ4MndGNWFkN1cya1kxbWlXdGJKMXZRQ2NWZjlNNlhIUVVSWl9POTFpeWhkWVgzaTByMW5ZcDNTOTVMT2RETHI5bGl0bWg1bUJ6cUxvQS1wTU5lOEpYMlN2?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -187,6 +187,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-06",
+          "title": "Carlos Affonso Souza: Amazon entra na corrida da IA para disputar com modelos chineses - UOL",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFXX0E1SGxWbGMtZlFxRzJhWGtKS0NndzZ0VGhkYjJ6WHc3S25yaXhFUGxRd0ZOSzk3ekNhTmpYWjMwak9TVU9nSXExUFJCVE9ITjBSbFdTenlVcFdkcFNxYUpYZVJRMWZkd0NMT0JrNlVIVE1uNXowckY3MWlrMjJMd01za0NCYmtmTnlRY1dRaEZGSTN4ak5uZThYd0xsQk5URVpRbGtvSmtNcW5BOG83NTNDdmRNRUxxc3M5V3M1MW01MXE1bDgwQmQtYmctdWxhSnFn?oc=5"
+        },
+        {
           "date": "2026-12-04",
           "title": "Laboratórios chineses de IA recorrem ao Gemini, do Google, para fazer destilação - Google Discovery",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaldDLU1KVFRnZksxeWJfQkxRNTcxZ1I5cC1iVnR1S2pieFdzeDFIbXFSUWh1am9uZ0lNZzJNdXBfOGZUWS1lcDJfVkFvSnJKUUZLUWxIMmtzOU5nUHVnQlZmOG5HS0F5YUJOc3dvanVjZHVheC1oUDZEY3dPeENvYW5EOWFnbkNUTktwTExtRUZlZ0NmbzZqSm9WYXFzYklCY05yZjZoSmZjemJaQ1NWSUp5WkRYbVk?oc=5"
@@ -230,11 +235,6 @@
           "date": "2026-10-16",
           "title": "OPINIÃO: IA, Microsoft e a falta de convicção dos arautos do Apocalipse - Meio Bit",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmJka1RfckdyTEUwdDVxWk9MdXkyUFozTTFpRFJ0M3JiN1JSOHUwdE13VGVzbno1VGJIN2VWcFdjd3c5QTh5WmlnbXh1UUdwRE9zQm5yQ29Sb3FpWllUcXpGd2RkYkk2WXIwVTFoNWlPbEUxZm1tMXR5QWVReDBGdmJ0U0tQZkFZeXBDU2o1bURDQTZoNHNXZnNNSXp4Zw?oc=5"
-        },
-        {
-          "date": "2026-10-13",
-          "title": "Alibaba unveils $450 AI glasses - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjRjVEFMR19YRlhBVW9UOTZSLWtqdjM4Y1B3QTIyUUEyOElibFBPNmd4d1JBS2J5VUJzN1BWbTlkTDByVlV4TGJUQXllOEJRdU1jLVBGZDh1Yk43YmtSbUxLSFQtZEZyWGwteDNDbDRWcnRTOThMRy1PUl8tejFGa1BQVXNVWlFyZVZBek9COExueVRfTTA0?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -256,6 +256,11 @@
         "China open weights flagship"
       ],
       "evidence": [
+        {
+          "date": "2026-12-03",
+          "title": "Key facts: Alphabet’s $200B capex; Meta Cloud deal; Baird lifts target - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQUxqYVZkNFJBQXdGYUxFZVlEWkphR0JScy1kWjFOd0p2YjVUY1BId2ZjV2U4X2NFa0lPZ2M2OHNUODFjZmNyQ3hPZTVGeEtWcEVnMFd5NnNBOXVwOGl4aXluaG1fX3B2WXJMaHU4U21oMWtENTVXZC15Z0N4dWJaUkZKdm9HbUNaSU1PVnZRZkxzV0ZMQ1RQMk5ibUFyTGRaTkg4V3VWVEtTNW1sQTd6WTNyVWxpVGN4NHE1T3NFdklZbng5T3pSdmNOcldEVjEzSkpsY191ZmNyQnRxOXhn?oc=5"
+        },
         {
           "date": "2026-12-01",
           "title": "Helton Simões Gomes: Amazon lança IA e novo chip para escantear modelo chinês de código aberto - UOL",
@@ -300,11 +305,6 @@
           "date": "2026-09-12",
           "title": "BRICS pivotal in formulating AI rules - China Daily Global Edition",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTS1sSW0yVWlsVGZKa0MyMzRueXJWcjFOR19GTGZGU3RPLURWN29WaG1jREhuQk4xWUdHRTVGVjJ3WjJQUkxqM1RSYU1LNVBMd1RGbWZVemhmOFV1SGRkdVctcnVFWmI5OVoxaklJU1VkY0J0WDRDNndnUkhxNWROXzln?oc=5"
-        },
-        {
-          "date": "2026-08-30",
-          "title": "O vídeo viral do robô sexual chinês não mostra nenhum robô, veja o que a Somnia Lab faz - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQTZzaWozX09YcVdIS3pLQmJKTW52WldCeFptMUYwd0dWemluUHlZUi1NaTE3RmhidEtFdHY2NE84YlVYNUxJQ2VCZERtdDJUcXNCZjhlUVgyRTRqQ3VtV0xkYlNkTGltOHEwZ08wUjlmTUdtc0FCQVhuN2JSbk83Z0poZG5GM1RIU0NNQXVR?oc=5"
         }
       ],
       "title_en": "Other Chinese labs open previously closed flagships",
@@ -326,6 +326,11 @@
         "WAICO adoption countries"
       ],
       "evidence": [
+        {
+          "date": "2026-12-02",
+          "title": "O Brasil já escolheu um lado. Você soube? - O Tempo",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2dpbEx0UGZTVFJXV2xpcE54bkV1WjJEcXZzclpaNlJpMlhNT1JrRTE3SE9RVGFraUFjRFJYQVFEOW1NTHNfMmFkU2wwazdMX3U3c21FRVRMQXJDN2trU1hsRTJZM0N4SW5lczgxMHVPQ3MyMWNldHpCUjdQZjZWN1Z6SGZyRmg0aVk4cDc1ajVXVjVkYnI2Z0hMeFBhZw?oc=5"
+        },
         {
           "date": "2026-11-26",
           "title": "Avanços da China e EUA na IA podem criar “abismo colossal” a nível mundial, diz ONU - Público",
@@ -370,11 +375,6 @@
           "date": "2026-08-01",
           "title": "Waico e Pax Silica: entenda disputa entre China e EUA por futuro da IA - iBand CE",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFBIbEV2MjBIQXptUnZKWENraEpZdml0a2NQaVg3RXVVQTFYUTBEUHN6NkZRNzNDZHZUV24yYmRGSU1KVVhDSDBEd3huUnpidnlLMUJ2TmZRaFBqQWJ3WWJLOGdpNGpnMi0xNjhfcmdHaHBUZHREZ2J0ZTdIOEJUaUNNUTJ5SEM4S0ZiS3lsbkdDMVFMdDgybQ?oc=5"
-        },
-        {
-          "date": "2026-08-01",
-          "title": "Brasil deve aproveitar aliança com China para fortalecer soberania digital em IA, afirmam especialistas - Opera Mundi",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3hudVRNa1FrMjJ2NWRBZkVRY1FiT01iakdRX3daSXRiaFRIeWowX0tVay1LS0NXb0x4dmxyMkFGQVhyZEtYZnNKWnVpWHJRQXAxLVRyN25Ga0pVRmgtTzFHdUtzMTdpbENkekR4eTVJMW0xdldFMzl2ak1rME1FTGJwaE85ekoxMW5wMXA4aDVGY19pcURCQnl4TnlGUVpzQ1lNSGpIOWdEc1pNLWhDOFlTTEZKSHhQQlhqaDZMZEg2Z2NNb1dueWVxMHoxS2lKNmNpSks1LTJTaTlWRzFhV3JhYS1ZVTRabnc?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
@@ -477,6 +477,11 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVNFRzlfN2w4dm9PZVdqT0dNdl9DdXgycmNMNHNBS0JpTUp3QUVzUG9Fb3VtdVdqUDN2ZWcxM1k4cWNsNU5Ia1dLQkRjSU1keERDS25HbDhNM1NIM3NtaG1rVUpseDBsT2cwNU9rXzMxQmVHMngtaTFNOWxCcExCMnlrZDdWOEdIYjZwMkZEQzVFQTV6d0FnWVRCelZRYkowdmlrTQ?oc=5"
         },
         {
+          "date": "2026-12-02",
+          "title": "Adaspace and China Telecom Tap Space-Based Computing for AI Flow for the First Time - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONlNTeXJfRDlMNFM3WFN3UlVlRzdhV0VQdlFqcFgwNTJWYXJmU3RwMzlTSW1yakZWeXdxamk5NjJHZkdmUjlULTN1SlBpOGdDZ21ZTmh2WXZUMEdLdTBlS1FZWnRDNEZ5TkgwRVdyTmhndi1yZlgtRkJKaTV2eFVwM2RpRTdxM1VLczJhbFZlN0lSRjQtRHM5SUdPWml5XzBBbS1lUUJOU29zOVNMQjc0aEdUT1N4UTd1MG1lQmNCZlpvaEJvTnVUZ1pUWlhXXzMySnZ6VlpyLTRfRHRmQ25MeXhWZ0VKTm9BTnhxOXNKbw?oc=5"
+        },
+        {
           "date": "2026-11-13",
           "title": "Nvidia: chips vetados dos EUA treinam modelos chineses de IA - ativovirtual.com.br",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUjB1U2M0MFhVblNad3k3Nlc3WUlrbkY5R1ZlZjhlM3Q3M1dDVUN5Sm9vVW15MFBTOE9kN29IUk42M1ZpYk1tOXhDZUo3SEZ2aklXT2QyZmtQNXd3RHlTcHB6V3VhMXJfUmZ5OUJlZWFBZlhfbjJNZnFMVmFzdExCdWk0WnZHSl9wMVN3QlREMzNpTEIwVTBOZEhmNS1jTEhUOU5hLXlDRm55Zw?oc=5"
@@ -510,11 +515,6 @@
           "date": "2026-10-12",
           "title": "Intel CEO Says DeepSeek, Kimi, GLM Are 'Good Enough' – Reportedly Backs Open Source For Efficiency Gains - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMjQ1SUVGWk1fRnpDWXItMGhuZVVjUml6TTV0UGNydFhZSVFfSXBlczlTUk9jYTV1bVpYcl9Lb3FPSEJnZWNPUEZZTDNWZXdfUnA3Tjg2emxaSmFSeDBoc0hSc1p3clJzRzNFVnpnaWV4V09ZOHdRXzE5WHF5NGV5TEZ5U0puVVc3bW9aak14a0Fwa21uQjhwYXFuRGU5Sl96SHJOOFBPX2FQdmxZckdSbHJVTXZsZmZDektGdlZkNjRaXy1UTk9temNuNF9zbUQwc1VkX3o3OTNXR1d3TnRQQ3pMNTJ4VGJpUVV5UWZucw?oc=5"
-        },
-        {
-          "date": "2026-09-21",
-          "title": "Micron, SanDisk stocks face a new test today: CXMT may have found the pressure point - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGRLX2hKcTluSTZVeFdHZXJxWWtuVjV1aXVralZmQmZKOWl0TF9NcXp5SjJEXzd4UW10Z3MzRWN5Sk1Vb0s1Ti1McXI2b3gxMmh5VGJITEFrU3VuMFBZa2docWlXSzFRQ0N6aWZ1akRjRXJaRTY5bXdqVDNpRlpad3RUQTlwalV2S3h2Mk8zMTV3RGtNcHljWEppX1JabmN2UDBRa1BjT3N6emZqMzhGZ0hLcGtOVDRuSllFRGtnc2g4a25iMWNPRkMydFp0OC1Ua1MxZQ?oc=5"
         }
       ],
       "title_en": "GPU saturation verified as genuine",
