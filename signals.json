@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -52,6 +52,11 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSkRlU0YzQl9oZWp0czVQc3lPMGdjWVF6WDlzOW5wZ0xKLUN6SGFjLW5tTVVPU1ZnYzA2UUJQcy1YNDhPOGh1eWtkbnpuOUMwclY1dk9RNDlZZmFXSDJiTmVvVGVNaEIwMHA4VEdXMVNxMjgz?oc=5"
         },
         {
+          "date": "2026-12-04",
+          "title": "GLM-5.4 vs Kimi K3: Latência, Preço e Pesos Abertos - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CcW9iS1FjbTIydWtYR3IxeEZpV20wQ01hWE10WElPNFozbnl1LUk2Wjkwc3c2a2tuYjFnOVpMc1QyX0N0T19uanc0SmZsSXU4ZjNHUEw4b3ZvOGF5UGxlSkln?oc=5"
+        },
+        {
           "date": "2026-12-03",
           "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
@@ -65,6 +70,11 @@
           "date": "2026-12-02",
           "title": "A Amazon apresenta o Ergo, seu primeiro modelo de IA de código aberto para agentes com alto desempenho e baixo custo - Demócrata",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS0tMSUhXa1pYZjZnenlzVFBfRkQ1Z0wxbDA3WlllYVdacUtNTkllSnE5WVZrQnA1cm9aay1fdGZ5ZWRQZVhIYTkyUkFhMjdKaEQ1eHdHaE5ibTJRblBGNDZwSUc5WmdqRUtWcVQxRGM1N3Z5MFBPODdyWnVQYzJhMmlkckNGaTlWeFU0S2ZwRGVabkVSbVl2ZjVMTWRrU3pJZm9iVXRKelU0MkdlY182Umk0Q1kyU1FMc3BIUEZ1RlJyNjc2aUFxdU9KbHRCY0V0Z3pqTEFEekU5ZW42akEtblV4SkJSeTQxTmg0UktB0gHuAUFVX3lxTFBLS0xJSFdrWlhmNmd6eXNUUF9GRDVnTDFsMDdaWWVhV1pxS01OSWVKcTlZVmtCcDVyb1prLV90ZnllZFBlWEhhOTJSQWEyN0poRDV4d0doTmJtMlFuUEY0NnBJRzlaZ2pFS1ZxVDFEYzU3dnkwUE84N3JadVBjMmEyaWRyQ0ZpOVZ4VTRLZnBEZVpuRVJtWXZmNUxNZGtTeklmb2JVdEp6VTQyR2VjXzZSaTRDWTJTUUxzcEhQRnVGUnI2NzZpQXF1T0psdEJjRXRnempMQUR6RTllbjZqQS1uVXhKQlJ5NDFOaDRSS0E?oc=5"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Amazon Ergo-1.0 open weight, preços e licença - Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUW9NQjFCNmNsU09NamtnX1ZCOFpyOWJrOUwxM0lFWERodDVpTjV1a3FVRHJENS0tN1Zua01WTlRROGVxMzBJazRWRU9TYk10SEt6TjdLNF81VmFBb0YxejNnYy1UTm9DTWd4M1ZocS15Nmo5d2pzbzh4bnVuMzRPTVE0M1QtVVJuNWZOQU16MWQ0UQ?oc=5"
         },
         {
           "date": "2026-12-01",
@@ -85,16 +95,6 @@
           "date": "2026-11-29",
           "title": "Sber lança o GigaChat 4, modelo de 708 bilhões de parâmetros com licença MIT - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHNsX2VyMTR4MmNHZUJ2TDViY2FPaE9HQXd3QTBXTTV2TU1uYUo5WVVZNkI4c1lkZWtaS2ZKdjVJYThPbGJQMXlyZEZVUVl3OUh5ODY5ak53LUpIaWtNQXo0X21mLXFMVWdzTmpaU0I5ZkQxVnctOFkwOGY4Z1A1dFBkNUY3TXppQ3BsS2pybGpQdXpLa2VsNWlUX0lWd1Y1VVE?oc=5"
-        },
-        {
-          "date": "2026-11-29",
-          "title": "Melhor IA Grátis para Programação em 2026: DeepSeek V4 Pro, Qwen 3.6 e Kimi K2.6 Testados - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4R3h0bjVYYk1tWGktYzJaX19XM19vUWJYNVBhZGVHbS0yYnc4aWVaWFMxTkRGWDhMckpZc2E4TW13cFFQM01uejhMNEV0eTBycURmaVRITXJfTmlJNkFkZW53T21lczNX?oc=5"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "DeepSeek V4.1 Flash 1017 Lidera: 70,1 Contra 69,9 do Kimi - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSS1iUzNMaFRvS2d4b3lwZW9TTEdLUnZpMUpXYWhiODRINU4xekRYTmptV1NEdTFGR3FMREs1NEQ1bXRJb3JvQVFhdTVkRFlleFdBR0E5SWxiRnp2c2ZwMjNleHlxNUhlOWlGcXg3TFpGYTNWOWtqbjMwdzZzbWFtVnpZdmtDa04zSWRRaVFiODk?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -187,6 +187,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-07",
+          "title": "Amazon entra na disputa por modelos abertos de inteligência artificial - Ubiratã Online Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3lzdkRlclp4dHEwZWd0b2tlLUhlZE9zV0wxM1N2ZzB3MHQ2bnFkQV9Dd3FZbDBVWld3eFJCdFVpcVhDTmJNWFdQSHRaV1hLTWp5VVNjaXV2cUNmTEQ0TEd4SWtYRjNiWWEwcVljVmFQT29KX28wcmZhMzhGU1REbldoRFBsTnRXNHlHbTFiRmVEaUtjVm9pdXBVTFk3b29EOEE?oc=5"
+        },
+        {
           "date": "2026-12-06",
           "title": "Carlos Affonso Souza: Amazon entra na corrida da IA para disputar com modelos chineses - UOL",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFXX0E1SGxWbGMtZlFxRzJhWGtKS0NndzZ0VGhkYjJ6WHc3S25yaXhFUGxRd0ZOSzk3ekNhTmpYWjMwak9TVU9nSXExUFJCVE9ITjBSbFdTenlVcFdkcFNxYUpYZVJRMWZkd0NMT0JrNlVIVE1uNXowckY3MWlrMjJMd01za0NCYmtmTnlRY1dRaEZGSTN4ak5uZThYd0xsQk5URVpRbGtvSmtNcW5BOG83NTNDdmRNRUxxc3M5V3M1MW01MXE1bDgwQmQtYmctdWxhSnFn?oc=5"
@@ -230,11 +235,6 @@
           "date": "2026-10-19",
           "title": "Governo dos EUA bane DeepSeek de órgãos oficiais após atualização da IA - Minha Operadora",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb19NTlNwUzEwOXpwb2daT20wSlZLbUl0andfWFE0R3ExaGJzWHVjME5Ra05TQnFVUlJqWnZvVy1ZSnd6T3AzMjhhTWdtN2FBZ004WE1VclFBOVBYYko1QU4yT2F0VW9DcVhwMkw4X2tJSE9pYTJxZ0tJM1NoM0YtbXk1QmlzLUViaU14aGVJMjJKZkJDSWpKUVdsdm84d0VBSThjRlZtcTB6V3VodWozTnRndkw1d0pieUE?oc=5"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "OPINIÃO: IA, Microsoft e a falta de convicção dos arautos do Apocalipse - Meio Bit",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmJka1RfckdyTEUwdDVxWk9MdXkyUFozTTFpRFJ0M3JiN1JSOHUwdE13VGVzbno1VGJIN2VWcFdjd3c5QTh5WmlnbXh1UUdwRE9zQm5yQ29Sb3FpWllUcXpGd2RkYkk2WXIwVTFoNWlPbEUxZm1tMXR5QWVReDBGdmJ0U0tQZkFZeXBDU2o1bURDQTZoNHNXZnNNSXp4Zw?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -467,6 +467,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-06",
+          "title": "Key facts: NVIDIA halts shipments; delays filing; withdraws findings - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMjBkZWJGaHVFZ0VRdlFxNUFtUy1tU3hzZ1VMMDU0bmtDQWZBVjZwRjJmdHcyY2VMMUJhc3lRZldjTld2YnNVLWxkaHZyYURLeUZqWng3TWhuMHVhVl9NT25FcmdFbHotakVSX1FmV3hyUEs1aXRwZ3hrSW5qbzNPSFdCdjVGM3lSRTNCaGYwaFp2cVRJN19CMndTSldoVkpBcEJ1cXRydmg1TE1TUG5nRldmMDl4WllCM0Flb0k5SnJLTUtJ?oc=5"
+        },
+        {
           "date": "2026-12-03",
           "title": "Why AMD and Intel stocks are rising today? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkhmRVJTTEdkYU54bGU3eW1oWkkta29fQWwxWkR0aHJrWXdMU3VVcFI2cF9HY3Q4YncxaUdUaml0VzhDdUUyeTlJTlBoMktxSDdMRmhNc19EbGZBelZ1WUtxcWRNa0hwMURGUGJhWlNxempDa1JGb2VmT0E4YmJLSGpOdWZiZzkyTTdta0Jaenhad3BOaTFfT1NiQ1NZQQ?oc=5"
@@ -510,11 +515,6 @@
           "date": "2026-10-27",
           "title": "ARC Cloud and Compal Forge Strategic Partnership to Accelerate Large-Scale AI Infrastructure - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbk5oc3dMS2dfQ2tYdG1XbXhOeHNXUnM5WjIwVzRxcVlZTkpZTkE4LUlIM2RCOTQ1N1o4QTAzTU5xR2dFb3Q1LTlRRFhldE54R011SXd6dnJxREYzeGt2Y0RXN1d5S2xDdjBqMnVLd1Y2RWhpZWgyVjI4Z1VyTkQ4ZXFsN3FXMVNGNzVQenp6M1pRay1mUUVBS1JucXVXSmxGT2pxenA1Q0Y0QUd5eE5iU21OQUpJNXFuR1BYNWVMYWZVTTlmOF9qS0xQblN2UFFFVWUyaEFVZGxDcUZDOXVyMi1GOVY3ZUk?oc=5"
-        },
-        {
-          "date": "2026-10-12",
-          "title": "Intel CEO Says DeepSeek, Kimi, GLM Are 'Good Enough' – Reportedly Backs Open Source For Efficiency Gains - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMjQ1SUVGWk1fRnpDWXItMGhuZVVjUml6TTV0UGNydFhZSVFfSXBlczlTUk9jYTV1bVpYcl9Lb3FPSEJnZWNPUEZZTDNWZXdfUnA3Tjg2emxaSmFSeDBoc0hSc1p3clJzRzNFVnpnaWV4V09ZOHdRXzE5WHF5NGV5TEZ5U0puVVc3bW9aak14a0Fwa21uQjhwYXFuRGU5Sl96SHJOOFBPX2FQdmxZckdSbHJVTXZsZmZDektGdlZkNjRaXy1UTk9temNuNF9zbUQwc1VkX3o3OTNXR1d3TnRQQ3pMNTJ4VGJpUVV5UWZucw?oc=5"
         }
       ],
       "title_en": "GPU saturation verified as genuine",
