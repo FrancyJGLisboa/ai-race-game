@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-09",
+          "title": "Step 5 lidera a categoria de pesos abertos do AutoScientistBench - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXl4TjhGakRlZTFiRmNTTHhwTk1WZmd4SllxY1Z1LTR6VXFZcUVIS3hUY3JFTnR4S1c5OWs0Q2xvWEZtcS1vdnZlLUw1Z0RYR095Nkc3T2Vma1NxSlZKUnJLU0d1UkRrYWVjMHZ1TktaNnNXNGtKamFjN013TE9fY3Bn?oc=5"
+        },
+        {
           "date": "2026-12-05",
           "title": "BerryLM-OS: Explicação do modelo open-weight não lançado da RWB - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSkRlU0YzQl9oZWp0czVQc3lPMGdjWVF6WDlzOW5wZ0xKLUN6SGFjLW5tTVVPU1ZnYzA2UUJQcy1YNDhPOGh1eWtkbnpuOUMwclY1dk9RNDlZZmFXSDJiTmVvVGVNaEIwMHA4VEdXMVNxMjgz?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-11-30",
           "title": "Kimi Pro Latest chega ao OpenRouter e aponta para o K3.1 Pro a 0,24 dólar - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3cyRElYY09VM0pKUVM3NU5qWUtRVVAydE02NEpOYWZHeDBDSUZpMXFENF94MHZONXhpTXZodzN4UFRkcl84amNlNFZ1RVl2LUphcURDOG14cVhaU3k5SHJsVU1Da2pxbllTa2p4UUhnbTdZS2w1TDhLX29FR0xNRmFmMGJkWmlFNmxka3FUYW1JWGhCZXBj?oc=5"
-        },
-        {
-          "date": "2026-11-29",
-          "title": "Sber lança o GigaChat 4, modelo de 708 bilhões de parâmetros com licença MIT - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHNsX2VyMTR4MmNHZUJ2TDViY2FPaE9HQXd3QTBXTTV2TU1uYUo5WVVZNkI4c1lkZWtaS2ZKdjVJYThPbGJQMXlyZEZVUVl3OUh5ODY5ak53LUpIaWtNQXo0X21mLXFMVWdzTmpaU0I5ZkQxVnctOFkwOGY4Z1A1dFBkNUY3TXppQ3BsS2pybGpQdXpLa2VsNWlUX0lWd1Y1VVE?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-12-09",
+          "title": "Alibaba lança Qwen 4: IA local com menos exigência de memória - PCGuia",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWFk4UW1ZWTdrQjNFRE4tNDdONFVXaGp3WDh2NzQtY0pxeVplbl9odlRzYTBidmdNSzJ2NHk2Z2hZbmtMSnJ6NE5MeGVvOHJZR0E4aHNWQnhkWkNJZ0Q4Y0xkbHl6OWg0dmktb1Y0YVJPNkxQcE53NTd5SS1xNkphbkY5LUhZT3pyWUlObG1RLTgzWVVjU1JJOW9IUnRiVTVESEIxLU9JMk1uQmFscGtRejI5NEN0NzhTSXJSZzducHdPSXZfZE4tMVo1X2d4RUYwU1RWeFJJNXA3czVXNllwX01CM3dpeXpNQ1FtUw?oc=5"
+        },
         {
           "date": "2026-12-04",
           "title": "Benchmark de depuração: todos falham na tarefa R5 - NeoTeo",
@@ -160,11 +165,6 @@
           "date": "2026-11-23",
           "title": "WePocketModel1.0-4B vs Qwen 3.8: mesmo backbone, novas cabeças - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RVm9lbWRjZF9HRWpldHRzRG82YmFCaVNlVFJPbE81ZmJLVXRqd01xN2YyNHNCUTRMaW1sRTBUdkQ3dFhlZ3U4dUFkS2pHVWh0eTg0bTYzMmVTOVdERjlsODFNcl9qdHhPd1M3Q3JEckdiUk0?oc=5"
-        },
-        {
-          "date": "2026-11-22",
-          "title": "LingSante-3.1-flash vs Qwen3.8 Flash: Custo por Caso - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51Mi0wUWszeTlnMkI4S1haOUJFZXI3eC1kM1Uyb1V6S0hSZlNId3lVaU0yNHdTRXd5QVNjVTViQlpQYjZPX3J4LUNXWjJMUlc3RlVEWXpqUTI2cEl6bHJwTGlORlFuYW90bnFhSWdSeVNsTDJ4WXVHa29PNA?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -190,6 +190,11 @@
           "date": "2026-12-07",
           "title": "Amazon entra na disputa por modelos abertos de inteligência artificial - Ubiratã Online Notícias",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3lzdkRlclp4dHEwZWd0b2tlLUhlZE9zV0wxM1N2ZzB3MHQ2bnFkQV9Dd3FZbDBVWld3eFJCdFVpcVhDTmJNWFdQSHRaV1hLTWp5VVNjaXV2cUNmTEQ0TEd4SWtYRjNiWWEwcVljVmFQT29KX28wcmZhMzhGU1REbldoRFBsTnRXNHlHbTFiRmVEaUtjVm9pdXBVTFk3b29EOEE?oc=5"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZEoySjVqOWM2TlJLOGdSOXMtNGVyb3p6a1JrQlJpcjhJWXNXQ2NUT1hsUThucEFVOVZaREhabE1YZEJNMk1mUFJyUVhDRlgyR05NdTRxY2FnVld4bDZ3N3ZWbHVZZDlVektWczdua2xYOERHazJBMXhQdllrcUxYTUdCN2ZkNHBmT0tDbnZyUjVLOTFtZ2VaSTFEcU5kY2NRQWo5ZEpUb0xRamJMM1JLMWxrMTloX3FWc1VNWG9MSUo?oc=5"
         },
         {
           "date": "2026-12-06",
@@ -230,11 +235,6 @@
           "date": "2026-10-20",
           "title": "China reage ao banimento do DeepSeek; exige revogação imediata da proibição nos sistemas de TI dos EUA - ConvergenciaDigital",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeE1LLUlmRk1MalpkM01YaV94UFNrWXNBbGhyeWdXbUZaQXVYdl9BeUhoOWl5SDNNSm9rbDF4X0xKWDdkRnh6Q0xXVVJmU0RpUEtac0hJdXBmUWROTWtVNDNUZVVVME9pamM5eUdzMzBQRVBUbVdhNjRYWU95RlNsUlhLYTJzd056UlVyZ20xZ3BMeUR3ZHB2VlJmTGxyVXFTYWdrZkpxWi1pdUhrQ2hfZGp4bzVxaFJTLU5Ra0RrRlZLdWdzYk5kNHBnZzdxSGxSUWJXaVVTYWtDS2Z6TzRJ?oc=5"
-        },
-        {
-          "date": "2026-10-19",
-          "title": "Governo dos EUA bane DeepSeek de órgãos oficiais após atualização da IA - Minha Operadora",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb19NTlNwUzEwOXpwb2daT20wSlZLbUl0andfWFE0R3ExaGJzWHVjME5Ra05TQnFVUlJqWnZvVy1ZSnd6T3AzMjhhTWdtN2FBZ004WE1VclFBOVBYYko1QU4yT2F0VW9DcVhwMkw4X2tJSE9pYTJxZ0tJM1NoM0YtbXk1QmlzLUViaU14aGVJMjJKZkJDSWpKUVdsdm84d0VBSThjRlZtcTB6V3VodWozTnRndkw1d0pieUE?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -260,6 +260,11 @@
           "date": "2026-12-03",
           "title": "Key facts: Alphabet’s $200B capex; Meta Cloud deal; Baird lifts target - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQUxqYVZkNFJBQXdGYUxFZVlEWkphR0JScy1kWjFOd0p2YjVUY1BId2ZjV2U4X2NFa0lPZ2M2OHNUODFjZmNyQ3hPZTVGeEtWcEVnMFd5NnNBOXVwOGl4aXluaG1fX3B2WXJMaHU4U21oMWtENTVXZC15Z0N4dWJaUkZKdm9HbUNaSU1PVnZRZkxzV0ZMQ1RQMk5ibUFyTGRaTkg4V3VWVEtTNW1sQTd6WTNyVWxpVGN4NHE1T3NFdklZbng5T3pSdmNOcldEVjEzSkpsY191ZmNyQnRxOXhn?oc=5"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Pentagon’s Emil Michael Reportedly Says Nvidia Is Critical To US AI Security: Wants Fewer Chinese AI Models - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWHd2VkZ0YW9mVE5VX2xMY0UxUnVCT2U1d29sbHNHTnBubGhBNjFkMERDNWNPNy03Zi1EMDVFQXNwU0VYYU9oQXlTeFRsSVNNcURjRDVwUmtUQmEwVmdvVVVDUUN6MXlnSlJsaFVNMTBIcld0VEpsN1hGeHQzR2ZQRmsySTdEOXZEN0M2QjQ4TnNGS0ZBb1pReTVHYnpIUXJKeEYyY1d2Zjk1OHAwdjVwUFp0VmNScTJ5c1JybFdCUGpRMk4zNHFQMWFWVzhnNkRUN1BlWnU5VHRGNHRPYVBYemJENjRnSVF2T1c1QVVMYzZEc2tpazRqUnRUcFRzSVdSWGY1eFZLVjJJQVZocU0zZWNMUQ?oc=5"
         },
         {
           "date": "2026-12-01",
@@ -300,11 +305,6 @@
           "date": "2026-10-05",
           "title": "Reflection AI lança Beam, sua resposta open-source à liderança da China em IA - news.lavx.hu",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYTIxSUlQNFE2aHRrSjNiYS1rZTFCVm1PMnZpSjQ1WWxoWXF2bFNSMXROMVB4YnNiTURKS0tFYlZGQlNHRUdYem9kZzdTOHgyQ1FjM0J6SGVUTEtGY19yMVNLNUlCaW1tSjNWUFdvTzhHa1hkeDRvZFlQNHBSTnhoaDV3YmJZZUxQalpiZnk3S1RBS2tKc2c2dDVvVDVCNURjRDFHbFIyT1BZVnUtdUNZVA?oc=5"
-        },
-        {
-          "date": "2026-09-12",
-          "title": "BRICS pivotal in formulating AI rules - China Daily Global Edition",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTS1sSW0yVWlsVGZKa0MyMzRueXJWcjFOR19GTGZGU3RPLURWN29WaG1jREhuQk4xWUdHRTVGVjJ3WjJQUkxqM1RSYU1LNVBMd1RGbWZVemhmOFV1SGRkdVctcnVFWmI5OVoxaklJU1VkY0J0WDRDNndnUkhxNWROXzln?oc=5"
         }
       ],
       "title_en": "Other Chinese labs open previously closed flagships",
