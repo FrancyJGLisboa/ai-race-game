@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-11",
+          "title": "Dona do Kimi prepara modelo de IA mais barato para chips chineses - O Cafezinho",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWVTczBEVmtUU2R4S1NwSGFDbzRKNl93b0RnbFc4aDAwUGxOUWlSZUE3bXRxMjVPNjAydkN2MDc4cWVGd2tRdEZ3aUVmN3RRbk0tTWljSkMwZ29ucUZKYUpRNVo0VUJrQXBseVk5cnliTllTalJoR2FKZEctTEN3bjg4N3k1RzJLM3RFanNxckl1WTgxd0hrV085dnBybi14Tlk5TlJyY9IBrAFBVV95cUxNcW5sNW5NTlRqZ0JLQWtvT2tvWXF3aXphc3ctdDJseTVhMDhBQS1PaTRmcXlvREJXMmV1Q0lOQzYxVmVkTGp0UFVCTVNoSFdvUFk0TGtZYmdWNlpOdFF0YWgzeDRpbXM5c1k4cEMxbnlwZEZZNV95YkRUYk5FVnQ5QzJOdDlMLXdXMEtmQlNoejhaU0trdGxOMERKNklaRDFfNzc2U2tPMGpmNTdF?oc=5"
+        },
+        {
           "date": "2026-12-10",
           "title": "Modelos de IA de pesos abertos igualam o Mythos restrito da Anthropic em testes de cibersegurança - news.lavx.hu",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1c3Q2FfYjlxU1YwYmF2Q1pBZkpEVDFrVDYySVhuZm1IMXpiNXpsVXZlTkx5blp6WEx5aWNMMThsTlpDaDk1VFVsbWpQU2tmRlB1RUI3VVByNU8xc0FXWFBGT0h4c0I3WUMxRk0tdlJnOVVUcEtURkFEQ3YyRFVsakRXTzZWTWR3ZU1DRWlQdUF4YzJ1VlcwRi1jTDlEZVpfQVp4a2xDWXZvdTFPTWJGSU5Db1QtMm9LZ3djZ190M09Hd1IweUtaNGdIcVM?oc=5"
@@ -72,6 +77,11 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUxyTEtsMVdiTkVRN0dGV2VpZ0JiSTNXRnY2VEJLTWphQ3dDVWN3MVI1Ry1ObUk4QlQyVVUtRXBQZ3JzczE0VTQ2OERLWF92ekJYUkt5eldZUGpITWp2NU80NnBXTktfS3dVd1pqRTdLLUMwZjBpNVB3aTBjcVo2NWhYRkZaRU9EdWxoNkdBeGY0QzFVWHRHaDRDNi11Q3RSSGxyWmszUi14N1VEZzRISGdiNnFsV2sxYzRwTHpneFJZbmV2WXNTaXdXWdIB0AFBVV95cUxQUHhmdUtSTW1YaFBxV2p0Z3UySFg4R29PMUZLaEl5aTRiRGtuY2RvaXpzdGtJYWYzM3h4RElPd3NqbUw2ZTBkQjhvaVZZa0x4ZXY4d29PSEkxWUtkOUc2VW5SY1llYkw0aTlPUTZHOHRmbU11Q29OVmxHUDRQcXdqRWh1c2l5Q0RuVjdiZTF1bFJEd2QyMHJxeEZ3TVo2Q1doekdfbXUybzF2WmxDMktheDI2S1ZOSmVtZ21KV2sxZGlqRnByd0ZWalBTdDJiRFpH?oc=5"
         },
         {
+          "date": "2026-12-10",
+          "title": "Amazon lança modelo agêntico Ergo com pesos abertos - Portal UAI",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWnRKWmJvSUh5N1FoSU5fZktCQXlvS0xiVUVSeXdTRDJRRGJaOWZGbVoxZlBQUThjMEtYV2RPSGlrZTVDMC1pSGVERi12Q0NqR0dzc2g0V2VTQmNoSHQzSzdLU01BMzlqZ2U1RzRYUVo2WEw2NFhFVWdKUWpTTmZfSTdnWTBKVWllYnJ0Q1VGSUNsVzJBdzl4TGpabTY0VjNOQjB5OTJPMXVqajlXNm9Rbzg0SWFRWGlUUHlnNjVObUMwX003MjV2Tks3VVNVbFowd2FxQkg4S1NiTTlkTHVHcl9HZTVkYkE1VWc?oc=5"
+        },
+        {
           "date": "2026-12-09",
           "title": "Step 5 lidera a categoria de pesos abertos do AutoScientistBench - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXl4TjhGakRlZTFiRmNTTHhwTk1WZmd4SllxY1Z1LTR6VXFZcUVIS3hUY3JFTnR4S1c5OWs0Q2xvWEZtcS1vdnZlLUw1Z0RYR095Nkc3T2Vma1NxSlZKUnJLU0d1UkRrYWVjMHZ1TktaNnNXNGtKamFjN013TE9fY3Bn?oc=5"
@@ -85,16 +95,6 @@
           "date": "2026-12-05",
           "title": "BerryLM-OS: Explicação do modelo open-weight não lançado da RWB - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSkRlU0YzQl9oZWp0czVQc3lPMGdjWVF6WDlzOW5wZ0xKLUN6SGFjLW5tTVVPU1ZnYzA2UUJQcy1YNDhPOGh1eWtkbnpuOUMwclY1dk9RNDlZZmFXSDJiTmVvVGVNaEIwMHA4VEdXMVNxMjgz?oc=5"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "GLM-5.4 vs Kimi K3: Latência, Preço e Pesos Abertos - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CcW9iS1FjbTIydWtYR3IxeEZpV20wQ01hWE10WElPNFozbnl1LUk2Wjkwc3c2a2tuYjFnOVpMc1QyX0N0T19uanc0SmZsSXU4ZjNHUEw4b3ZvOGF5UGxlSkln?oc=5"
-        },
-        {
-          "date": "2026-12-03",
-          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -192,6 +192,11 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1lyQjJWYzRKZU11MkJvaFU2a3JMa2ZGSFMwTzREdmljR09PRlduX1N1bWhXWW12cDJOWmh5UUJuXzdKVXo3RXVFOUo0ODBJd19ubnp4TVY3S01PT2puTkFDdTlRSVFrZ2hvUVExTjR0V1I1cWh3S3RBOExXSWlzUTlWaXFUZGRFeXhlazdtU2xZWHhLLTBXRi05MzZWLThFUlJfRjNR?oc=5"
         },
         {
+          "date": "2026-12-08",
+          "title": "FT: Contrabandistas chineses desviam rota de chips de IA pela Europa - Valor Econômico",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVJ3THpES29MMjNRYXA1N3ZWOHd4THZqODJkbG1kZEt2VUxvbzJvN3lwRjJneXd1c0xqLTBaT3ZzQ1I4Y1o2NWg4bjdQXy1TanFEUmptWnZBa0JxRGpEZFZaUWZONHgyb1Fta3p0WUVNZ1RnYW1BUzV0V0RwZ3k2SXlHTU9DbmFIRlBUNUVLcm80cjNkQXJ0cjc0M2t3bnVfUEk3dFNjRkdJWlNBUVVKS3EyX1NVLTdZLU9qeXMwV1RBZk3SAdIBQVVfeXFMUGYtT3BHdEtvTlJJeXpNTVYzOW96SVJibE92b3NZdklDTjlLSkFDSVd1SGMyR0E3M3d1c0NUN283LTNDcXB1a2ZXSEdQNE15VlBTb3hSTktnN0xoSERhYWR5UVJUaGQwSVUzWjAtN3l4UDFjYk4xWlY3WF9jbkFMQ3d0NHVRNzc2MEhmZjUyMHk2dEgwR01kX0ptMzZTem1zRlRBVnE5ZjJialhiZ0RVZXZfQm9zaHJiRk80czcyUlZCaFpEbjBmSmhCVWVPV0dJRFN3?oc=5"
+        },
+        {
           "date": "2026-12-07",
           "title": "Amazon entra na disputa por modelos abertos de inteligência artificial - Ubiratã Online Notícias",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3lzdkRlclp4dHEwZWd0b2tlLUhlZE9zV0wxM1N2ZzB3MHQ2bnFkQV9Dd3FZbDBVWld3eFJCdFVpcVhDTmJNWFdQSHRaV1hLTWp5VVNjaXV2cUNmTEQ0TEd4SWtYRjNiWWEwcVljVmFQT29KX28wcmZhMzhGU1REbldoRFBsTnRXNHlHbTFiRmVEaUtjVm9pdXBVTFk3b29EOEE?oc=5"
@@ -230,11 +235,6 @@
           "date": "2026-10-25",
           "title": "Hugging Face bane os primeiros modelos uncensored, Kimi K2.7 Code desaparece - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGltVnVmVzBrY2RjaTZmZEhZOVAyc3JhdXZQYjUtMEZtYzZrSUxZdjdDdFFibDBmWnFpR3NzNTFzaldrNmdVMDBldVNTaElxOWphaS1PZko0OUJQTWxRTHNoWWN4bkE4WFRqT2FVWFpnSnRndy1kWUFuc3RiTDdYQjNYdFcwM1R1bG1qeHNKdV9Kc25yUW5zRDRB?oc=5"
-        },
-        {
-          "date": "2026-10-21",
-          "title": "EUA banem Deepseek do governo; China protesta e acusa hipocrisia por bloquear IAs rivais - TecStudio",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSVk1dHBWTnZVV1FyMzczVU1jdGo3elVDaUM2WDBWQnptamg3V0tqU3dsS0dWbktRajZUeVBIenlLdUZWMUVycF9PNTBUVXpxZFY1SXdiZHd4OVJMVmlxV3I2MHg1eE9DNnJVeVgzRnB5aThja1pJRVl1b2Z5SXBCU3V4ZVhuc01GdGREcktrT1Q2SHNlOTNoQks4VjZQSGh6YlgwcVVweGoxWXp3ZnNKNjA5QUNtS2d5b1M1cmVvZWtvNUIxYWtFQVlTTjZGUUVTWkZaWjhvSGg?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -256,6 +256,11 @@
         "China open weights flagship"
       ],
       "evidence": [
+        {
+          "date": "2026-12-11",
+          "title": "Pesquisador de IA afirma que o governo e os laboratórios de ponta estão se movendo para restringir modelos de pesos abertos - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbUo5M3BubnNkVl9NOTdUSUVoSWUwT000cEl4X2tDc085TzlpRVBUZU1yY1lQVlZjNEwxY1BzYzZEZGJFb1V5QlRLSmVjTWotOHl1bE8ydHR5MmZQQkl3QmFMS0FhUDRkajVTM0xobC1fZWVTR3FjbzRFZU90RTZFN0k5UGJDRmtUYzd6Y2tCaXZsZFZnazhGMWRwZElkNjBaU0RCMWpZdkJSTjBDdHpoSnFlVWF5T09KRlBwVWZqYWlsWWk3V2lzMnNsaW94UzFTZmc4Nko0RnhZbUdOQXc0ei14aFRTNEJIYTg0cHBsNA?oc=5"
+        },
         {
           "date": "2026-12-10",
           "title": "US bill targets anonymous access to foreign AI hacking tools - TradingView",
@@ -300,11 +305,6 @@
           "date": "2026-10-16",
           "title": "Meta apresenta novo modelo de código aberto de IA para competir com a China - Jornal Económico",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHhYeTVpMHJxVlMxLWRwTXVUZjdScXAyYm1hbEMtMzZLZElINEpJN2ZueldCTy1mZFNXSWZnSWY0a00xQXBBR1l1U0FaSUVwVS1MMVpoV0s3X3hiYm5tc0Q3T1dEM05ENHNGc2VrdDg1djZqSUdKNFR0Y1BMaHhVMFFhMzZnN2t0R2NYZnVFOGJ4eU5kc3FlN2VyYU9HYlRIc25zZHBsVGNuS3p0dkFMdzI0VHdSSWZv?oc=5"
-        },
-        {
-          "date": "2026-10-12",
-          "title": "Intel CEO Says DeepSeek, Kimi, GLM Are 'Good Enough' – Reportedly Backs Open Source For Efficiency Gains - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMjQ1SUVGWk1fRnpDWXItMGhuZVVjUml6TTV0UGNydFhZSVFfSXBlczlTUk9jYTV1bVpYcl9Lb3FPSEJnZWNPUEZZTDNWZXdfUnA3Tjg2emxaSmFSeDBoc0hSc1p3clJzRzNFVnpnaWV4V09ZOHdRXzE5WHF5NGV5TEZ5U0puVVc3bW9aak14a0Fwa21uQjhwYXFuRGU5Sl96SHJOOFBPX2FQdmxZckdSbHJVTXZsZmZDektGdlZkNjRaXy1UTk9temNuNF9zbUQwc1VkX3o3OTNXR1d3TnRQQ3pMNTJ4VGJpUVV5UWZucw?oc=5"
         }
       ],
       "title_en": "Other Chinese labs open previously closed flagships",
