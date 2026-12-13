@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -52,6 +52,11 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWVTczBEVmtUU2R4S1NwSGFDbzRKNl93b0RnbFc4aDAwUGxOUWlSZUE3bXRxMjVPNjAydkN2MDc4cWVGd2tRdEZ3aUVmN3RRbk0tTWljSkMwZ29ucUZKYUpRNVo0VUJrQXBseVk5cnliTllTalJoR2FKZEctTEN3bjg4N3k1RzJLM3RFanNxckl1WTgxd0hrV085dnBybi14Tlk5TlJyY9IBrAFBVV95cUxNcW5sNW5NTlRqZ0JLQWtvT2tvWXF3aXphc3ctdDJseTVhMDhBQS1PaTRmcXlvREJXMmV1Q0lOQzYxVmVkTGp0UFVCTVNoSFdvUFk0TGtZYmdWNlpOdFF0YWgzeDRpbXM5c1k4cEMxbnlwZEZZNV95YkRUYk5FVnQ5QzJOdDlMLXdXMEtmQlNoejhaU0trdGxOMERKNklaRDFfNzc2U2tPMGpmNTdF?oc=5"
         },
         {
+          "date": "2026-12-11",
+          "title": "Governo britânico conclui que IA chinesa aberta alcança modelo da Anthropic em ciberataque simulado - Revista Fórum",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFpNeHdTQkJZLU9MNDBIQzJPX0JtSDNlVWQzd0V5Tmx2dWVRU1F2UTNIaFIzOG5KdmFpcHBRcklTeS1XNDZBRmtRM1dUbUwwM0hVN193UVNhd1RZMHdvWkpQN0FqNW5OVDBBWXo4LU9lbGtyeXd1NUh5MHBVc1FFZF96Y21kZ2pucF92My1HaUdiTG1hbWR2aGV0U1pxenJjVG5RV2FicVlHX2dTaTJBS1FudUc2bFhwOElwY2hSUkxMVlRSN1Z2VG1KUURQRWRvWkJtdlpMZGNoR19MSG5z?oc=5"
+        },
+        {
           "date": "2026-12-10",
           "title": "Modelos de IA de pesos abertos igualam o Mythos restrito da Anthropic em testes de cibersegurança - news.lavx.hu",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1c3Q2FfYjlxU1YwYmF2Q1pBZkpEVDFrVDYySVhuZm1IMXpiNXpsVXZlTkx5blp6WEx5aWNMMThsTlpDaDk1VFVsbWpQU2tmRlB1RUI3VVByNU8xc0FXWFBGT0h4c0I3WUMxRk0tdlJnOVVUcEtURkFEQ3YyRFVsakRXTzZWTWR3ZU1DRWlQdUF4YzJ1VlcwRi1jTDlEZVpfQVp4a2xDWXZvdTFPTWJGSU5Db1QtMm9LZ3djZ190M09Hd1IweUtaNGdIcVM?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-12-07",
           "title": "Amazon lança Ergo, modelo de pesos abertos com 1,1 trilhão de parâmetros a US$ 1 por milhão de tokens de entrada - CEO Economy",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnloakVhOE5uMGNHYWdZX3hnM193MWUxWThSdUY3WW9qT1EtbXZTUjVJV2czNExlcy1pQUJiTGZyQWkxU2NaNE02VDBlTS1OOXp5eHR0RnRSb0djeWxkU3BJcktvelRjbkNLbkdfWWZKWjMxTmZFUjlvVVRuTHNJTGZhMnBtd2hn?oc=5"
-        },
-        {
-          "date": "2026-12-05",
-          "title": "BerryLM-OS: Explicação do modelo open-weight não lançado da RWB - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSkRlU0YzQl9oZWp0czVQc3lPMGdjWVF6WDlzOW5wZ0xKLUN6SGFjLW5tTVVPU1ZnYzA2UUJQcy1YNDhPOGh1eWtkbnpuOUMwclY1dk9RNDlZZmFXSDJiTmVvVGVNaEIwMHA4VEdXMVNxMjgz?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-12-12",
+          "title": "O MedGemma 2 sabe ler um ECG? O teste com 20 traçados reais - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPanVXemxIdU1oUkJXQ0VmcGlrTU9hNHAwSXg0V3UxQm1qdUdhYy15Rl9HTDNYZ25ocVhTVFBmWl94c1R1QVdIX3JMUThveHk3dDg2NUZocmJkRDVFWlktbl9KZnZfMnpieU1DTlotc3pmRFY3UFRrVzNaNlNPMHFabERMX3B6YUk?oc=5"
+        },
         {
           "date": "2026-12-09",
           "title": "Alibaba lança Qwen 4: IA local com menos exigência de memória - PCGuia",
@@ -160,11 +165,6 @@
           "date": "2026-11-23",
           "title": "MiniCPM5-15B-A2.5B vs Qwen 3.8: O que você pode comparar? - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Db3NfZHBsVkl4MjJOdGt4RDM2d1lQZkloVnQ5b3VhZjlwWnlBVk0yVEl1N0lzdjFTMDdhLWtheXpSQXFjTVRMZWJDVnZlRDhoQXg5YXpLNURxMmcyOWY4V3ZYaDdEYVJPU3JBVFdwTE5tdw?oc=5"
-        },
-        {
-          "date": "2026-11-23",
-          "title": "WePocketModel1.0-4B vs Qwen 3.8: mesmo backbone, novas cabeças - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RVm9lbWRjZF9HRWpldHRzRG82YmFCaVNlVFJPbE81ZmJLVXRqd01xN2YyNHNCUTRMaW1sRTBUdkQ3dFhlZ3U4dUFkS2pHVWh0eTg0bTYzMmVTOVdERjlsODFNcl9qdHhPd1M3Q3JEckdiUk0?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
