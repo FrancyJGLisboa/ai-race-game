@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-14",
+          "title": "GPT-6.3 Astra vs Kimi K4: um confronto sem um modelo - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wakpIbkI1dnc4VVNkTU5sWTJHQ05Ob0lYak9GTHVaRGdXcnY3dDFRYzk5RTFNUEZFV1FKZWpuR3NEMzZWdnFRcTUwcTFWcHVESjZweENqRlVuaWlGeEV3OFZGN0VoOGNuN3c?oc=5"
+        },
+        {
           "date": "2026-12-11",
           "title": "Dona do Kimi prepara modelo de IA mais barato para chips chineses - O Cafezinho",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWVTczBEVmtUU2R4S1NwSGFDbzRKNl93b0RnbFc4aDAwUGxOUWlSZUE3bXRxMjVPNjAydkN2MDc4cWVGd2tRdEZ3aUVmN3RRbk0tTWljSkMwZ29ucUZKYUpRNVo0VUJrQXBseVk5cnliTllTalJoR2FKZEctTEN3bjg4N3k1RzJLM3RFanNxckl1WTgxd0hrV085dnBybi14Tlk5TlJyY9IBrAFBVV95cUxNcW5sNW5NTlRqZ0JLQWtvT2tvWXF3aXphc3ctdDJseTVhMDhBQS1PaTRmcXlvREJXMmV1Q0lOQzYxVmVkTGp0UFVCTVNoSFdvUFk0TGtZYmdWNlpOdFF0YWgzeDRpbXM5c1k4cEMxbnlwZEZZNV95YkRUYk5FVnQ5QzJOdDlMLXdXMEtmQlNoejhaU0trdGxOMERKNklaRDFfNzc2U2tPMGpmNTdF?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-12-09",
           "title": "Step 5 lidera a categoria de pesos abertos do AutoScientistBench - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXl4TjhGakRlZTFiRmNTTHhwTk1WZmd4SllxY1Z1LTR6VXFZcUVIS3hUY3JFTnR4S1c5OWs0Q2xvWEZtcS1vdnZlLUw1Z0RYR095Nkc3T2Vma1NxSlZKUnJLU0d1UkRrYWVjMHZ1TktaNnNXNGtKamFjN013TE9fY3Bn?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Amazon lança Ergo, modelo de pesos abertos com 1,1 trilhão de parâmetros a US$ 1 por milhão de tokens de entrada - CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnloakVhOE5uMGNHYWdZX3hnM193MWUxWThSdUY3WW9qT1EtbXZTUjVJV2czNExlcy1pQUJiTGZyQWkxU2NaNE02VDBlTS1OOXp5eHR0RnRSb0djeWxkU3BJcktvelRjbkNLbkdfWWZKWjMxTmZFUjlvVVRuTHNJTGZhMnBtd2hn?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -397,6 +397,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-10",
+          "title": "Reuters relata possível IPO da DeepSeek em Xangai com meta de avaliação de US$ 250 bi - NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDhsdWx4bkpxSjBSbjFrVHFrZFYyOWhEX0lsT3V4QW1RRzdqamQ1RGVsVVVieDh2dTUwRWhmMUdKNG5kYW9HZ0ZMemQyVGdlaVFWVHduVUZaSTJYZ0hWN1hMQk9PcmxwS2xuTngyVFlwb2tLZjI5QWI0N1FmX2R0V1ktNXF5WnB5TmItSUlKTWlheXlFTFZNbFRTMi1sem5qc0pRU0EtblR1SGpmY1Iw?oc=5"
+        },
+        {
           "date": "2026-11-26",
           "title": "Moonshot AI começa a destilar modelos do Google e da Meta em meio a atrasos - Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXJFM0x3aXFweDB3bnd5Y0RnOFY3ancwMGQwc3JSN21WdGs2Yk5WTDR5RWpFcjd2ME5YdmhyNzdMZmVncEc0YUdpcmFtY0pVU3NidVZTTnRIb1AtcWRNLW9vZWZ4dnBORTJad2pTMk1FNU5uT29VN2NEOVNDeWttZXlVb19wTUV0UUstV3RNcGdkbzFqMGdyVUhR?oc=5"
@@ -440,11 +445,6 @@
           "date": "2026-10-22",
           "title": "IPO vem aí? DeepSeek capta US$ 15 bilhões em nova rodada de financiamento antes de abrir capital em Xangai - Seu Dinheiro",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVjR4ejM0d3ZqWm1DTHdQWEFhZzVPWW14M21oYjZsMGg1YUExdHJLaDM4QjlMWlRRY3QwN25aMkpnZFQzVUVFMFVYckp6b2RwOFU5VExRUXl0d01ZRGYwUXNyUmp2WUljVmJfQm1FNm9ENVpqb29mWjdLYUpNeGFlLWhRbjlFcXZYT18zWVB5SnRfM0wtOERTM3ZZY0NheFh4UDZJMkk1eHQ1b3VmZWR4ZlZaZnRNZVlvSDNkQmRBNDRyeDRKQnNESFh1MXBLQ1JxRmd5eU54dlRLQQ?oc=5"
-        },
-        {
-          "date": "2026-10-22",
-          "title": "DeepSeek capta US$ 15 bilhões e acelera planos para IPO na Bolsa de Xangai - BPMoney",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1A5Q3RVWlViSDNPQkFKT1E5WlNsbF9GNzRVc0VSUWQ1TGVTSDNPNU5sdVg2SzJ4ZS1qZ2FYekd5LWphelVORUdMSmwtWVQ4QkFZM0ExWWd2dm9ma09XSkV1eDBwek51TFlyTi1oMnQ2bmg0Y3RNRUdrMWRCZ25DWWU0bHYxX3dnVGpkUzRYR3NEdzN3a1JIcVRLVzJZVWwzLTlfT3VCY3ozLWNTRTNTVkZVSEp0bUNBNVVkNVR1TFdidw?oc=5"
         }
       ],
       "title_en": "Moonshot IPO prices at target (~US$30B+)",
