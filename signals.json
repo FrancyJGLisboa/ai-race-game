@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -397,6 +397,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-11",
+          "title": "DeepSeek avalia IPO em Xangai com valor de US$ 250 bilhões - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0k5Z3UwVVRkdjZFZ2kzZjZpOFNvNnVpTUlab0dzVHZBVmgyZFlWNkJldWlWYmFNODhFLWpERzc3WjIxSlJrTDlSMEJOUWJPN1NXbFRRTDN6bEZjclhoQVVtWmJoY2ZELWR0QUVIbDBJbUdBSVM5dHB2VWNtYWRpZjZxS0RnaFJPaWc?oc=5"
+        },
+        {
           "date": "2026-12-10",
           "title": "Reuters relata possível IPO da DeepSeek em Xangai com meta de avaliação de US$ 250 bi - NeoTeo",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDhsdWx4bkpxSjBSbjFrVHFrZFYyOWhEX0lsT3V4QW1RRzdqamQ1RGVsVVVieDh2dTUwRWhmMUdKNG5kYW9HZ0ZMemQyVGdlaVFWVHduVUZaSTJYZ0hWN1hMQk9PcmxwS2xuTngyVFlwb2tLZjI5QWI0N1FmX2R0V1ktNXF5WnB5TmItSUlKTWlheXlFTFZNbFRTMi1sem5qc0pRU0EtblR1SGpmY1Iw?oc=5"
@@ -440,11 +445,6 @@
           "date": "2026-10-22",
           "title": "DeepSeek capta US$ 15 bi e prepara IPO em Xangai - ISTOÉ DINHEIRO",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DU1ZSRkJKUHN6a0ktWGRJMm1Ja3ZwODhUdkZuQlg1WUVnUEhZckJteUFhak5LNW1mSWtMRVNkekpfRkc1cmx5d3NjS0RTSlVwaG03UlVTVUxBUGthdXhEQ2RZdEx6ajMzUXViM3hrc0M3dTNBNTk5RlRHdw?oc=5"
-        },
-        {
-          "date": "2026-10-22",
-          "title": "IPO vem aí? DeepSeek capta US$ 15 bilhões em nova rodada de financiamento antes de abrir capital em Xangai - Seu Dinheiro",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVjR4ejM0d3ZqWm1DTHdQWEFhZzVPWW14M21oYjZsMGg1YUExdHJLaDM4QjlMWlRRY3QwN25aMkpnZFQzVUVFMFVYckp6b2RwOFU5VExRUXl0d01ZRGYwUXNyUmp2WUljVmJfQm1FNm9ENVpqb29mWjdLYUpNeGFlLWhRbjlFcXZYT18zWVB5SnRfM0wtOERTM3ZZY0NheFh4UDZJMkk1eHQ1b3VmZWR4ZlZaZnRNZVlvSDNkQmRBNDRyeDRKQnNESFh1MXBLQ1JxRmd5eU54dlRLQQ?oc=5"
         }
       ],
       "title_en": "Moonshot IPO prices at target (~US$30B+)",
