@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -52,6 +52,16 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wakpIbkI1dnc4VVNkTU5sWTJHQ05Ob0lYak9GTHVaRGdXcnY3dDFRYzk5RTFNUEZFV1FKZWpuR3NEMzZWdnFRcTUwcTFWcHVESjZweENqRlVuaWlGeEV3OFZGN0VoOGNuN3c?oc=5"
         },
         {
+          "date": "2026-12-14",
+          "title": "IA chinesa: os melhores modelos de 2026 comparados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aRnQ3TUxaTFlHRmtUbU1JUDhlZUxWRk55RVh6MFEyZG9ZVU4xX09jcXRJcVg0LVdJQXgxckxEak0xZ3hoWVd4Y3pOcWMxOGo3SzNVcmd0VUs5RlREcFhDOQ?oc=5"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Preços do Kimi em 2026: planos, custos da API e nível gratuito - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRnhpQU13UklUdnNGc1BNelB0cFhkMFc0c2xaM0VnbHppS0h3WDFrRDZTZmhxckxkWHJ1bDlfZ3BFbmt2UUxHbFA3SQ?oc=5"
+        },
+        {
           "date": "2026-12-11",
           "title": "Dona do Kimi prepara modelo de IA mais barato para chips chineses - O Cafezinho",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWVTczBEVmtUU2R4S1NwSGFDbzRKNl93b0RnbFc4aDAwUGxOUWlSZUE3bXRxMjVPNjAydkN2MDc4cWVGd2tRdEZ3aUVmN3RRbk0tTWljSkMwZ29ucUZKYUpRNVo0VUJrQXBseVk5cnliTllTalJoR2FKZEctTEN3bjg4N3k1RzJLM3RFanNxckl1WTgxd0hrV085dnBybi14Tlk5TlJyY9IBrAFBVV95cUxNcW5sNW5NTlRqZ0JLQWtvT2tvWXF3aXphc3ctdDJseTVhMDhBQS1PaTRmcXlvREJXMmV1Q0lOQzYxVmVkTGp0UFVCTVNoSFdvUFk0TGtZYmdWNlpOdFF0YWgzeDRpbXM5c1k4cEMxbnlwZEZZNV95YkRUYk5FVnQ5QzJOdDlMLXdXMEtmQlNoejhaU0trdGxOMERKNklaRDFfNzc2U2tPMGpmNTdF?oc=5"
@@ -85,16 +95,6 @@
           "date": "2026-12-10",
           "title": "IA chinesa aberta iguala modelo da Anthropic em ciberataque simulado, diz instituto britânico - O Cafezinho",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUxyTEtsMVdiTkVRN0dGV2VpZ0JiSTNXRnY2VEJLTWphQ3dDVWN3MVI1Ry1ObUk4QlQyVVUtRXBQZ3JzczE0VTQ2OERLWF92ekJYUkt5eldZUGpITWp2NU80NnBXTktfS3dVd1pqRTdLLUMwZjBpNVB3aTBjcVo2NWhYRkZaRU9EdWxoNkdBeGY0QzFVWHRHaDRDNi11Q3RSSGxyWmszUi14N1VEZzRISGdiNnFsV2sxYzRwTHpneFJZbmV2WXNTaXdXWdIB0AFBVV95cUxQUHhmdUtSTW1YaFBxV2p0Z3UySFg4R29PMUZLaEl5aTRiRGtuY2RvaXpzdGtJYWYzM3h4RElPd3NqbUw2ZTBkQjhvaVZZa0x4ZXY4d29PSEkxWUtkOUc2VW5SY1llYkw0aTlPUTZHOHRmbU11Q29OVmxHUDRQcXdqRWh1c2l5Q0RuVjdiZTF1bFJEd2QyMHJxeEZ3TVo2Q1doekdfbXUybzF2WmxDMktheDI2S1ZOSmVtZ21KV2sxZGlqRnByd0ZWalBTdDJiRFpH?oc=5"
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Amazon lança modelo agêntico Ergo com pesos abertos - Portal UAI",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWnRKWmJvSUh5N1FoSU5fZktCQXlvS0xiVUVSeXdTRDJRRGJaOWZGbVoxZlBQUThjMEtYV2RPSGlrZTVDMC1pSGVERi12Q0NqR0dzc2g0V2VTQmNoSHQzSzdLU01BMzlqZ2U1RzRYUVo2WEw2NFhFVWdKUWpTTmZfSTdnWTBKVWllYnJ0Q1VGSUNsVzJBdzl4TGpabTY0VjNOQjB5OTJPMXVqajlXNm9Rbzg0SWFRWGlUUHlnNjVObUMwX003MjV2Tks3VVNVbFowd2FxQkg4S1NiTTlkTHVHcl9HZTVkYkE1VWc?oc=5"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Step 5 lidera a categoria de pesos abertos do AutoScientistBench - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXl4TjhGakRlZTFiRmNTTHhwTk1WZmd4SllxY1Z1LTR6VXFZcUVIS3hUY3JFTnR4S1c5OWs0Q2xvWEZtcS1vdnZlLUw1Z0RYR095Nkc3T2Vma1NxSlZKUnJLU0d1UkRrYWVjMHZ1TktaNnNXNGtKamFjN013TE9fY3Bn?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
