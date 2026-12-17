@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -77,6 +77,11 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DWEd2X2tfeW93M2NMV2pTd0NKYjFYcFVNOVJ3NkhZVG1QUFNDUkFVTEI1TWNVcUsyTk9OYWhwSTd2VDdRVVdDOVpZTm5ZMkdReEJPOGdGQ1JCTmpLMW5FSVpZbGxlZ3B2R3RwZVJDenJzdjItRmNkVy1UQzk?oc=5"
         },
         {
+          "date": "2026-12-14",
+          "title": "Kimi K3.1 Pro iguala o Mythos 5 nos AISI Cyber Ranges - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmk5cm42NmV0OHM4bGpoQU00S3U2YWtrUEtqMkxKaGt4YTdoaXdCcjNvcGhwSzFwTXFFVXlxNmRTazZ1WS1BNW44MEJjOEhwUGRoS3djNWo5RDRDa2V1b2hpNVV5U2ZQcGhZMGNFX2Q3OVJrSTFtaDAtNzZsUlhRdEFUcmJndDc4QlVkU3k4eGpXUjFwd1E?oc=5"
+        },
+        {
           "date": "2026-12-12",
           "title": "Preços do Kimi em 2026: planos, custos da API e nível gratuito - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRnhpQU13UklUdnNGc1BNelB0cFhkMFc0c2xaM0VnbHppS0h3WDFrRDZTZmhxckxkWHJ1bDlfZ3BFbmt2UUxHbFA3SQ?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-12-11",
           "title": "Governo britânico conclui que IA chinesa aberta alcança modelo da Anthropic em ciberataque simulado - Revista Fórum",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFpNeHdTQkJZLU9MNDBIQzJPX0JtSDNlVWQzd0V5Tmx2dWVRU1F2UTNIaFIzOG5KdmFpcHBRcklTeS1XNDZBRmtRM1dUbUwwM0hVN193UVNhd1RZMHdvWkpQN0FqNW5OVDBBWXo4LU9lbGtyeXd1NUh5MHBVc1FFZF96Y21kZ2pucF92My1HaUdiTG1hbWR2aGV0U1pxenJjVG5RV2FicVlHX2dTaTJBS1FudUc2bFhwOElwY2hSUkxMVlRSN1Z2VG1KUURQRWRvWkJtdlpMZGNoR19MSG5z?oc=5"
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Modelos de IA de pesos abertos igualam o Mythos restrito da Anthropic em testes de cibersegurança - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1c3Q2FfYjlxU1YwYmF2Q1pBZkpEVDFrVDYySVhuZm1IMXpiNXpsVXZlTkx5blp6WEx5aWNMMThsTlpDaDk1VFVsbWpQU2tmRlB1RUI3VVByNU8xc0FXWFBGT0h4c0I3WUMxRk0tdlJnOVVUcEtURkFEQ3YyRFVsakRXTzZWTWR3ZU1DRWlQdUF4YzJ1VlcwRi1jTDlEZVpfQVp4a2xDWXZvdTFPTWJGSU5Db1QtMm9LZ3djZ190M09Hd1IweUtaNGdIcVM?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,26 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-12-17",
+          "title": "GNM v4 vs Qwen 3.8: Sem Benchmark em Comum, Sem Rivalidade - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12SGJyRW00OVlzaWJIYTNYWkEzSVJNNV82dW9qM1RMX05BVDVXM01teHFRT2N1eUhPbVdCTHBoSjlJTV9UdlFUdWtnVHRxM0NxZFlHRFVfUjFTSkIzTkctbTN3?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "NV-ReaSyn-142M-v3 vs Qwen 3.8: Uma Função, Não um Rival - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzZGN1RUJrTDd0X3QybGtRS21VNkdwUW1IWFdXaFgwRWJBbXozOXZ1OXVONkgyOUo5blZOczdpXzI5bDZqU3VjeWZZZHA4Q2M3elNJVjYzdW8zUTdIUGsyYVlndE5lLUo5eGdRT0ZZVFE?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Clef 2 vs Qwen 3.8: Um Novo Backbone e Dois Contratos - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2MWtHLWxfRzE3UmN6X0VtN2hBak56ZENfVDNCb2xpX1NKdHBFT1g0cGRqaV93T2lPQmNyNUk1ZFFMQ0o1cVdqZHdRV0xnNVNad0hRcEFPQTFnUExqbURRQ0NR?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "d3.1-nano vs Qwen 3.8: Um Pontuador de 2B Contra um Escritor de 27B - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vaUx5dXNPWTduQ2hRWm9MYmhrbnVKdURfa2R4cDYwcHVIc2Ftc3IyS3BmVHBaYkZpZkFSVnhkOVhHTEhvR3lTVVo2TmdnRGZYcURIMDRPelFmb0x4OUxxOUFpbEd0UQ?oc=5"
+        },
         {
           "date": "2026-12-16",
           "title": "Gemini Titanium vs Qwen 4 Max: 4x Entrada, 6,7x Saída - OrcaRouter",
@@ -145,26 +165,6 @@
           "date": "2026-12-03",
           "title": "DR-Tulu2-4B vs Qwen 3.8: Alugue o 27B, rode o 4B - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85cGNMTENma2tjZTRNanZReXJWZUR0bDY1TWpSeTNvcTBvSkg4cGpJbkZRazlxVXJyZzQ1VzF3NzJHUVhGQVllTzdjYmYyUjZETnROUkcxbEVzZjhNWUJRSEwwQXhTOHNS?oc=5"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "Olmicro 1.4B vs Qwen 3.8: um banco de testes contra um produto de 27B - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XWXJJTzZ6d2trdGVaa1VHS1pORk44QWw5REMwYzh0UVl5dGo0ODgtV1dMMml3SmRydXNHRml3eU1RNnRZcFlxVHlDYnBPTUNkTEk4UHpCM28zREUwODRfTEpB?oc=5"
-        },
-        {
-          "date": "2026-11-29",
-          "title": "Ant Group lança o Ling-3.2-air, com 124 bilhões de parâmetros e licença MIT - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzExelNyZlUwVFJtcU5rSm0wQWk0NzRBMzV4MDVVNGx2R055cE9OT1NZTHQwQ0dYVjY2RXRTYk55eFE0aVVwd3d4bW5VdVNHOUlPLW93cThpS3FGakVPT0VfREZ2ZzNnTTFzakJBd3pWeG5Dd3FIVGY3eW5rX1RZZm80ZExoS0lUX2lZeQ?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Qwen 4: data de lançamento do Qwen4-Max (16 nov. 2026) - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ORFA3Z0MzRkwwRVAtRENDU3BfbTVlZkdqMTVzYkZRNURodlQ2eHJLc045aHF5NVlnaXJhS0MxbE9vQjNJ?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Novo competidor do Qwen 3.8 27bi: Inkling 2 Mini - iMasters",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRHB4RldXeDJwTDZtNzc2bnE2UmtYMHBHa2RsQXJQLVhybnQzb2lYaEgwdG5ONEV5d1pMTDNDelFLLVJHYmF6S045R2VOTVBmY2ZHQ3NFRGx6UlJPaEx5RzIyTVFNUTd3Q3c4cnZVdmRCODM4UXBWYnBTZWV2bFR3S2NBVC1MR0U?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -186,6 +186,11 @@
         "banimento modelos IA chineses"
       ],
       "evidence": [
+        {
+          "date": "2026-12-17",
+          "title": "Four US states sue OpenAI, Anthropic, Google and Meta over AI risks - Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUlQeHNkSEVzUGtFM09FVW9UN3BDczVlV2tUdm54UzNnajUweF9TcW1KZ3BDNzhEWWc1TkJxb1dTdWtGaGJaNjhJU25MaGJvSlVvajZaLXF1OVBYZTdBcmxMY1dTN0hBS1BucWJyNDYtYzlGYVN3MHRWTXJqTnNTZEkyVlRZX01KRWozR0Y0a3c?oc=5"
+        },
         {
           "date": "2026-12-10",
           "title": "Câmara dos EUA aprova banimento de veículos chineses até 2042 - CartaCapital",
@@ -230,11 +235,6 @@
           "date": "2026-10-29",
           "title": "Primeiro filme feito 100% em IA generativa da China fracassa nas bilheterias - Omelete",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUFGcDJvVVFKX0Zfc2FHZ1FaLXdoY1A4M003Wmd0dFlVVzJDVExWTVlvVGppeG4zZC1WSVVEVFVHeEx0UEJ5UnpuclR2RlExSWx4YTBuNGN2Zk1QUzRHQ05uTGhHSEo4UzRELWx4MzMyQzVpLVpTUmJQYl9UNU9vNkJTV0tldU14N1Nhbk5ObTlfdVN0dmFHN0hKOVpNdkw1eVREMHc5cWV3Xy0taFE?oc=5"
-        },
-        {
-          "date": "2026-10-25",
-          "title": "Hugging Face bane os primeiros modelos uncensored, Kimi K2.7 Code desaparece - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGltVnVmVzBrY2RjaTZmZEhZOVAyc3JhdXZQYjUtMEZtYzZrSUxZdjdDdFFibDBmWnFpR3NzNTFzaldrNmdVMDBldVNTaElxOWphaS1PZko0OUJQTWxRTHNoWWN4bkE4WFRqT2FVWFpnSnRndy1kWUFuc3RiTDdYQjNYdFcwM1R1bG1qeHNKdV9Kc25yUW5zRDRB?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -327,6 +327,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-17",
+          "title": "Tecnologia chinesa ganha espaço nos planos do Brasil para alcançar soberania em inteligência artificial - Diálogo Américas",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeWtsMFhPeGppTWszVzJQQWVJTVF5aml4dU9abjNJbXBIVTdZaUZJZGlLNm82N3daRmMzZ0ZlaGpqRHZCXzQ1dlRRamNBLXVzZThILWVOZzl6YjdKdEdSaEtNY3BDd1hjWlRET1RxZF9rSW1QTHVTOXAtYlkyV3Zadk9jSnJnaHNEdlVkcFVBOGdZbzZiTF9ic1FNYmxEWWVpWTBrTHZvb3RMejNJOHRuc0o2U2cyQXlvclBoWC01bENtNFFRQkdyZE5ISzhqNGxXaV9HbEtuRXUxTTE2cl9IN2Fn?oc=5"
+        },
+        {
           "date": "2026-12-02",
           "title": "O Brasil já escolheu um lado. Você soube? - O Tempo",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2dpbEx0UGZTVFJXV2xpcE54bkV1WjJEcXZzclpaNlJpMlhNT1JrRTE3SE9RVGFraUFjRFJYQVFEOW1NTHNfMmFkU2wwazdMX3U3c21FRVRMQXJDN2trU1hsRTJZM0N4SW5lczgxMHVPQ3MyMWNldHpCUjdQZjZWN1Z6SGZyRmg0aVk4cDc1ajVXVjVkYnI2Z0hMeFBhZw?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-08-02",
           "title": "Brasil E China: Uma Aliança Estratégica Para A Soberania Digital Em Inteligência Artificial - portalgurupi.com.br",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNGdJTjlWakdTdU9jdGhCWHIwMFNUc3FtSTdjcXZDd2NqZWFaek1sMmNkdGJWakkxdG5rRUM3LTFLT0lpYl9IekJMVS1vWFFDanl1WUttVXE5Mi1UX05lX0RfZDJBVWNncW5EY1Z3dw?oc=5"
-        },
-        {
-          "date": "2026-08-01",
-          "title": "Waico e Pax Silica: entenda disputa entre China e EUA por futuro da IA - iBand CE",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFBIbEV2MjBIQXptUnZKWENraEpZdml0a2NQaVg3RXVVQTFYUTBEUHN6NkZRNzNDZHZUV24yYmRGSU1KVVhDSDBEd3huUnpidnlLMUJ2TmZRaFBqQWJ3WWJLOGdpNGpnMi0xNjhfcmdHaHBUZHREZ2J0ZTdIOEJUaUNNUTJ5SEM4S0ZiS3lsbkdDMVFMdDgybQ?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
