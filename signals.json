@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,31 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-18",
+          "title": "Mistral 5 vs Kimi K3.1 Pro: 47 a 40, 7x a velocidade - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PUWFGcEg5OGYzczNTV1FLYkd2YnFmTkpmQUNWZjRfemZyR1BIQVM4MXo3RmEyTmhmYThma3NIeV9nVFZBekFQZU9BdHZ0T2tsc25WSnVQa2xwbkdSZzRHam9YRnQ1VG96VThDLQ?oc=5"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Mistral 5 Nano e Flash, preços, tamanho e licença - Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnFOdm9wN01HLXBCXzNmY2xnNWhkNUVlRjJoWnRLMVp4S1JXaDFYcHpUbFlEdzlXNmZvaEU1OFBEai1mWU9fZnlTcFdnQmNuNUlaU01OWlBrNHNYR3h6MVBBYTdsU2cyY0VlX3RNYlpXbEZQWEJSb3lGRF9NSm1sMUhQUktMX1FtMEhqUFBYeEFFdHNBZV9vRmh1UEQxVThOdXRVYjYyQnRUZw?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "NemoChonk Flash vs Kimi K3.1 Pro: Comparação de Pesos Abertos - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGZrd0ZRMC16M2pGSTBIRUluUS1TaWJia2hMVm80dXlobkNjUUktdVlhRGJwbVQ0UlpISHBiWXRsV0ZTNE1hc0JJQ0YtN2NJZl9Ec2pVOTMxd0hmVmU0YnQxbG56M2xGazU3SGsyR2l5WnVjN3FXVHNaNzkwQXJWeXpHTDl5WkxtRm1ldw?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Mistral 5.0 Flash vs Kimi K3.1 Pro: Pesos Abertos, Uma Pontuação - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UTFRPUXdnMFhfWEpiMjdheFl5dG54V0QtS3dvV1dpT1VvZGprbzNpY0tqaUFMSkwyMjhZYUs2VXFrajAyWld4LWVRUEZJcjRKci1hUnRXZjc3X1dzamtOYjhObk00WS1tNzR1dk41MWNJc2UtUnBB?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "NemoChonk vs Kimi K3.1 Pro: 19x mais barato, 6,6 atrás - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpb0E5OG1uTUlGU1llMHBWODBhMHp6Q0RJcWxlZk9jV3BMYXhxci0xOE92OEU1NzBKVi1rU1h1N0M2UjVvUnF4bHlvdl9WR0djNGFWdk9lb2pUOEhTdldfaHRtVE12VWloN0NzMA?oc=5"
+        },
+        {
           "date": "2026-12-16",
           "title": "Preço do OrcaCyber Kimi K3.1 Pro: Entrada sobe 25% para US$ 2,50 - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53TXFlMXhxbEJDallBN2hVeDhEb2szbXk2d0dnUnBYMDRSWUl6Zl8xLWJRRWtKekx4NnZET2hHNHhxTkVwVmFvcW9XTGZjUjl4VEpLN0lGVTRHNFlRNzZ0TjVWN25sS1l6OUN6WFV1YkJfME5aQ2c?oc=5"
@@ -70,31 +95,6 @@
           "date": "2026-12-14",
           "title": "IA chinesa: os melhores modelos de 2026 comparados - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aRnQ3TUxaTFlHRmtUbU1JUDhlZUxWRk55RVh6MFEyZG9ZVU4xX09jcXRJcVg0LVdJQXgxckxEak0xZ3hoWVd4Y3pOcWMxOGo3SzNVcmd0VUs5RlREcFhDOQ?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Kimi K3.1 Pro Limita Ciber: 81,0% Contra 90,5% [2026] - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DWEd2X2tfeW93M2NMV2pTd0NKYjFYcFVNOVJ3NkhZVG1QUFNDUkFVTEI1TWNVcUsyTk9OYWhwSTd2VDdRVVdDOVpZTm5ZMkdReEJPOGdGQ1JCTmpLMW5FSVpZbGxlZ3B2R3RwZVJDenJzdjItRmNkVy1UQzk?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Kimi K3.1 Pro iguala o Mythos 5 nos AISI Cyber Ranges - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmk5cm42NmV0OHM4bGpoQU00S3U2YWtrUEtqMkxKaGt4YTdoaXdCcjNvcGhwSzFwTXFFVXlxNmRTazZ1WS1BNW44MEJjOEhwUGRoS3djNWo5RDRDa2V1b2hpNVV5U2ZQcGhZMGNFX2Q3OVJrSTFtaDAtNzZsUlhRdEFUcmJndDc4QlVkU3k4eGpXUjFwd1E?oc=5"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "Preços do Kimi em 2026: planos, custos da API e nível gratuito - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRnhpQU13UklUdnNGc1BNelB0cFhkMFc0c2xaM0VnbHppS0h3WDFrRDZTZmhxckxkWHJ1bDlfZ3BFbmt2UUxHbFA3SQ?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Dona do Kimi prepara modelo de IA mais barato para chips chineses - O Cafezinho",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZWVTczBEVmtUU2R4S1NwSGFDbzRKNl93b0RnbFc4aDAwUGxOUWlSZUE3bXRxMjVPNjAydkN2MDc4cWVGd2tRdEZ3aUVmN3RRbk0tTWljSkMwZ29ucUZKYUpRNVo0VUJrQXBseVk5cnliTllTalJoR2FKZEctTEN3bjg4N3k1RzJLM3RFanNxckl1WTgxd0hrV085dnBybi14Tlk5TlJyY9IBrAFBVV95cUxNcW5sNW5NTlRqZ0JLQWtvT2tvWXF3aXphc3ctdDJseTVhMDhBQS1PaTRmcXlvREJXMmV1Q0lOQzYxVmVkTGp0UFVCTVNoSFdvUFk0TGtZYmdWNlpOdFF0YWgzeDRpbXM5c1k4cEMxbnlwZEZZNV95YkRUYk5FVnQ5QzJOdDlMLXdXMEtmQlNoejhaU0trdGxOMERKNklaRDFfNzc2U2tPMGpmNTdF?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Governo britânico conclui que IA chinesa aberta alcança modelo da Anthropic em ciberataque simulado - Revista Fórum",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFpNeHdTQkJZLU9MNDBIQzJPX0JtSDNlVWQzd0V5Tmx2dWVRU1F2UTNIaFIzOG5KdmFpcHBRcklTeS1XNDZBRmtRM1dUbUwwM0hVN193UVNhd1RZMHdvWkpQN0FqNW5OVDBBWXo4LU9lbGtyeXd1NUh5MHBVc1FFZF96Y21kZ2pucF92My1HaUdiTG1hbWR2aGV0U1pxenJjVG5RV2FicVlHX2dTaTJBS1FudUc2bFhwOElwY2hSUkxMVlRSN1Z2VG1KUURQRWRvWkJtdlpMZGNoR19MSG5z?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -142,6 +142,11 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SVnA1dDV4ei1KUVlDWXRSMW4td0FpY0ZEaXBMNERYeWkzNS1WbmRaZnJNbm1XT29DOGRRWm9kZlBWbjhPT24tbW10YmpXS2VLMmtfdXo4TGpOdGpUaHpyc0w1Y1NUZzZyLW5YbWx4Zmk?oc=5"
         },
         {
+          "date": "2026-12-13",
+          "title": "Qwen 4: data de lançamento do Qwen4-Max (16 nov. 2026) - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ORFA3Z0MzRkwwRVAtRENDU3BfbTVlZkdqMTVzYkZRNURodlQ2eHJLc045aHF5NVlnaXJhS0MxbE9vQjNJ?oc=5"
+        },
+        {
           "date": "2026-12-12",
           "title": "O MedGemma 2 sabe ler um ECG? O teste com 20 traçados reais - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPanVXemxIdU1oUkJXQ0VmcGlrTU9hNHAwSXg0V3UxQm1qdUdhYy15Rl9HTDNYZ25ocVhTVFBmWl94c1R1QVdIX3JMUThveHk3dDg2NUZocmJkRDVFWlktbl9KZnZfMnpieU1DTlotc3pmRFY3UFRrVzNaNlNPMHFabERMX3B6YUk?oc=5"
@@ -160,11 +165,6 @@
           "date": "2026-12-04",
           "title": "LLM Open Source Benchmark: Qwen 4 35B, o novo campeão - iMasters",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZk1lZzNPcjNfUktUeDAtRnBTdUEtUjF3eEFRdFpRbUxMbXJFdjJuMldwRjNNcXdjUF9HMkNKVV84VHZTUmFzQXgzd0d2U1k5MWp3SU1rX0xydEdySUVUemdDWC1LWEEzanE3X3JkQndUUFFmMk02eXRmSENKbnVEVW5GWFFKWU5seTczMw?oc=5"
-        },
-        {
-          "date": "2026-12-03",
-          "title": "DR-Tulu2-4B vs Qwen 3.8: Alugue o 27B, rode o 4B - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85cGNMTENma2tjZTRNanZReXJWZUR0bDY1TWpSeTNvcTBvSkg4cGpJbkZRazlxVXJyZzQ1VzF3NzJHUVhGQVllTzdjYmYyUjZETnROUkcxbEVzZjhNWUJRSEwwQXhTOHNS?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -186,6 +186,16 @@
         "banimento modelos IA chineses"
       ],
       "evidence": [
+        {
+          "date": "2026-12-18",
+          "title": "Hygon apresenta processador gráfico para modelos gigantes de IA - O Cafezinho",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUJkUlJ3bXkwRGlBVWlrTERkNHJTMXNpMWoyZmVUYlVsUVdrbUR3X2c0cF90T3VCek9Ic21HWWtzMTFNT2dSSEdISHVwN0JlZzdfMFdQNDBYVmR3M1p3RlVOX2ZaY0ZyUURkc0wyNGxYSjUzdDNpaTluQnFMTENWMXJXVTVwTENOcVhzWmxTNDdLS1kzeEozSFhPZHVYNW5xWWxxTtIBqgFBVV95cUxQU2wwQmx3TXJJVDNiSE9LMEMySXR1a0RDd2MzMGJCU2NFcC1ReTRFazF2MHZybUx4Z3M4emZUMUk2SW4xYzhUUjhuRXlfd2lSeXBXcTdMakdxbW1UVU1VMGhja3JMUjBwc0pBNzdTVm1aelJmVTZ5bmQ2TDdyZTIyWXpCTFlvWG05aHhHSmNNV0dLcjNLVmk5X0JEQWtBMGJUaWRkMEVyN0VGZw?oc=5"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Câmara dos EUA aprova banimento de carros chineses e envia texto a Trump - O Cafezinho",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGNFQ3BTTnNyUmVUR21XYVY0Z1VkYVpYOW0tOVd3SFpvcU1hLXJXZklRT01oVE9sRm10Q3B6R2E0OENTU0pzM0V5cURITGpNbkFIZ1J5b1NMeEtZNi1WX1dGT2JRbUEwWE81dWlMTllBRGs0d3UtNkhEc2xwMEt3M2J1c3RqYkQ0VFAxSEVLSmtwS2wybXNQTm9McC04emI4eFlKNFgzR1VTUFZDSlJjdtIBtgFBVV95cUxQaHVSNFhwLXliVDFVSUtEd3JEUTJpQzRLbnN2RG16RVZqZW14UjgxVGpiTk1nR1FSQUVhbWlyM1VjOFNqOFR2NUlyZU55QklpZ0ZOZFA3bVJZWm55eDRGeDBuUE0xX2lOZm8yV3lLUTdtdzRRc2lfRncxNklMcXNZbGZJNUd4T2xjemJaLWM1NFdSNlFzZXRVMFpXZGh2Tm1GM2dKUVdMS0dXaXNTSXhERTlvTGZ4QQ?oc=5"
+        },
         {
           "date": "2026-12-17",
           "title": "Four US states sue OpenAI, Anthropic, Google and Meta over AI risks - Meteora Web",
@@ -225,16 +235,6 @@
           "date": "2026-12-04",
           "title": "Laboratórios chineses de IA recorrem ao Gemini, do Google, para fazer destilação - Google Discovery",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaldDLU1KVFRnZksxeWJfQkxRNTcxZ1I5cC1iVnR1S2pieFdzeDFIbXFSUWh1am9uZ0lNZzJNdXBfOGZUWS1lcDJfVkFvSnJKUUZLUWxIMmtzOU5nUHVnQlZmOG5HS0F5YUJOc3dvanVjZHVheC1oUDZEY3dPeENvYW5EOWFnbkNUTktwTExtRUZlZ0NmbzZqSm9WYXFzYklCY05yZjZoSmZjemJaQ1NWSUp5WkRYbVk?oc=5"
-        },
-        {
-          "date": "2026-11-11",
-          "title": "A Microsoft se opõe a uma possível proibição da FCC aos transceptores ópticos chineses para data centers de IA - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYmdRZV9TSWR3VHpqMU5RemlROXVtOC14alE2YnhzOHN3WTBseTFvWkhnX1BFRFhISV9ad0MwOFpDaVdJYmxpcEI2aXpVRjNZZERoRlhrSXRPUmU5X3k5a0UzcUJCN2Vqd0JINzhnU3Fpb1lwcmVKUXg4clR0SWxGWUd4UzJ1SXp4Nm9fLTkyS1ZVVWtKOWtLZ0RJQUIwcTBmVEZWQkJTU0hraXVZbFUzb3dmN0NKZFJnOXFnOThzR2VOM3E3RVBqekV1TnBRZ2ljbTYtUXZjdXk4Y2l4RkE?oc=5"
-        },
-        {
-          "date": "2026-10-29",
-          "title": "Primeiro filme feito 100% em IA generativa da China fracassa nas bilheterias - Omelete",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUFGcDJvVVFKX0Zfc2FHZ1FaLXdoY1A4M003Wmd0dFlVVzJDVExWTVlvVGppeG4zZC1WSVVEVFVHeEx0UEJ5UnpuclR2RlExSWx4YTBuNGN2Zk1QUzRHQ05uTGhHSEo4UzRELWx4MzMyQzVpLVpTUmJQYl9UNU9vNkJTV0tldU14N1Nhbk5ObTlfdVN0dmFHN0hKOVpNdkw1eVREMHc5cWV3Xy0taFE?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -397,6 +397,16 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-18",
+          "title": "Hackers norte-coreanos arrecadam recorde de US$ 8 bilhões; IPOs de IA podem afetar as criptomoedas: Asia Express - Cointelegraph Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTR1VnUwOTR2SmVUSldwbzFpNTRZb05Ld1R4aTRmVERfTTcwNkpIaDVYSUhnY25YOGY4ZEFTaURpVVNCWXRkRlZxUVdpVjFZY1FPdF8tZ2ZEUDM5TkcxZGxTWmJ3X0xvT1RRcUxmY0gtOWI4dHVqVy1vbVdCeTRwNnZLSkx2b19IbllPbGRhX1BuTE1NWlFSYW5vS0htUWdUSFpWbmEyRzlibTFvRlcwSmpMZw?oc=5"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Shenzhen está a 0.3 ms da AWS Hong Kong e a 8.1 ms de Taipei. - FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFJia0k4dE5TV0pBQ3FySHlvZzFseWZwT2ZZZlFTM09sUGhmZ1JqMFhaOVRPbWFPQjZGNjYtdWMtbkptbEw0YktlRV9WazRxbmRrMVVLMFM0czdvZ0tHNDN0eG9PanNaVk9ZTktHOWlZcXFVT3E1OUZVdlI3TDBTMWdtUlJFVUVncGpwY25jajk?oc=5"
+        },
+        {
           "date": "2026-12-11",
           "title": "DeepSeek avalia IPO em Xangai com valor de US$ 250 bilhões - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0k5Z3UwVVRkdjZFZ2kzZjZpOFNvNnVpTUlab0dzVHZBVmgyZFlWNkJldWlWYmFNODhFLWpERzc3WjIxSlJrTDlSMEJOUWJPN1NXbFRRTDN6bEZjclhoQVVtWmJoY2ZELWR0QUVIbDBJbUdBSVM5dHB2VWNtYWRpZjZxS0RnaFJPaWc?oc=5"
@@ -435,16 +445,6 @@
           "date": "2026-10-24",
           "title": "Moonshot AI vale 50 bilhões de dólares e mira a Bolsa de Hong Kong - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3ZKUEN6UEgxOFZERE9taEU1ZEg0dERuN0laREhhdUlOX1pwaVlsTjdKeEpveXJveVZBQjc0YTdtSkhaeHdISFdid3djUDJQYkJRbnhEWWlvdEpyZlJLSUJfZkhNX3d0QXJaV3hnRURqOEFvVFBaMXFTSlpNaVZHbU9ReEdHLUx3UFE?oc=5"
-        },
-        {
-          "date": "2026-10-22",
-          "title": "DeepSeek capta US$ 15 bi em nova rodada e acelera planos de IPO em Xangai - InfoMoney",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3pkVW1uY3U2UjhjYXo2RWlGdWo4Y3V3aDZfZzNXMXdLYUYwUlo1WWRXUUVKZzNtWmJVZHQ1c3lZWFY3c2xpbmVKRDc4d0Zma0kzbW5PUEdIc0dNYzIxYXVlanhYTWNzNEYwUTRzWUdrLXhaVDhOZGVIT3FPU1VQM0RtVWQ0VzhneWxFRkZodk0wM1FNdi03cUNrVmFHSjRsUVJsa0JVblhQUWFVVHhGbNIBtgFBVV95cUxOOVdCdXpPbmxfYkYxWUM2aDhZOXgzbHpkbkFHOXYzWWIxSkM0V3o0VkJFLVJ6bjUza0Rfa0xBS3djQXNueWV1SUZiNUkxMzFtWm8ySEc4YXdmWVhvOGpqNldwTV9EQWk0MldXSGw4clBDNmNGMmZ6czBGd3BHNHIzc1FSQWt2c0NpYVBaM1VlU2hvLUFkcDBrSjZHZk9qRTZQSktTZGFBUzZvU2JraFEwTFh1Wkx5dw?oc=5"
-        },
-        {
-          "date": "2026-10-22",
-          "title": "DeepSeek capta US$ 15 bi e prepara IPO em Xangai - ISTOÉ DINHEIRO",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DU1ZSRkJKUHN6a0ktWGRJMm1Ja3ZwODhUdkZuQlg1WUVnUEhZckJteUFhak5LNW1mSWtMRVNkekpfRkc1cmx5d3NjS0RTSlVwaG03UlVTVUxBUGthdXhEQ2RZdEx6ajMzUXViM3hrc0M3dTNBNTk5RlRHdw?oc=5"
         }
       ],
       "title_en": "Moonshot IPO prices at target (~US$30B+)",
