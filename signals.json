@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -117,6 +117,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-18",
+          "title": "Strix Halo e Gorgon Halo da AMD conquistam vitórias em projetos, mas ficam atrás da Nvidia e da Apple - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQVJ6Q195VV9zazBWSGhSb0NSdzdmUndWRU5meXBaX3Z4bWp6dEFsOGhWa0s4eTRkNUpJbDVvb2piWlJkTmFEMkNubi1iUFU2RnVMUXZvdEpqYXVjOWY2RDlRWWVUWHNlVjlYcG9Xc09qVjRmVTJOSzdUT2E2bkMzZkpxbkdKbHdCT3pQZzA5OGQ3SGZPVXdjVGQ5N05zZlJtN3k1UGFQOHQ3azhnMnJCZ0pBQWUyWFlERHNqNDE5bXdySWhBZXVMOU40SzNLU201?oc=5"
+        },
+        {
           "date": "2026-12-17",
           "title": "GNM v4 vs Qwen 3.8: Sem Benchmark em Comum, Sem Rivalidade - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12SGJyRW00OVlzaWJIYTNYWkEzSVJNNV82dW9qM1RMX05BVDVXM01teHFRT2N1eUhPbVdCTHBoSjlJTV9UdlFUdWtnVHRxM0NxZFlHRFVfUjFTSkIzTkctbTN3?oc=5"
@@ -160,11 +165,6 @@
           "date": "2026-12-04",
           "title": "Benchmark de depuração: todos falham na tarefa R5 - NeoTeo",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGphMElSLTZIbmpoeS1VamJYaHJFeVhhX0FBVkx5NFA3eTZXZ3lRcFl0NlN6WTZhTUwzNFNDRWt3UHhNQXhmMUFCRHBaZkcwVWNMOVhZckozSG81UlBKSlBpQXJRWC1lQmg4MjI5WEpSOUJXbFRZMnhYbDFwdm1YM0EwQUNyVjA?oc=5"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "LLM Open Source Benchmark: Qwen 4 35B, o novo campeão - iMasters",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZk1lZzNPcjNfUktUeDAtRnBTdUEtUjF3eEFRdFpRbUxMbXJFdjJuMldwRjNNcXdjUF9HMkNKVV84VHZTUmFzQXgzd0d2U1k5MWp3SU1rX0xydEdySUVUemdDWC1LWEEzanE3X3JkQndUUFFmMk02eXRmSENKbnVEVW5GWFFKWU5seTczMw?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -195,6 +195,11 @@
           "date": "2026-12-18",
           "title": "Câmara dos EUA aprova banimento de carros chineses e envia texto a Trump - O Cafezinho",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGNFQ3BTTnNyUmVUR21XYVY0Z1VkYVpYOW0tOVd3SFpvcU1hLXJXZklRT01oVE9sRm10Q3B6R2E0OENTU0pzM0V5cURITGpNbkFIZ1J5b1NMeEtZNi1WX1dGT2JRbUEwWE81dWlMTllBRGs0d3UtNkhEc2xwMEt3M2J1c3RqYkQ0VFAxSEVLSmtwS2wybXNQTm9McC04emI4eFlKNFgzR1VTUFZDSlJjdtIBtgFBVV95cUxQaHVSNFhwLXliVDFVSUtEd3JEUTJpQzRLbnN2RG16RVZqZW14UjgxVGpiTk1nR1FSQUVhbWlyM1VjOFNqOFR2NUlyZU55QklpZ0ZOZFA3bVJZWm55eDRGeDBuUE0xX2lOZm8yV3lLUTdtdzRRc2lfRncxNklMcXNZbGZJNUd4T2xjemJaLWM1NFdSNlFzZXRVMFpXZGh2Tm1GM2dKUVdMS0dXaXNTSXhERTlvTGZ4QQ?oc=5"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "China oferece 100 intercâmbios científicos a países em desenvolvimento - O Cafezinho",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeGlnLWtXdmZkLVJXZHB2eWZLQWwxSjNEVklZdS1rZVltbDVXY1pFQTloZTFUTjZJT0hEakthd3Bldm9XM2RjWHJZWUhvU2xLVDVVTTR4cGpRQUJKWko3VEpTQWRHUExSQi1wN2xXc1ZjRDJ3ajFXSm9YZVVYVC1Sd0FnanVYNGxTeFdoQ0lGc2hqOXNjNHFUV1Y1Nk53Y0toUl9yQ2F1Z1ZSTkxlWnfSAbMBQVVfeXFMUDRPTEZldmVuZnVybjFBZ3FPU2tSN01kNVZWYzlBclEydFFwN2Nkemc0ekc3aTd0MTNPN2pOczRDeXZsRzJrbi1XSEU2RDB2dTJXLWdIOVNKdjJEbU5aUy1VWjNaT1lNMEtWcjBYRVJwR0o2czRkdkZoYXFVeldGVXJKdnFiV3REQVgwQ0JkSEQ5ajRWdjZHZ0pCWFJFeWM4V0E1cTlhNjlNTnBpcGwtTHlIZU0?oc=5"
         },
         {
           "date": "2026-12-17",
@@ -230,11 +235,6 @@
           "date": "2026-12-06",
           "title": "Carlos Affonso Souza: Amazon entra na corrida da IA para disputar com modelos chineses - UOL",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFXX0E1SGxWbGMtZlFxRzJhWGtKS0NndzZ0VGhkYjJ6WHc3S25yaXhFUGxRd0ZOSzk3ekNhTmpYWjMwak9TVU9nSXExUFJCVE9ITjBSbFdTenlVcFdkcFNxYUpYZVJRMWZkd0NMT0JrNlVIVE1uNXowckY3MWlrMjJMd01za0NCYmtmTnlRY1dRaEZGSTN4ak5uZThYd0xsQk5URVpRbGtvSmtNcW5BOG83NTNDdmRNRUxxc3M5V3M1MW01MXE1bDgwQmQtYmctdWxhSnFn?oc=5"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Laboratórios chineses de IA recorrem ao Gemini, do Google, para fazer destilação - Google Discovery",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaldDLU1KVFRnZksxeWJfQkxRNTcxZ1I5cC1iVnR1S2pieFdzeDFIbXFSUWh1am9uZ0lNZzJNdXBfOGZUWS1lcDJfVkFvSnJKUUZLUWxIMmtzOU5nUHVnQlZmOG5HS0F5YUJOc3dvanVjZHVheC1oUDZEY3dPeENvYW5EOWFnbkNUTktwTExtRUZlZ0NmbzZqSm9WYXFzYklCY05yZjZoSmZjemJaQ1NWSUp5WkRYbVk?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -402,6 +402,11 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTR1VnUwOTR2SmVUSldwbzFpNTRZb05Ld1R4aTRmVERfTTcwNkpIaDVYSUhnY25YOGY4ZEFTaURpVVNCWXRkRlZxUVdpVjFZY1FPdF8tZ2ZEUDM5TkcxZGxTWmJ3X0xvT1RRcUxmY0gtOWI4dHVqVy1vbVdCeTRwNnZLSkx2b19IbllPbGRhX1BuTE1NWlFSYW5vS0htUWdUSFpWbmEyRzlibTFvRlcwSmpMZw?oc=5"
         },
         {
+          "date": "2026-12-14",
+          "title": "BofA eleva recomendação da Marvell, diz TIKR - NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43Zmljc3lBaHBEMmZrS0NyUDlLTGhjM3FkUklVb0t6TERfLXg2REdyLXI2ZDF2eW9IRnBqYThTVC01M3pEVW1uS2JXVlJhdlE1TVR3cHZ6enhGcW8wazBYb29sLTY0T2pQZGstQ3NOREtFRDdNM3BrMQ?oc=5"
+        },
+        {
           "date": "2026-12-13",
           "title": "Shenzhen está a 0.3 ms da AWS Hong Kong e a 8.1 ms de Taipei. - FourWeekMBA",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFJia0k4dE5TV0pBQ3FySHlvZzFseWZwT2ZZZlFTM09sUGhmZ1JqMFhaOVRPbWFPQjZGNjYtdWMtbkptbEw0YktlRV9WazRxbmRrMVVLMFM0czdvZ0tHNDN0eG9PanNaVk9ZTktHOWlZcXFVT3E1OUZVdlI3TDBTMWdtUlJFVUVncGpwY25jajk?oc=5"
@@ -440,11 +445,6 @@
           "date": "2026-11-19",
           "title": "IPO da Anthropic abre caminho: 4 empresas de tecnologia que podem abrir capital - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Od1V6WUZxQTE2U2ZtY25MQ3pvNzF4ZjE1b3g3V3AzbVBjWGh3bVFvdVJsZDZzM0p3bFB0eUdNVTJzNGJjazdVUFZpYThrem5sRDVZckN2SU1UdEhNMVk5NGRHTkVrUQ?oc=5"
-        },
-        {
-          "date": "2026-10-24",
-          "title": "Moonshot AI vale 50 bilhões de dólares e mira a Bolsa de Hong Kong - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3ZKUEN6UEgxOFZERE9taEU1ZEg0dERuN0laREhhdUlOX1pwaVlsTjdKeEpveXJveVZBQjc0YTdtSkhaeHdISFdid3djUDJQYkJRbnhEWWlvdEpyZlJLSUJfZkhNX3d0QXJaV3hnRURqOEFvVFBaMXFTSlpNaVZHbU9ReEdHLUx3UFE?oc=5"
         }
       ],
       "title_en": "Moonshot IPO prices at target (~US$30B+)",
@@ -466,6 +466,11 @@
         "China AI inference capacity"
       ],
       "evidence": [
+        {
+          "date": "2026-12-17",
+          "title": "Memory Market To Soften In The First Half Of 2027, DDR5 Prices Could Fall To $1,700, Says Citi — MU, SKHY, SNDK In Focus - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPaERCOU9NbmFRN01CQmw4LTVyT1BWZ1MzX19xanBjVmRRX21pU25iLTI1MnBLbGNvd2pqQWJPWHIzSFhXdXc3UUpwTG1iRnFlNGRNMmozUzEtNEFOenFDOE5TZmpQb1pmc1FWS3k1cXNjUEI5WXdDUlhWcS1xQTBEQUJ0QWRXSXA5WVJIbFVwSHlNX2xHV2N1aFhFbzNwbzlPWnpIeGVFMTVfd0FyR2d6VmtFSzFmalRPUlVFS2xvUWw5TW5zTzk0TTkzV2VwQzdNNjF0dGs4NFRTaDFQV1pmQ0NTOUNld09FMzN1LVktX2Rma0RvNE5obTl2Y1hldHBmVmtZ?oc=5"
+        },
         {
           "date": "2026-12-10",
           "title": "Why are CoreWeave, Nebius and IREN stocks down pre-market on Thursday? - TradingView",
@@ -510,11 +515,6 @@
           "date": "2026-10-28",
           "title": "Why Is Micron Technology Stock Surging Wednesday? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZm9wS0pxOHFnaG5CYWhKNjduWDBQMmFkMEJkaE13VHlWSEduRWl0U05RVWVSQXREOUkzUlQxMEdRby1JUnYwWDVpdEtGd3FTa19KaXRxck16N0pDbDRJQjVLVThHcTZvbkxTYUFtcHhHdTMtamxCd0ZhWHZ2Ul9IaGtqVkFBSWgyMm96M3NsWWRyakVBVm9hdFF5OHBuY3hxaGNJX0ZFQzV4Zw?oc=5"
-        },
-        {
-          "date": "2026-10-27",
-          "title": "Compal and ARC Cloud Forge Strategic Partnership to Accelerate Large-Scale AI Infrastructure - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOajRFbDR6Y1B1LW1YVkV3UTh6NEtfam5IQWZLTG9FdnRmYUFUSThQSDNPLWtQNG1ndDVOX3E3cXJaQ3RRek5jZWpFbTFhRXBJYjBrQmhfMFhOV2prXzdqb05sUDYycllrMUlCQ2dTUWNRT0RaV0Vrd3plRllWdnA0SURXMFRvSVZQRWVxX0hzZVhXQjNhb0wzY0d1TkVxbVdqZDdfWXdNMnFJU0xiYjE3ajVJblFIR18xcnFvVHotbWp1YmRJRkZxNUpHSnp5ajdWZTR6WFBmNmh3ajctZGx4aFRMWENsNHM?oc=5"
         }
       ],
       "title_en": "GPU saturation verified as genuine",
