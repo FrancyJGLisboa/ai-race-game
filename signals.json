@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-19",
+          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
+        },
+        {
           "date": "2026-12-18",
           "title": "Mistral 5 vs Kimi K3.1 Pro: 47 a 40, 7x a velocidade - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PUWFGcEg5OGYzczNTV1FLYkd2YnFmTkpmQUNWZjRfemZyR1BIQVM4MXo3RmEyTmhmYThma3NIeV9nVFZBekFQZU9BdHZ0T2tsc25WSnVQa2xwbkdSZzRHam9YRnQ1VG96VThDLQ?oc=5"
@@ -55,6 +60,11 @@
           "date": "2026-12-18",
           "title": "Mistral 5 Nano e Flash, preços, tamanho e licença - Meteora Web",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnFOdm9wN01HLXBCXzNmY2xnNWhkNUVlRjJoWnRLMVp4S1JXaDFYcHpUbFlEdzlXNmZvaEU1OFBEai1mWU9fZnlTcFdnQmNuNUlaU01OWlBrNHNYR3h6MVBBYTdsU2cyY0VlX3RNYlpXbEZQWEJSb3lGRF9NSm1sMUhQUktMX1FtMEhqUFBYeEFFdHNBZV9vRmh1UEQxVThOdXRVYjYyQnRUZw?oc=5"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Melhor IA Grátis para Programação em 2026: DeepSeek V4 Pro, Qwen 3.6 e Kimi K2.6 Testados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4R3h0bjVYYk1tWGktYzJaX19XM19vUWJYNVBhZGVHbS0yYnc4aWVaWFMxTkRGWDhMckpZc2E4TW13cFFQM01uejhMNEV0eTBycURmaVRITXJfTmlJNkFkZW53T21lczNX?oc=5"
         },
         {
           "date": "2026-12-17",
@@ -85,16 +95,6 @@
           "date": "2026-12-16",
           "title": "SAFE AI Act, o rascunho não isenta os pesos abertos dos grandes laboratórios - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbU9IM2lNaU90YTZpemR5NzZsOFBjTzRhUEs2NHZSWkRjdW5tekxJNk4tcnZqMmF1cUxkZFlFZmJ5RXBJNWRvRGlnRTBzcTZrM3c2YVlMaXFYQ1NwUm96VGxOMEJQcjJ0MjdITUZtdndzZ3Q5bTc0T0hZZ3luZHFkSFNwc1B0emVPaHpORkhNbVdLZnM?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "GPT-6.3 Astra vs Kimi K4: um confronto sem um modelo - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wakpIbkI1dnc4VVNkTU5sWTJHQ05Ob0lYak9GTHVaRGdXcnY3dDFRYzk5RTFNUEZFV1FKZWpuR3NEMzZWdnFRcTUwcTFWcHVESjZweENqRlVuaWlGeEV3OFZGN0VoOGNuN3c?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "IA chinesa: os melhores modelos de 2026 comparados - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aRnQ3TUxaTFlHRmtUbU1JUDhlZUxWRk55RVh6MFEyZG9ZVU4xX09jcXRJcVg0LVdJQXgxckxEak0xZ3hoWVd4Y3pOcWMxOGo3SzNVcmd0VUs5RlREcFhDOQ?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -142,6 +142,11 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vaUx5dXNPWTduQ2hRWm9MYmhrbnVKdURfa2R4cDYwcHVIc2Ftc3IyS3BmVHBaYkZpZkFSVnhkOVhHTEhvR3lTVVo2TmdnRGZYcURIMDRPelFmb0x4OUxxOUFpbEd0UQ?oc=5"
         },
         {
+          "date": "2026-12-17",
+          "title": "Mistral 5 Flash vs Qwen 3.8 Flash: Teto vs Prova - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15YzZKU1FYT1FXZWoydE5FdllyZ1cyY01LeVRzNFJDbVBod3BaMDFLS3lvMlVxdjlPeXZwVjlRVVc0Umw4WmF6cG9hZUN5M184SE1JWGl5V2NHZHpORHV5bEo0bXNpdEoyTWpfdU5Qb1hUcFhJbXc?oc=5"
+        },
+        {
           "date": "2026-12-16",
           "title": "Gemini Titanium vs Qwen 4 Max: 4x Entrada, 6,7x Saída - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SVnA1dDV4ei1KUVlDWXRSMW4td0FpY0ZEaXBMNERYeWkzNS1WbmRaZnJNbm1XT29DOGRRWm9kZlBWbjhPT24tbW10YmpXS2VLMmtfdXo4TGpOdGpUaHpyc0w1Y1NUZzZyLW5YbWx4Zmk?oc=5"
@@ -160,11 +165,6 @@
           "date": "2026-12-09",
           "title": "Alibaba lança Qwen 4: IA local com menos exigência de memória - PCGuia",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWFk4UW1ZWTdrQjNFRE4tNDdONFVXaGp3WDh2NzQtY0pxeVplbl9odlRzYTBidmdNSzJ2NHk2Z2hZbmtMSnJ6NE5MeGVvOHJZR0E4aHNWQnhkWkNJZ0Q4Y0xkbHl6OWg0dmktb1Y0YVJPNkxQcE53NTd5SS1xNkphbkY5LUhZT3pyWUlObG1RLTgzWVVjU1JJOW9IUnRiVTVESEIxLU9JMk1uQmFscGtRejI5NEN0NzhTSXJSZzducHdPSXZfZE4tMVo1X2d4RUYwU1RWeFJJNXA3czVXNllwX01CM3dpeXpNQ1FtUw?oc=5"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Benchmark de depuração: todos falham na tarefa R5 - NeoTeo",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGphMElSLTZIbmpoeS1VamJYaHJFeVhhX0FBVkx5NFA3eTZXZ3lRcFl0NlN6WTZhTUwzNFNDRWt3UHhNQXhmMUFCRHBaZkcwVWNMOVhZckozSG81UlBKSlBpQXJRWC1lQmg4MjI5WEpSOUJXbFRZMnhYbDFwdm1YM0EwQUNyVjA?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -327,6 +327,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-20",
+          "title": "Órgão de cooperação em inteligência artificial liderado pela China entra em operação - NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yWDc4d1BxdEhyejllcjVydnNDSTlIdUw5T0dNaFBqOEVGeC05eHFqaUN1OUhQR1dBOGFUX0lSN1hnQ3ZtUU1PWmJKMmY3Y0VjUG5jM1V0NHJjZ1JwMnFkcWpUaUs?oc=5"
+        },
+        {
           "date": "2026-12-17",
           "title": "Tecnologia chinesa ganha espaço nos planos do Brasil para alcançar soberania em inteligência artificial - Diálogo Américas",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeWtsMFhPeGppTWszVzJQQWVJTVF5aml4dU9abjNJbXBIVTdZaUZJZGlLNm82N3daRmMzZ0ZlaGpqRHZCXzQ1dlRRamNBLXVzZThILWVOZzl6YjdKdEdSaEtNY3BDd1hjWlRET1RxZF9rSW1QTHVTOXAtYlkyV3Zadk9jSnJnaHNEdlVkcFVBOGdZbzZiTF9ic1FNYmxEWWVpWTBrTHZvb3RMejNJOHRuc0o2U2cyQXlvclBoWC01bENtNFFRQkdyZE5ISzhqNGxXaV9HbEtuRXUxTTE2cl9IN2Fn?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-08-02",
           "title": "Waico e Pax Silica: entenda disputa entre China e EUA por futuro da IA - bombabomba.com.br",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUtZaVFWdzRhSENOUzVYbEpINWZvMVJxV01Ka0hreUFlN0NsV1dQTkltRmRmNFpPWk9tbXdPNTFDeW84TFpwaWNFazhUek80VEExbm9FZE9hcXgtbUFMaXhCN05UU1dfb0dBak53bjk5Z1RTbERGZnJXVDNfQnpNYVdlWXZhODdSN2pZelF3LXExOGVIVVFicUtUam0?oc=5"
-        },
-        {
-          "date": "2026-08-02",
-          "title": "Brasil E China: Uma Aliança Estratégica Para A Soberania Digital Em Inteligência Artificial - portalgurupi.com.br",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNGdJTjlWakdTdU9jdGhCWHIwMFNUc3FtSTdjcXZDd2NqZWFaek1sMmNkdGJWakkxdG5rRUM3LTFLT0lpYl9IekJMVS1vWFFDanl1WUttVXE5Mi1UX05lX0RfZDJBVWNncW5EY1Z3dw?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
