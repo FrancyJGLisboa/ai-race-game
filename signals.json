@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,9 +47,39 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-21",
+          "title": "GPT-Ada vs. Kimi K3.1 Pro: O modelo que a OpenAI otimizou - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tN1poU2hzQmRZTV83aGhHa1YtZ3NpMjZWRS1WbUJ1T1U3XzBKWFF0ZkllZ2ZhajA5MzlNNThrUjdhSU5FV1F6X3Rnck8zVFZaQVlEV0VhdHlYWWR2aGtBN0E2a1EzWUpzYkE?oc=5"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "OpenAI Voyager vs Kimi K3.1 Pro: O Modelo Que Eles Otimizaram - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ta3lPUGhQN3FoYzhxdnNRemJFYy1nX2dPR3RVLU9MNDc3TVVNWkJJcGt5RThGdVRDZ0N5VXNCejVuR3JTSHFpdFQ4QjZva3RBeWg3TDJScVJaaTlPT0VGWW9mOXFWY2VYR3c?oc=5"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "INTELLECT-4 vs Kimi K3.1 Pro: Preço, Especificações, Benchmarks - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVjFEZktRTExGbUlmYUhQMGtoNGVwYlkyOEExNjJFT1NTaFpVVnFxWmRucFlJM0xmc2tqWHZtQ044TXE5bTl2TkdMNFl3dllEVHZXYzZtcjlMTGtNdml1NWl6M1dESWtBdmhWZUFfVQ?oc=5"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Vazamento do Kimi K3.2 Flash: o que os primeiros testadores estão usando - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkSnQxTFVKRUFFeVJvQkRnNjBIMkNfOGNKb3BMT2oyVXBmMzRhZHJucWM5VkVHaXp4Z1d2RkVqcEtTR25FS0hqUWZObFVpQjRLa055RkZxMTdVMHVMZzJGT3J5QWQ?oc=5"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Olmo-Research-Preview-72B-A4B-Base vs Kimi K3.1 Pro: A Form vs 1,56 TB - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa1Z1eVJIelAtY2IwM1YzWWc1a01DSzQ1ZjhiQ0lsalRZeFNoanJQSjc0eHc1OUFGMGhrMjgtMEh2UEQxUk9qSlExVjROX3BQd0tpYnBkSzN0bTdTOFVEcEVzTnJ3Vkd0NU1OMklYeTh1YzU0MVhyazNyb1o5Um82dm00RG11TWg2aHVtemN3?oc=5"
+        },
+        {
           "date": "2026-12-19",
           "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Preços do Kimi em 2026: planos, custos da API e nível gratuito - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRnhpQU13UklUdnNGc1BNelB0cFhkMFc0c2xaM0VnbHppS0h3WDFrRDZTZmhxckxkWHJ1bDlfZ3BFbmt2UUxHbFA3SQ?oc=5"
         },
         {
           "date": "2026-12-18",
@@ -65,36 +95,6 @@
           "date": "2026-12-18",
           "title": "Melhor IA Grátis para Programação em 2026: DeepSeek V4 Pro, Qwen 3.6 e Kimi K2.6 Testados - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4R3h0bjVYYk1tWGktYzJaX19XM19vUWJYNVBhZGVHbS0yYnc4aWVaWFMxTkRGWDhMckpZc2E4TW13cFFQM01uejhMNEV0eTBycURmaVRITXJfTmlJNkFkZW53T21lczNX?oc=5"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "NemoChonk Flash vs Kimi K3.1 Pro: Comparação de Pesos Abertos - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGZrd0ZRMC16M2pGSTBIRUluUS1TaWJia2hMVm80dXlobkNjUUktdVlhRGJwbVQ0UlpISHBiWXRsV0ZTNE1hc0JJQ0YtN2NJZl9Ec2pVOTMxd0hmVmU0YnQxbG56M2xGazU3SGsyR2l5WnVjN3FXVHNaNzkwQXJWeXpHTDl5WkxtRm1ldw?oc=5"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "Mistral 5.0 Flash vs Kimi K3.1 Pro: Pesos Abertos, Uma Pontuação - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UTFRPUXdnMFhfWEpiMjdheFl5dG54V0QtS3dvV1dpT1VvZGprbzNpY0tqaUFMSkwyMjhZYUs2VXFrajAyWld4LWVRUEZJcjRKci1hUnRXZjc3X1dzamtOYjhObk00WS1tNzR1dk41MWNJc2UtUnBB?oc=5"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "NemoChonk vs Kimi K3.1 Pro: 19x mais barato, 6,6 atrás - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpb0E5OG1uTUlGU1llMHBWODBhMHp6Q0RJcWxlZk9jV3BMYXhxci0xOE92OEU1NzBKVi1rU1h1N0M2UjVvUnF4bHlvdl9WR0djNGFWdk9lb2pUOEhTdldfaHRtVE12VWloN0NzMA?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Preço do OrcaCyber Kimi K3.1 Pro: Entrada sobe 25% para US$ 2,50 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53TXFlMXhxbEJDallBN2hVeDhEb2szbXk2d0dnUnBYMDRSWUl6Zl8xLWJRRWtKekx4NnZET2hHNHhxTkVwVmFvcW9XTGZjUjl4VEpLN0lGVTRHNFlRNzZ0TjVWN25sS1l6OUN6WFV1YkJfME5aQ2c?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Gemini Titanium vs. Kimi K3.1 Pro: Acesso restrito vs. Ciber aberto - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ybmVRa2puQXpvNEdSNHRRMFBjbjNJQ1FKVlJ2RlUwS3hsb0lpdG1tZVhRNFVJVjk1c2JYMUpNdFhHaXlyZTY1U1E5NXdFd3RmSGwyR0xDNUh1SEdyOE1jNFdxN2hDX0VFQWZ4amM5NjBTdVpu?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "SAFE AI Act, o rascunho não isenta os pesos abertos dos grandes laboratórios - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbU9IM2lNaU90YTZpemR5NzZsOFBjTzRhUEs2NHZSWkRjdW5tekxJNk4tcnZqMmF1cUxkZFlFZmJ5RXBJNWRvRGlnRTBzcTZrM3c2YVlMaXFYQ1NwUm96VGxOMEJQcjJ0MjdITUZtdndzZ3Q5bTc0T0hZZ3luZHFkSFNwc1B0emVPaHpORkhNbVdLZnM?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -327,9 +327,19 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-21",
+          "title": "A Organização Mundial de Cooperação em Inteligência Artificial inicia oficialmente suas operações. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0c3WnVueW9DN3d1d3E2REctOGNIOGZURWVpQ200R0Z0ZUdHRTNDbkxDNHdhSHVaajZiajB3YmlBOUp0MzU3eS1nUmlGM01TUVZibEZBMW1UX1luUHI3Q3hGeWZPVHJFNlIwLVhKUUNvbUlMYUFOdnQwdEFUVmFMZkNDX1l0UlNIS1dONHZ2alBNVFdnTENjaG13TQ?oc=5"
+        },
+        {
           "date": "2026-12-20",
           "title": "Órgão de cooperação em inteligência artificial liderado pela China entra em operação - NHKニュース",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yWDc4d1BxdEhyejllcjVydnNDSTlIdUw5T0dNaFBqOEVGeC05eHFqaUN1OUhQR1dBOGFUX0lSN1hnQ3ZtUU1PWmJKMmY3Y0VjUG5jM1V0NHJjZ1JwMnFkcWpUaUs?oc=5"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Brasil fecha acordo de R$ 1,2 bilhão com a China para criar IA em português - Brasil 247",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmw3X0hCTHdXSXVsVHMtLUhHZlhTUHJMcVI3YmNlLVhOZkdrYnFGV29OTC1VNWx6LTJOaHgtMWNRM21TQVhIcUk5dVhYWE5rMG1xckUyRXdQNTBISXRsRWRGQ1VOZk5VcFBsLUNnTUI3ZmxFQTI3VTBKX0JJRHFPUldxeGRNTGdVY2o3cGR0MVZ3RWVNbEFEby1nOXh1SlR5ZnI0QkRGN1pRM3pVeV9TZTdyTlRBZTQ?oc=5"
         },
         {
           "date": "2026-12-17",
@@ -365,16 +375,6 @@
           "date": "2026-09-02",
           "title": "Itamaraty vê organização da China como caminho para soberania digital - Poder360",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdW5qWWY5Wng0djk1amc4NUg4WWhNU0trY2k5V2dlOFVMbXZRUm5ST1hhd1BXMFgxcEF1OGlCSkVqXy1fVTB4aUoxTDgtemVRVC1MRzdKbEtGRWlKYmR0Ymt3M2VqSzUtRUhselVHd1NSNGlaYlBPTjhhenc2SDR6Q2Y0OVp6YlY0TkNKRVlnYVVrRU5pNVpxN0tXYTdCSXJoV1ZXYjJjUTdmZUEyUmc?oc=5"
-        },
-        {
-          "date": "2026-08-26",
-          "title": "Como funcionará e quais os desafios da WAICO, a Organização Mundial para Cooperação em Inteligência Artificial - Terra",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObGRDWXNLdHQ3Z3lZcW5reG1JZGRIa2M4UjlCbGNCLS05blc2T21jVE5oOVh2NWdVR29SQnJjNE9wc3dOMEpQRGRHeWJMcmU0OEo0dS1GdUlISzlaTlJEQVNmT1U0ZkQ4WmhxX3A4NGNveEFUaU9Fb0RHYUdxT29nTnJ1Zm80VHZsdlltYmZyT0NMZzRMakZac2E0UFN6dG93U3Z2bFBGQXo1SDJ2anFtWHlnWWg4Wi1Mb3ZlalBacmJQOTdHNW85ZVdyUWtEOEJpUm9US1UtRzk4cUFUOUFyTlBiRnExQ3ZXX1l3OUh1ZzNUemFsRHM0Ukl1VFhLVEVQMFdST2tINGp5bzQtVUw1MDAyMA?oc=5"
-        },
-        {
-          "date": "2026-08-02",
-          "title": "Waico e Pax Silica: entenda disputa entre China e EUA por futuro da IA - bombabomba.com.br",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUtZaVFWdzRhSENOUzVYbEpINWZvMVJxV01Ka0hreUFlN0NsV1dQTkltRmRmNFpPWk9tbXdPNTFDeW84TFpwaWNFazhUek80VEExbm9FZE9hcXgtbUFMaXhCN05UU1dfb0dBak53bjk5Z1RTbERGZnJXVDNfQnpNYVdlWXZhODdSN2pZelF3LXExOGVIVVFicUtUam0?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
