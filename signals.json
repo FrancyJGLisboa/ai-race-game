@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,16 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-23",
+          "title": "Moonshot lança Kimi K3.2 Flash, modelo rápido com 1 milhão de tokens - Painel Político",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXkybHR2TUFHU3ZsTDVDZUJrWDkxUzJ6eWVlVFhHUDNOMTRsVE5qSks1bHE4LXlueHhaZTUxenZmYnNQbjJJa1psMnR2N3lfbXZOQ3FHSXRwa3lweWNlUjNXNkxiWHR3SE9zTXFIdFdSMGRuTVFRYWdzNlZ1TmhoNkU3NkJISGZEaVNJb2U0bw?oc=5"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Kimi K3.2 Flash: 1 milhão de tokens e preço baixo na API - SempreUpdate",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVZ2lNZVFUVTRudUxSVDZUQnIzT0x1VTFCMk5VV20yNFR5a0NxRHkwV2RtOHAyemlKZWNaZmxFaldBMEJ6dlBxbmp1ZjVpLVI0SlRQcTNoQnl3cXo2X0xlbmUyMDRwRGRERzJtZw?oc=5"
+        },
+        {
           "date": "2026-12-22",
           "title": "Kimi K3.1 Pro no AA-AgentPerf: GB300 lidera os três sistemas - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakpEWmxnRl84RmlnYUVYTTRQdzU1U0tyQXNTd2NPZVNMUnhPYUlhRXRCd2tQYVlnWnhOWHowUjRVaGdqdHJ4MzBwWnB4UVJEbHdVRGhYM2VnSlFzSWJzY3M3bzl0NWFfVUkxXy1fdHBUblRQTklGQXhNRkwtaGhVdA?oc=5"
@@ -85,16 +95,6 @@
           "date": "2026-12-22",
           "title": "Lançamento do Kimi K3.2 Flash: anúncio da Moonshot - NeoTeo",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDQ3WFFnVk9MQkhGaDdYdHhvajExRzRaQkVGNTIzTjFnZWFSdlVJbUQ1YUhCV3NZSTV4R05YR3hOYXVUWnR6aW12ZVV3NWs2S3c5T0xvdXVsRDJFYUNOdVdKVUJ5SGx6SnZuYnpSRVRsSGFVcEM5QzlxRVJ1Tk5nNUl4amY0dkU?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Modelo aberto chinês lidera testes de cibersegurança a custo mínimo - O Cafezinho",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEhneGdJNThOQVVrX2pwaXRPYVU1c3hqM0RQRVpxOHdXSWM3SzlEMHMtSFV3WVd1SHFmSkk2c3JTbWs5WmVHQzExQ1NBY1pDQWFCSGxOTkxTaUk3MHJrd0N4YnFCVUJpazBmcFJrM3I2ZHNkMDJseWJQQ3ZKTDg1TkN0OGlhLU43MWFqRHQyRjZoeHhmRGMwYy0zWm53Y3p6V0kyZGlpUVBqd9IBrwFBVV95cUxNNDU5d0F4YWJDcGkxeWxnakJmRHNUR2hEUUJvZjBqek9MV1VsMkR4dHZFTWg3UlB1c2NwVFM3cFdoakFfZk9HdFc4N0xYSXNmZ09wSjBDSGxJMEpwUkNWNUZGVXV6UzBDLTFUMVE3OTNFLXVlNF9QSTJmMVpGYlRfZnRxWFFDUzlPX09fTFlLdXo2RTVQZVI1LXAwQTRITjdWSF9XSkUzY2hPWms1Ym00?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "GPT-Ada vs. Kimi K3.1 Pro: O modelo que a OpenAI otimizou - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tN1poU2hzQmRZTV83aGhHa1YtZ3NpMjZWRS1WbUJ1T1U3XzBKWFF0ZkllZ2ZhajA5MzlNNThrUjdhSU5FV1F6X3Rnck8zVFZaQVlEV0VhdHlYWWR2aGtBN0E2a1EzWUpzYkE?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -327,6 +327,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-22",
+          "title": "Países correm para regular a IA - Monitor Mercantil",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wemNBN0FMaGhDU21uc2ZFNUdVS2hvU2dJc3ZpNWVseDVPZDdsMWx1T0lwdHFQWTFKTi1jcTFnQlJqVTViNEd5dFJTR3hVajFHT2VUWTRZWERPV1lacVBwNG8yVElHNFpTWEp6TXcxZnp2dw?oc=5"
+        },
+        {
           "date": "2026-12-21",
           "title": "A Organização Mundial de Cooperação em Inteligência Artificial inicia oficialmente suas operações. - Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0c3WnVueW9DN3d1d3E2REctOGNIOGZURWVpQ200R0Z0ZUdHRTNDbkxDNHdhSHVaajZiajB3YmlBOUp0MzU3eS1nUmlGM01TUVZibEZBMW1UX1luUHI3Q3hGeWZPVHJFNlIwLVhKUUNvbUlMYUFOdnQwdEFUVmFMZkNDX1l0UlNIS1dONHZ2alBNVFdnTENjaG13TQ?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-11-19",
           "title": "Xi Jinping confirma apoio à IA de código aberto, mas o discurso é de julho - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVnZfRi1iMG1JbGlWVHdkM0dEMm8zam9TTjFaenlqaGlfYnkweFVRcWF1Z3JyeElMcVpCbU5JWExBNWdibFJpaWNJdllxd01EMTRqT1NIOGZibDNkYlVQY250M01qbnFhUUZKc0xJaTNYNmVzSFBYaFNwN1laMF9fMHpfa0N1OFFWYlM3Y3BHNkk2X3d3U2FqdW9zb1hLNjRJZEw0?oc=5"
-        },
-        {
-          "date": "2026-09-17",
-          "title": "China avança em governança global para regular IA, afirma NeLi - conjur.com.br",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdWVwMFhoOUlCb0VkQ2NJOHhnVWhWSjBvRXY0TUR0dlM0aUdlbndsN196a1JHNUVwVFZYdURCSW9CY0JGN21XcTNQTkg5Nl84VURPQm5qVnRHZENMdTNzVTNHeHI3d1hTeUV1LTVweldVZ253emhCNVBDNk9hbUZTNTU2MDhJR3p1QzJ6YWh2VmpOcHFMY2J1QjAzX0E?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
@@ -400,6 +400,11 @@
           "date": "2026-12-18",
           "title": "Hackers norte-coreanos arrecadam recorde de US$ 8 bilhões; IPOs de IA podem afetar as criptomoedas: Asia Express - Cointelegraph Brasil",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTR1VnUwOTR2SmVUSldwbzFpNTRZb05Ld1R4aTRmVERfTTcwNkpIaDVYSUhnY25YOGY4ZEFTaURpVVNCWXRkRlZxUVdpVjFZY1FPdF8tZ2ZEUDM5TkcxZGxTWmJ3X0xvT1RRcUxmY0gtOWI4dHVqVy1vbVdCeTRwNnZLSkx2b19IbllPbGRhX1BuTE1NWlFSYW5vS0htUWdUSFpWbmEyRzlibTFvRlcwSmpMZw?oc=5"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "GROWTH VERSE capta ¥962,5 milhões em recursos líquidos estimados com IPO em Tóquio - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUFQTFNkNnhzV3BuYmxSZnl5RWd6eXBzMURBZVNKQXRlRkpUbmFoajJvOXVtZWh1bWZ4alR2T1FiNE9aWEp3SFBkX2RiR1NxNzFaZDQzUzFwM1pzN3JMQTRDUVNJWndOcUM5RTVCMDkwSjhzenJNZWFuSnRCdkdLMkFqbXRmZ0lwTmtpOFBiQmpSNU1aSjdF?oc=5"
         },
         {
           "date": "2026-12-14",
@@ -440,11 +445,6 @@
           "date": "2026-11-19",
           "title": "Chinesa Moonshot AI cancela acordo de US$ 150 milhões para acessar chips da Nvidia - Exame",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTW1xekZfd2tLbWI4b0dhOFhsd2ZOZmM0aU5iRVpGdVM3MmNyUTNGcy1ydkoxRmZoQ2lwY3c1dkN2dkY2T21SN1hoMVlkbFBXZWNjeDljY0oyTGtTNUZvV3J1TjNnYTJOSFBrTDM5ODRQMUVTVTFIb2hLbDliXzlxbVVIc1dnQVhHTUhmWVZFVThxVWVzbUc3eWhzRkJpRTdnSVNqUmdESjVVR19IbnlxY2NVMkIwaUZlNHFTM0RmcnZ2Zw?oc=5"
-        },
-        {
-          "date": "2026-11-19",
-          "title": "IPO da Anthropic abre caminho: 4 empresas de tecnologia que podem abrir capital - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Od1V6WUZxQTE2U2ZtY25MQ3pvNzF4ZjE1b3g3V3AzbVBjWGh3bVFvdVJsZDZzM0p3bFB0eUdNVTJzNGJjazdVUFZpYThrem5sRDVZckN2SU1UdEhNMVk5NGRHTkVrUQ?oc=5"
         }
       ],
       "title_en": "Moonshot IPO prices at target (~US$30B+)",
