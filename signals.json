@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-24",
+          "title": "Kimi K3.2 Flash: a nova e rápida IA chinesa pode ser testada de graça, mas é prolixa - Notebookcheck.info",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJ6aTZLU1lvRjlLMkFJYTR0dDJkQkczSlI0OXVzWk9neWRoeUxpS2pQdHRIN3lnWWZRakNRYUJWOG11OXR2aERJekJzSjB5Tms3ZmdkcVAwQVVpQ0RSb1dGRGY4c3V1MHZzYzRESm5nd2xhQTk4Z1RJOGZfa1ZSSUdDWUdtbDRmSGtIZ0VkV0NxQlJzSV9hUkhLR2w2dkg1QUhIVFBIZWdaRGtVZkR1MHlJUVJscnZFbnJySExLX2xBcWtTZk5R?oc=5"
+        },
+        {
           "date": "2026-12-23",
           "title": "Moonshot lança Kimi K3.2 Flash, modelo rápido com 1 milhão de tokens - Painel Político",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXkybHR2TUFHU3ZsTDVDZUJrWDkxUzJ6eWVlVFhHUDNOMTRsVE5qSks1bHE4LXlueHhaZTUxenZmYnNQbjJJa1psMnR2N3lfbXZOQ3FHSXRwa3lweWNlUjNXNkxiWHR3SE9zTXFIdFdSMGRuTVFRYWdzNlZ1TmhoNkU3NkJISGZEaVNJb2U0bw?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-12-22",
           "title": "Moonshot AI lança o Kimi K3.2 Flash para cargas de trabalho de alto volume - Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaURaQVF1SzBQVlU5WWc4aEhBM1NjTzBEbl9JOHNkWEJGRURTZWtQaVhTdzVuaC1UNkdwSVd5b3ByNklHM0JZczhNMHBnN2E4M1BCZGEyckR6Nm9Yc2tDbTlYT1l4UGtlUWh4TkNuOGcxN3FDQWFCRnFMVHpxQVlzQzNDM2FKa2M3Xzg3TDdjZjU?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Lançamento do Kimi K3.2 Flash: anúncio da Moonshot - NeoTeo",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDQ3WFFnVk9MQkhGaDdYdHhvajExRzRaQkVGNTIzTjFnZWFSdlVJbUQ1YUhCV3NZSTV4R05YR3hOYXVUWnR6aW12ZVV3NWs2S3c5T0xvdXVsRDJFYUNOdVdKVUJ5SGx6SnZuYnpSRVRsSGFVcEM5QzlxRVJ1Tk5nNUl4amY0dkU?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
