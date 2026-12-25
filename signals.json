@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,54 +47,54 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-25",
+          "title": "Gemini Helium vs Kimi K4: a Moonshot lançou o Flash, não o K4 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTkFWQnBzcXVWY0JqSWNJSW5OZTRmTVNjZjF0a2VHLXdCa2xCRzhJWWJPdnl3dk1MNW9qOXhsOWxqZ2JEY0wxY1pDTHJkMlJBT2RFT2FZUHFWSXpGNTdTdGRYY3JEYnJqWWc?oc=5"
+        },
+        {
           "date": "2026-12-24",
           "title": "Kimi K3.2 Flash: a nova e rápida IA chinesa pode ser testada de graça, mas é prolixa - Notebookcheck.info",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJ6aTZLU1lvRjlLMkFJYTR0dDJkQkczSlI0OXVzWk9neWRoeUxpS2pQdHRIN3lnWWZRakNRYUJWOG11OXR2aERJekJzSjB5Tms3ZmdkcVAwQVVpQ0RSb1dGRGY4c3V1MHZzYzRESm5nd2xhQTk4Z1RJOGZfa1ZSSUdDWUdtbDRmSGtIZ0VkV0NxQlJzSV9hUkhLR2w2dkg1QUhIVFBIZWdaRGtVZkR1MHlJUVJscnZFbnJySExLX2xBcWtTZk5R?oc=5"
         },
         {
-          "date": "2026-12-23",
-          "title": "Moonshot lança Kimi K3.2 Flash, modelo rápido com 1 milhão de tokens - Painel Político",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXkybHR2TUFHU3ZsTDVDZUJrWDkxUzJ6eWVlVFhHUDNOMTRsVE5qSks1bHE4LXlueHhaZTUxenZmYnNQbjJJa1psMnR2N3lfbXZOQ3FHSXRwa3lweWNlUjNXNkxiWHR3SE9zTXFIdFdSMGRuTVFRYWdzNlZ1TmhoNkU3NkJISGZEaVNJb2U0bw?oc=5"
+          "date": "2026-12-24",
+          "title": "Kimi K3.2 Flash empata com o K3.1 Pro em 43 no AA: 5 à frente do DeepSeek V4.1 Flash 1214 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaGU5N0I1OEZWY1owQXhPVVJYVlEzQzZhd3picU5zM1ZRdE5MSFBia21SeXN2anRGa0J4RFFXSUQ0eS0wZGxMRFhvamdWcllpWEVOSlM3aFhSazJpVlV2cWRhODk3dw?oc=5"
         },
         {
-          "date": "2026-12-23",
-          "title": "Kimi K3.2 Flash: 1 milhão de tokens e preço baixo na API - SempreUpdate",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVZ2lNZVFUVTRudUxSVDZUQnIzT0x1VTFCMk5VV20yNFR5a0NxRHkwV2RtOHAyemlKZWNaZmxFaldBMEJ6dlBxbmp1ZjVpLVI0SlRQcTNoQnl3cXo2X0xlbmUyMDRwRGRERzJtZw?oc=5"
+          "date": "2026-12-24",
+          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Qual cobra mais? - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02dFR1YTVSMEJjNUxpNno3SnNDb0pvOVVZbXBBWEV4bzRvd0hKckRPWTl2Y0dtN0NoVGlUMFlBQnFTZVRYM1I0U19lM2Q0Vkw3eVJZeTRYYU9QZVNtSFo5cjhqUm1NdUt3cjR6SGNKOXh2ek9RV1FHblJPZy0?oc=5"
         },
         {
-          "date": "2026-12-22",
-          "title": "Kimi K3.1 Pro no AA-AgentPerf: GB300 lidera os três sistemas - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakpEWmxnRl84RmlnYUVYTTRQdzU1U0tyQXNTd2NPZVNMUnhPYUlhRXRCd2tQYVlnWnhOWHowUjRVaGdqdHJ4MzBwWnB4UVJEbHdVRGhYM2VnSlFzSWJzY3M3bzl0NWFfVUkxXy1fdHBUblRQTklGQXhNRkwtaGhVdA?oc=5"
+          "date": "2026-12-24",
+          "title": "GPT-Ada vs Kimi K4: o K4 não existe — o que comparar agora - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnTFgtcUdsbHdjUGtVN1VHRGlsVkZHSmxxZlZYUUd0Yno3N3ZpSnpZdnVJSVBIbWRLaFI3V3hyMndWb1kwc1NnUmdOblF6WjRaS3hjMlVTQ3E5elJfc3dYRENR?oc=5"
         },
         {
-          "date": "2026-12-22",
-          "title": "Chega o Kimi K3.2 Flash com 1M de contexto por 0,30 dólar - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LMWRDQVYxeEYxTkZreFYzZllWa3pUWEl6cDNZMXQ2eW5pbWJZYzMxZVZFMUNlWkFwdGdTU2p5OXRoa2pOZ28zTzFFQkpwZVdfUE0tUXpjeTJTVHY5bks3ZmxVclBGZHdMYUYydWpqOWZ6cC1VTGd2SWl6U1RBVE0?oc=5"
+          "date": "2026-12-24",
+          "title": "Kimi K3.2 Flash vs K3.1 Pro: empatados em 43, muito mais barato - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2V0tiamdLTGswQ1lhZkVkZ291MUozUmg4eW83R2sxQTM3MTlKaGlBckZJVzJMZVY1NTVxVm9naF9PNHVYdkxzal94bVVZQ0VDOF9sR1ViRTRuVktpWU52X0FGSkFIelBmd0d2WS1Va201MXQ5?oc=5"
         },
         {
-          "date": "2026-12-22",
-          "title": "GPT-6.3 Astra vs Kimi K4: A Barra que o K4 Precisa Superar - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZkZRbDAyR01Zc0V1WEk3MWctS3h5ZlUydVg0a2tsLWxLQ2JURUxXdDJDVjJ6WjJWcnNKNW1Yb3FFaVhfVDRnN3pGUGxmMEZLVFhCc1k3OWFURExhLWVGQ3l3?oc=5"
+          "date": "2026-12-24",
+          "title": "Kimi K3.2 Flash vs Kimi K3: 10x mais barato, não é um sucessor - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zVGc0amRxa3FzTDVqdlJWeWYtVGktWHgzd0RkUl9UNTdKRWpVbFc4Ym1Ca0hObW5XNEZsekVWRlo0S0VOdmJva0ZiXzhreGRITS1NaW1rLXpmaGR3NDVBN2plVHZkS3BZTUJSbA?oc=5"
         },
         {
-          "date": "2026-12-22",
-          "title": "Kimi K3.1 Pro vs DeepSeek V4.1 Pro: um Modelo e um Nome - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tNWI1X29aeWRvbktIbVpvM3Zkdl83RzgtOFMxNjNGUE5YM3pPb212b1RwZ1kzUDk2TWkxdFdtMGNUaURRbnMxX3pEU214TktPaURmc2RoQ3ZYbFRfVVhSRjFfWkI2ZGw3LUVkOGxyWVlkMDdiNXVv?oc=5"
+          "date": "2026-12-24",
+          "title": "Claude Opus 5.6 vs Kimi K4: O que a Kimi lança em vez disso - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44bGNyMDMwS3BFTThzd0c0Q19UQVNYellCN3pScjJzSno4M0tSTTNkcE1COTJVSnh3Z2xfS0M4dXhVYkh5OG5YUUNlam04b0M5WnJucXJxN0tTSWdlcUNtcXlOY3BKc2hoeThtUA?oc=5"
         },
         {
-          "date": "2026-12-22",
-          "title": "Edge0-145B vs Kimi K3.1 Pro: 145B local vs um gigante da nuvem de 2,8T - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PdWk3QUNoeU9zWmd0bl9zcmJzZWJVVUJwWWFySWdYSDhDXy1NZHBnajVGQWl3MjFJSVJlQXBYaXh2aHZBWkV3RUJDUENBekVjWndKeWJaVGsxYnVSZXJpczJub3JTU09FWXVmUWZn?oc=5"
+          "date": "2026-12-24",
+          "title": "Lançamento do Kimi K3.2 Flash: contexto de 1M, US$ 0,30 de entrada, AA 43 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYWJBUVVmejJXREdsbHE5R3pCb20xWll6VXRnN2FyQnp1QVRMX2J2eTJTckhjaEVXNGNYZHJtMWs5MmpSVVhYdWlmNG03SVhFNEFXQi1sWllubGNHWElIcHRWQWNEdTdl?oc=5"
         },
         {
-          "date": "2026-12-22",
-          "title": "GPT-6.2 Cyber vs OrcaCyber K3.1 Pro: Um Quadro Compartilhado - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xXy03V2ZDdFJudHZaSGhleVF0SHVMM2QyekpLaUFwemhvcjhwSl9veGh1SkVWTHZfQVlQY1ZibFg3eldReHNhVGM5RkFCUmNvUnRzel9UNTB6Vm11RGtPekI4SFZaUHNUaDczaEpVNFd0SUdZR1B1SQ?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Moonshot AI lança o Kimi K3.2 Flash para cargas de trabalho de alto volume - Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaURaQVF1SzBQVlU5WWc4aEhBM1NjTzBEbl9JOHNkWEJGRURTZWtQaVhTdzVuaC1UNkdwSVd5b3ByNklHM0JZczhNMHBnN2E4M1BCZGEyckR6Nm9Yc2tDbTlYT1l4UGtlUWh4TkNuOGcxN3FDQWFCRnFMVHpxQVlzQzNDM2FKa2M3Xzg3TDdjZjU?oc=5"
+          "date": "2026-12-24",
+          "title": "Inteligência artificial chinesa domina 83% do uso de modelos abertos - O Cafezinho",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVJlUnFDSnpsRVF5b0RkeE5QQkFMc2ZVQzJWV3NpSmhkNnBzcXFjQTJUSGJDdE9ZSzlmbE0xdEZibmU1ZGZXNjRxcWlPVzdVdGVaUnUwaW5JeDZMQWstQ184a2lHVjkydHhtcDdhZ3lRbEY3MXd1elZ1aGdMc3RPYmpMeExiaXRWZV8yemZrZU8xX3dEWHNGLXgwTmpGN2dEdkM4NUFaaEltZ9IBrwFBVV95cUxQaFpXLVdNdVhKbU1wY0lIeDUtbFlIR25LRFh6ZWY3Nzk2X3o5V0xhWGx2aVpqQ0JlbmpGZlM5Z2dQcUNGbTlPQ3gyS0VYS0huRFloT21nT2V5bVpVSGhoUHRhS1ZWeUJKSmpab1paQVM4Wk9FYWFYMXAtX3gxN3Zmc01kc3pNeEhuTHRwbEx1cl8xci1ISk44Y25EOS1jTWhCRW5ub1NuOVhROFBNZWRR?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-12-25",
+          "title": "Benchmark de voz do Qwen Audio 3.1: resultados - NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdy1vdW5RTWlQOGJKeFJ5a3ZNZENaZUZZLTlOQXA4cGtDRzBnY19pSjZhajNWX3Y3M0o5NWFSOElJY1lLUWxpWllvTllPYkhEQW95RUV5YXZIYjZqQUZselo4ZkVuQjIzWWdTSzVDb1ZtVkxrY3BjT0l4WHFfNGp6ZHFPNklfb0JUX3kwRy1yYnY0dDlPVWZPOUEybE1zcURZ?oc=5"
+        },
         {
           "date": "2026-12-21",
           "title": "Video game atrai agentes de IA hackers retardados 2.7 vezes - Cryptopolitan",
@@ -160,11 +165,6 @@
           "date": "2026-12-13",
           "title": "Qwen 4: data de lançamento do Qwen4-Max (16 nov. 2026) - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ORFA3Z0MzRkwwRVAtRENDU3BfbTVlZkdqMTVzYkZRNURodlQ2eHJLc045aHF5NVlnaXJhS0MxbE9vQjNJ?oc=5"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "O MedGemma 2 sabe ler um ECG? O teste com 20 traçados reais - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPanVXemxIdU1oUkJXQ0VmcGlrTU9hNHAwSXg0V3UxQm1qdUdhYy15Rl9HTDNYZ25ocVhTVFBmWl94c1R1QVdIX3JMUThveHk3dDg2NUZocmJkRDVFWlktbl9KZnZfMnpieU1DTlotc3pmRFY3UFRrVzNaNlNPMHFabERMX3B6YUk?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -186,6 +186,16 @@
         "banimento modelos IA chineses"
       ],
       "evidence": [
+        {
+          "date": "2026-12-24",
+          "title": "Midday Need to Know: Rare earth stocks slide, diesel prices fall below $5 & more - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalh1ajZUNlJ3RXRUZXcwOEtVWG5ROUM1a1cxWWluaURuQlNkZzBnT1Zsa0N0QWJZV3B2YVNLcng3dEdGU1ZHZEdtdnA5ZmtyQzFCSDUtSEhadHZnSXhadTBic1doOTA0ZG56UkFSaGQ4OElFUUpER0h1NHRRSTM0SEp0LWFzQ0JJZmtWa0tjVWpZSlh4SllVLTlaeWFZNGNVSDV0c0pwRWtNNDdST3VwUTd3MjBFMXZGcjFsakVkZDh4N3ZYUXFEbWRKSFdBYUNOODhj?oc=5"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Revenda de contas do Claude avança da China ao Sudeste Asiático - portalcripto.com.br",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdVlOcVktRS1CSmtnY3FSZEYxeWF0N1dQVzdsUU05MGdMYlFIa2t6eFZiN1lRNF9aS1pDY2c4OVhPUkRQYkNla2kzbU1pcVhkbENlTjF5WkdBRTFCRjVFOFdqTzFJYksxeDFGOURpRmQyVHBkX28wLUp4Y2ZwVGZqek8tN0JSX3lDRkNNNGdRMmZNYllVbmRseW8tZzBaSjZ1NE5qMjZJUzQ1VnM?oc=5"
+        },
         {
           "date": "2026-12-18",
           "title": "Hygon apresenta processador gráfico para modelos gigantes de IA - O Cafezinho",
@@ -225,16 +235,6 @@
           "date": "2026-12-07",
           "title": "Amazon entra na disputa por modelos abertos de inteligência artificial - Ubiratã Online Notícias",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3lzdkRlclp4dHEwZWd0b2tlLUhlZE9zV0wxM1N2ZzB3MHQ2bnFkQV9Dd3FZbDBVWld3eFJCdFVpcVhDTmJNWFdQSHRaV1hLTWp5VVNjaXV2cUNmTEQ0TEd4SWtYRjNiWWEwcVljVmFQT29KX28wcmZhMzhGU1REbldoRFBsTnRXNHlHbTFiRmVEaUtjVm9pdXBVTFk3b29EOEE?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZEoySjVqOWM2TlJLOGdSOXMtNGVyb3p6a1JrQlJpcjhJWXNXQ2NUT1hsUThucEFVOVZaREhabE1YZEJNMk1mUFJyUVhDRlgyR05NdTRxY2FnVld4bDZ3N3ZWbHVZZDlVektWczdua2xYOERHazJBMXhQdllrcUxYTUdCN2ZkNHBmT0tDbnZyUjVLOTFtZ2VaSTFEcU5kY2NRQWo5ZEpUb0xRamJMM1JLMWxrMTloX3FWc1VNWG9MSUo?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHV0bTE0YjN0UzBrOXowTHFjSzlJOG1QOEZkN0hkdWUxbzNuc25NSmwwQWhhX0dFTHlfaEVQbmZtU1JIb1hkaGltdUZDSURNWEI0YUJMOWZtQndweDBVVm5KRjJZLVJqdlFuOHB4V2dGOV9ORXAtYUctZ3FXSDM4UXRMM2lqdzM2VWd5bFlDUzRSOU5TWGZ1dGt2MjMzR2JJRUZsZF9ZVVFEZ3VYZ1VIUGRzZDFDbVdYQ0l6T2c5R0QxNkF6ZjdBdFg2X3JuYXFSbWhWdTRLQnpnZw?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
@@ -256,6 +256,11 @@
         "China open weights flagship"
       ],
       "evidence": [
+        {
+          "date": "2026-12-24",
+          "title": "GemJam: skills open source do Google para IA musical - iMasters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTNIY1BUUW92V3F4emtiYnVuTC1Lc0NOckNrdWp3dnA1OUhSOEhqYzBQZFJmcmR6LWZQblhsVGloV1Y1SkFsM1dSS3U0ZE9CMHR4WTZ6OGk3M19EczZ6aVlQclhtckY5WjFuVU41WnJsUmFVQXlqckdybWp6VXVaVXFUOExNdmh2bXZweVI0RW5uVlktOVVvS184elkwV2kxZ25fTmxvNnZGblFfTWVXWQ?oc=5"
+        },
         {
           "date": "2026-12-11",
           "title": "Pesquisador de IA afirma que o governo e os laboratórios de ponta estão se movendo para restringir modelos de pesos abertos - news.lavx.hu",
@@ -300,11 +305,6 @@
           "date": "2026-10-20",
           "title": "Navigating Open Source Software Development in the Generative AI Era - Linux Foundation",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CZlBPRHZROEx0b1dpWjZNWG5OSGVsVFFIN0pjM205ODdYbzRhMFg0dG1Rc1RrNGxEbkl6cU1vMXY5Szg0Q2ZmXzc5Tm55ZUJyUmVlRXJqSHE5TjNnQ19ZMmRaT0tUNWhyNkRXMGpSM2hLaFd6d2tpWnlrVTU?oc=5"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "Meta apresenta novo modelo de código aberto de IA para competir com a China - Jornal Económico",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHhYeTVpMHJxVlMxLWRwTXVUZjdScXAyYm1hbEMtMzZLZElINEpJN2ZueldCTy1mZFNXSWZnSWY0a00xQXBBR1l1U0FaSUVwVS1MMVpoV0s3X3hiYm5tc0Q3T1dEM05ENHNGc2VrdDg1djZqSUdKNFR0Y1BMaHhVMFFhMzZnN2t0R2NYZnVFOGJ4eU5kc3FlN2VyYU9HYlRIc25zZHBsVGNuS3p0dkFMdzI0VHdSSWZv?oc=5"
         }
       ],
       "title_en": "Other Chinese labs open previously closed flagships",
@@ -347,6 +347,11 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmw3X0hCTHdXSXVsVHMtLUhHZlhTUHJMcVI3YmNlLVhOZkdrYnFGV29OTC1VNWx6LTJOaHgtMWNRM21TQVhIcUk5dVhYWE5rMG1xckUyRXdQNTBISXRsRWRGQ1VOZk5VcFBsLUNnTUI3ZmxFQTI3VTBKX0JJRHFPUldxeGRNTGdVY2o3cGR0MVZ3RWVNbEFEby1nOXh1SlR5ZnI0QkRGN1pRM3pVeV9TZTdyTlRBZTQ?oc=5"
         },
         {
+          "date": "2026-12-20",
+          "title": "Organização Mundial de Cooperação em Inteligência Artificial (WAICO) - Brasil 247",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUZ6SEZLVkFJeHRTcFpYWDVpOVZqcG1nVU5qSWFXcF9HaHNQNTNCNGxLTlVvcjhrMmwyMW1UYVQ2VkdhV2VQdjhvRGJsWE9obEZwcVdBYzMtQ0xRdFQtcUUxYk9NQ2V5V05vVHNZcDdldEpXSFF6a056UndPYXdwVXZKM1o5MEJGMGNnR2NzaW9id1NEMnVlSDZBVkwxQQ?oc=5"
+        },
+        {
           "date": "2026-12-19",
           "title": "Brasil corre para aprovar regras de IA e entrar em organização da China sem romper com os EUA; entenda o que está em jogo - CNN Brasil",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGM1OGFvOHVfTUZsd0J6VnRLY2pUc1p2R1VmUzlpcVEyc21XaXh5TW9CZVFlMVdKQ01OTzA0eDNTZjFhMUVodndBdGp4RnFnX0ZRZXVjMjVWRnBiT1pQbFcwd3ZGVzRTVXA4QU9OMVFLWjBRTkdKY3pwTmhfYXg5WTlwV3llemlBckVjTjlFU1UxVTlsclVFVFNyMWFsTnRZRVZkWTA0cUg0cXdFWnBDZ3ZpSm1VTzI1TG12VXVzcVJCeG9TNFJ0TjNoNHV5TC1QVUYwMzUwSDNoSXZMSzB1ZHl0RENaU2VlZ0hrZUpLeVU?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-11-26",
           "title": "Avanços da China e EUA na IA podem criar “abismo colossal” a nível mundial, diz ONU - Público",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmlGTDlseEM0UVpiNGtHTk1qU2ZaRHFPYWFmLUpHWmVpTjJYbC1hV05OZVJ0Y2JqdnBlWlppVTZFZDBhU0N4Y1J2dEpudFVYLS1JVGloLXpuaDJHQThaSFpJM0F3TFkxbFFvVzN1dG9sWWJlWHpwRHd2S0lXWTBPdE5hZXNaY2lPNG1iaGh2a0pYQTZUTjc5aVUyWENVOVY4UUVmaWFnYzdLaGpfbUhTRWh6ZmdxNVhROWVUZGFpLXBxdzlwR1FDdHRjQkROaGtnZEZnWEZFU2dCZHlDU2g3eWtJUVNtV2k0Mnc?oc=5"
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Xi Jinping confirma apoio à IA de código aberto, mas o discurso é de julho - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVnZfRi1iMG1JbGlWVHdkM0dEMm8zam9TTjFaenlqaGlfYnkweFVRcWF1Z3JyeElMcVpCbU5JWExBNWdibFJpaWNJdllxd01EMTRqT1NIOGZibDNkYlVQY250M01qbnFhUUZKc0xJaTNYNmVzSFBYaFNwN1laMF9fMHpfa0N1OFFWYlM3Y3BHNkk2X3d3U2FqdW9zb1hLNjRJZEw0?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
