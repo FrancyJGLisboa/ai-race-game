@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -52,6 +52,11 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTkFWQnBzcXVWY0JqSWNJSW5OZTRmTVNjZjF0a2VHLXdCa2xCRzhJWWJPdnl3dk1MNW9qOXhsOWxqZ2JEY0wxY1pDTHJkMlJBT2RFT2FZUHFWSXpGNTdTdGRYY3JEYnJqWWc?oc=5"
         },
         {
+          "date": "2026-12-25",
+          "title": "Agent V vs GPT-Ada no MI355X: Alegação Preliminar da Inferact - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KdEt6TXl6Y3NoWnVmb2dtby1RV3NqWERfWjFZS2diQ2NlWVZrOTAxYWlfVlp2UXZNdmVMLTlMZkFnS0pXd21qTHYwNmRlSDFXX0EwOWFsdWZHZlZHM1A4cjFCMVlhZFdjMlR1alliN3FaZ1ZHSkNwUnFtTQ?oc=5"
+        },
+        {
           "date": "2026-12-24",
           "title": "Kimi K3.2 Flash: a nova e rápida IA chinesa pode ser testada de graça, mas é prolixa - Notebookcheck.info",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJ6aTZLU1lvRjlLMkFJYTR0dDJkQkczSlI0OXVzWk9neWRoeUxpS2pQdHRIN3lnWWZRakNRYUJWOG11OXR2aERJekJzSjB5Tms3ZmdkcVAwQVVpQ0RSb1dGRGY4c3V1MHZzYzRESm5nd2xhQTk4Z1RJOGZfa1ZSSUdDWUdtbDRmSGtIZ0VkV0NxQlJzSV9hUkhLR2w2dkg1QUhIVFBIZWdaRGtVZkR1MHlJUVJscnZFbnJySExLX2xBcWtTZk5R?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-12-24",
           "title": "Lançamento do Kimi K3.2 Flash: contexto de 1M, US$ 0,30 de entrada, AA 43 - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYWJBUVVmejJXREdsbHE5R3pCb20xWll6VXRnN2FyQnp1QVRMX2J2eTJTckhjaEVXNGNYZHJtMWs5MmpSVVhYdWlmNG03SVhFNEFXQi1sWllubGNHWElIcHRWQWNEdTdl?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Inteligência artificial chinesa domina 83% do uso de modelos abertos - O Cafezinho",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVJlUnFDSnpsRVF5b0RkeE5QQkFMc2ZVQzJWV3NpSmhkNnBzcXFjQTJUSGJDdE9ZSzlmbE0xdEZibmU1ZGZXNjRxcWlPVzdVdGVaUnUwaW5JeDZMQWstQ184a2lHVjkydHhtcDdhZ3lRbEY3MXd1elZ1aGdMc3RPYmpMeExiaXRWZV8yemZrZU8xX3dEWHNGLXgwTmpGN2dEdkM4NUFaaEltZ9IBrwFBVV95cUxQaFpXLVdNdVhKbU1wY0lIeDUtbFlIR25LRFh6ZWY3Nzk2X3o5V0xhWGx2aVpqQ0JlbmpGZlM5Z2dQcUNGbTlPQ3gyS0VYS0huRFloT21nT2V5bVpVSGhoUHRhS1ZWeUJKSmpab1paQVM4Wk9FYWFYMXAtX3gxN3Zmc01kc3pNeEhuTHRwbEx1cl8xci1ISk44Y25EOS1jTWhCRW5ub1NuOVhROFBNZWRR?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -187,6 +187,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-25",
+          "title": "China avalia banimento de exportação de terras raras enquanto Trump se prepara para sancionar lei sobre chips de IA - CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM0VzcWgySnNkcUpiWURXdnJxam9lNUdsZ2NfWXdLSV95SEphclRnZVpoaGpKNk40cHR6UHl3bVlzR040LWhDckpfWTYzY1FBRGV5MVVIVUcxVVh2RHo3LUZQNGswUFZVeVhCVXA3RTJhLTFPSlRCdzJJLWJuQm5wangwM0drcFBsbUVoOTE1cEtjbi1fRjVGb2VGQlRaOENpOUI5N1pTZw?oc=5"
+        },
+        {
           "date": "2026-12-24",
           "title": "Midday Need to Know: Rare earth stocks slide, diesel prices fall below $5 & more - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalh1ajZUNlJ3RXRUZXcwOEtVWG5ROUM1a1cxWWluaURuQlNkZzBnT1Zsa0N0QWJZV3B2YVNLcng3dEdGU1ZHZEdtdnA5ZmtyQzFCSDUtSEhadHZnSXhadTBic1doOTA0ZG56UkFSaGQ4OElFUUpER0h1NHRRSTM0SEp0LWFzQ0JJZmtWa0tjVWpZSlh4SllVLTlaeWFZNGNVSDV0c0pwRWtNNDdST3VwUTd3MjBFMXZGcjFsakVkZDh4N3ZYUXFEbWRKSFdBYUNOODhj?oc=5"
@@ -230,11 +235,6 @@
           "date": "2026-12-08",
           "title": "FT: Contrabandistas chineses desviam rota de chips de IA pela Europa - Valor Econômico",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVJ3THpES29MMjNRYXA1N3ZWOHd4THZqODJkbG1kZEt2VUxvbzJvN3lwRjJneXd1c0xqLTBaT3ZzQ1I4Y1o2NWg4bjdQXy1TanFEUmptWnZBa0JxRGpEZFZaUWZONHgyb1Fta3p0WUVNZ1RnYW1BUzV0V0RwZ3k2SXlHTU9DbmFIRlBUNUVLcm80cjNkQXJ0cjc0M2t3bnVfUEk3dFNjRkdJWlNBUVVKS3EyX1NVLTdZLU9qeXMwV1RBZk3SAdIBQVVfeXFMUGYtT3BHdEtvTlJJeXpNTVYzOW96SVJibE92b3NZdklDTjlLSkFDSVd1SGMyR0E3M3d1c0NUN283LTNDcXB1a2ZXSEdQNE15VlBTb3hSTktnN0xoSERhYWR5UVJUaGQwSVUzWjAtN3l4UDFjYk4xWlY3WF9jbkFMQ3d0NHVRNzc2MEhmZjUyMHk2dEgwR01kX0ptMzZTem1zRlRBVnE5ZjJialhiZ0RVZXZfQm9zaHJiRk80czcyUlZCaFpEbjBmSmhCVWVPV0dJRFN3?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Amazon entra na disputa por modelos abertos de inteligência artificial - Ubiratã Online Notícias",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3lzdkRlclp4dHEwZWd0b2tlLUhlZE9zV0wxM1N2ZzB3MHQ2bnFkQV9Dd3FZbDBVWld3eFJCdFVpcVhDTmJNWFdQSHRaV1hLTWp5VVNjaXV2cUNmTEQ0TEd4SWtYRjNiWWEwcVljVmFQT29KX28wcmZhMzhGU1REbldoRFBsTnRXNHlHbTFiRmVEaUtjVm9pdXBVTFk3b29EOEE?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
