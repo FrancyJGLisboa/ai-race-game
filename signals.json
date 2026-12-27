@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-26",
+          "title": "Preços do Kimi em 2026: planos, custos da API e nível gratuito - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRnhpQU13UklUdnNGc1BNelB0cFhkMFc0c2xaM0VnbHppS0h3WDFrRDZTZmhxckxkWHJ1bDlfZ3BFbmt2UUxHbFA3SQ?oc=5"
+        },
+        {
           "date": "2026-12-25",
           "title": "Gemini Helium vs Kimi K4: a Moonshot lançou o Flash, não o K4 - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTkFWQnBzcXVWY0JqSWNJSW5OZTRmTVNjZjF0a2VHLXdCa2xCRzhJWWJPdnl3dk1MNW9qOXhsOWxqZ2JEY0wxY1pDTHJkMlJBT2RFT2FZUHFWSXpGNTdTdGRYY3JEYnJqWWc?oc=5"
@@ -55,6 +60,11 @@
           "date": "2026-12-25",
           "title": "Agent V vs GPT-Ada no MI355X: Alegação Preliminar da Inferact - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KdEt6TXl6Y3NoWnVmb2dtby1RV3NqWERfWjFZS2diQ2NlWVZrOTAxYWlfVlp2UXZNdmVMLTlMZkFnS0pXd21qTHYwNmRlSDFXX0EwOWFsdWZHZlZHM1A4cjFCMVlhZFdjMlR1alliN3FaZ1ZHSkNwUnFtTQ?oc=5"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
         },
         {
           "date": "2026-12-24",
@@ -85,16 +95,6 @@
           "date": "2026-12-24",
           "title": "Kimi K3.2 Flash vs Kimi K3: 10x mais barato, não é um sucessor - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zVGc0amRxa3FzTDVqdlJWeWYtVGktWHgzd0RkUl9UNTdKRWpVbFc4Ym1Ca0hObW5XNEZsekVWRlo0S0VOdmJva0ZiXzhreGRITS1NaW1rLXpmaGR3NDVBN2plVHZkS3BZTUJSbA?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Claude Opus 5.6 vs Kimi K4: O que a Kimi lança em vez disso - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44bGNyMDMwS3BFTThzd0c0Q19UQVNYellCN3pScjJzSno4M0tSTTNkcE1COTJVSnh3Z2xfS0M4dXhVYkh5OG5YUUNlam04b0M5WnJucXJxN0tTSWdlcUNtcXlOY3BKc2hoeThtUA?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Lançamento do Kimi K3.2 Flash: contexto de 1M, US$ 0,30 de entrada, AA 43 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYWJBUVVmejJXREdsbHE5R3pCb20xWll6VXRnN2FyQnp1QVRMX2J2eTJTckhjaEVXNGNYZHJtMWs5MmpSVVhYdWlmNG03SVhFNEFXQi1sWllubGNHWElIcHRWQWNEdTdl?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -327,6 +327,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-26",
+          "title": "Rússia defenderá soberania tecnológica e acesso universal à IA, diz chancelaria - Tribuna do Sertão",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT1M3YW12TDhwdUxOM2Vqdm5oZzJ2OTdUX2lYcXZhRDRFWkxUdjk2OGxLTzg1UllUZHZBZlJDdGp0LTFLOWhzdFR4OEV3a2JlaERLMy0yZmtsVlNsRWYtbFh5NFF0blZQSFN2RVE3YndDWm01LWJIcl9xMWFmUjNiV21vMDlzY2RzalVmZXJxcHB5ZXE3azFDT0lfbTBOek4yR1NnZWYzWEpmVGcxLTFHZEczYjdIVDNMWlBjTEJFVnlka1dPNlV3OWxYNkd2UGdQZC0tdg?oc=5"
+        },
+        {
           "date": "2026-12-22",
           "title": "Países correm para regular a IA - Monitor Mercantil",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wemNBN0FMaGhDU21uc2ZFNUdVS2hvU2dJc3ZpNWVseDVPZDdsMWx1T0lwdHFQWTFKTi1jcTFnQlJqVTViNEd5dFJTR3hVajFHT2VUWTRZWERPV1lacVBwNG8yVElHNFpTWEp6TXcxZnp2dw?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-11-26",
           "title": "Avanços da China e EUA na IA podem criar “abismo colossal” a nível mundial, diz ONU - Público",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQktQYnN3TUFDaGo1YTdqZ3JmQ1Z3X0x0U3ZsNndSU0pvaEY2WlZEUDdfMDUyNGRMbjFKeFg5YS1MLUxIa2lUZ3lUZVpUc2FwYktodUhPSW5sTHlBSGh5a3FxU1dveE4xbERRUEpGajdtMi0ydVhHejRyd0RPRWZZaHVsZ2UwckMwTU42c3dzVk1uaU5CTlpRLTM4ZGJWeVVGRmhFN0tHTy13bXJvRy1TeDFEVFJidjZMbm9IMmJlNA?oc=5"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Avanços da China e EUA na IA podem criar “abismo colossal” a nível mundial, diz ONU - Público",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmlGTDlseEM0UVpiNGtHTk1qU2ZaRHFPYWFmLUpHWmVpTjJYbC1hV05OZVJ0Y2JqdnBlWlppVTZFZDBhU0N4Y1J2dEpudFVYLS1JVGloLXpuaDJHQThaSFpJM0F3TFkxbFFvVzN1dG9sWWJlWHpwRHd2S0lXWTBPdE5hZXNaY2lPNG1iaGh2a0pYQTZUTjc5aVUyWENVOVY4UUVmaWFnYzdLaGpfbUhTRWh6ZmdxNVhROWVUZGFpLXBxdzlwR1FDdHRjQkROaGtnZEZnWEZFU2dCZHlDU2g3eWtJUVNtV2k0Mnc?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
