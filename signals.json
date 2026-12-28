@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,26 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-28",
+          "title": "API do Kimi K3.2 Flash está no ar: US$ 0,30 de entrada, contexto de 1M - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51eEhnN1F5RFAwSVF3NzgzcW9oOVJHWEU3ZGdxRVNaajFnSzRNa3hHclBWSU9DNDNjVTkxeEwxVjhuX1d2ZkpINTJwaFprbmFHelY5NEhzNmNzLUVYc0EydnkzRE1wQzFlR2c?oc=5"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Análise do Kimi K3.2 Flash: 44 no AA a $1,64 por tarefa - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pN0RoQmpKcm1nTkNTRWNEMDJBRHFnOU5kRlVIWjBRTW8yN3RlT3BwUUJPcXg1VGdYMnFGUHZocFNfVm1wZ3VHS0VfOWZxRzEyenJqdklTRkZ6M3hHSlYtLUxNVG45WWs?oc=5"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Como usar o Kimi K3.2 Flash: níveis de esforço, visão e custo - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ya3lrNS1aM0pBd3p6cXNnQW5oTEdkSWtfTGJ2dThfeFhkRm1iR2xvM1RCZnBZYnU3YjJSaUNTc1d3SkFHNXlmc25EaW45QUhGWVhkT1BhNGRMS2xyWW1KcVJCUUgzcVZzVkRZdQ?oc=5"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Benchmarks do Kimi K3.2 Flash: 44 no AA, US$ 1,64 por tarefa - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80VU9hYk9waW94ZXItWHJtVWlNX3BCWE9JWEVWbnctaEU1aEUtRWU3OHhIa0ExQzlZTncxOWJGYklpbkpPeW9ZalN5ZWZxb3hxTF9wc0d0ZGNhekN1QVlibnNHOEFUZC1fQUFZ?oc=5"
+        },
+        {
           "date": "2026-12-26",
           "title": "Preços do Kimi em 2026: planos, custos da API e nível gratuito - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRnhpQU13UklUdnNGc1BNelB0cFhkMFc0c2xaM0VnbHppS0h3WDFrRDZTZmhxckxkWHJ1bDlfZ3BFbmt2UUxHbFA3SQ?oc=5"
@@ -75,26 +95,6 @@
           "date": "2026-12-24",
           "title": "Kimi K3.2 Flash empata com o K3.1 Pro em 43 no AA: 5 à frente do DeepSeek V4.1 Flash 1214 - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaGU5N0I1OEZWY1owQXhPVVJYVlEzQzZhd3picU5zM1ZRdE5MSFBia21SeXN2anRGa0J4RFFXSUQ0eS0wZGxMRFhvamdWcllpWEVOSlM3aFhSazJpVlV2cWRhODk3dw?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Qual cobra mais? - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02dFR1YTVSMEJjNUxpNno3SnNDb0pvOVVZbXBBWEV4bzRvd0hKckRPWTl2Y0dtN0NoVGlUMFlBQnFTZVRYM1I0U19lM2Q0Vkw3eVJZeTRYYU9QZVNtSFo5cjhqUm1NdUt3cjR6SGNKOXh2ek9RV1FHblJPZy0?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "GPT-Ada vs Kimi K4: o K4 não existe — o que comparar agora - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnTFgtcUdsbHdjUGtVN1VHRGlsVkZHSmxxZlZYUUd0Yno3N3ZpSnpZdnVJSVBIbWRLaFI3V3hyMndWb1kwc1NnUmdOblF6WjRaS3hjMlVTQ3E5elJfc3dYRENR?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Kimi K3.2 Flash vs K3.1 Pro: empatados em 43, muito mais barato - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2V0tiamdLTGswQ1lhZkVkZ291MUozUmg4eW83R2sxQTM3MTlKaGlBckZJVzJMZVY1NTVxVm9naF9PNHVYdkxzal94bVVZQ0VDOF9sR1ViRTRuVktpWU52X0FGSkFIelBmd0d2WS1Va201MXQ5?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Kimi K3.2 Flash vs Kimi K3: 10x mais barato, não é um sucessor - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zVGc0amRxa3FzTDVqdlJWeWYtVGktWHgzd0RkUl9UNTdKRWpVbFc4Ym1Ca0hObW5XNEZsekVWRlo0S0VOdmJva0ZiXzhreGRITS1NaW1rLXpmaGR3NDVBN2plVHZkS3BZTUJSbA?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -327,6 +327,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-28",
+          "title": "(Multimídia) Comentário: China promove desenvolvimento inclusivo da IA por meio de esforços sólidos - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2liWVBhcG5JS05QaUktOWFMVHBaRUNWenp5Q1ZIWVMwSVh1R0FoVGRLM1ZKLWVQYlpibm1QcXM4Y3RtLUs4c1ByRzFJRFZTT0NZWnd0NUNDTUdmQ1ZUS0Z1RkxqNzNHWElIUVZ2Y0NsdEZudWd1eVVEZ2NLenY2T2l3Y0ZpdHc?oc=5"
+        },
+        {
           "date": "2026-12-26",
           "title": "Rússia defenderá soberania tecnológica e acesso universal à IA, diz chancelaria - Tribuna do Sertão",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT1M3YW12TDhwdUxOM2Vqdm5oZzJ2OTdUX2lYcXZhRDRFWkxUdjk2OGxLTzg1UllUZHZBZlJDdGp0LTFLOWhzdFR4OEV3a2JlaERLMy0yZmtsVlNsRWYtbFh5NFF0blZQSFN2RVE3YndDWm01LWJIcl9xMWFmUjNiV21vMDlzY2RzalVmZXJxcHB5ZXE3azFDT0lfbTBOek4yR1NnZWYzWEpmVGcxLTFHZEczYjdIVDNMWlBjTEJFVnlka1dPNlV3OWxYNkd2UGdQZC0tdg?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-12-02",
           "title": "O Brasil já escolheu um lado. Você soube? - O Tempo",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2dpbEx0UGZTVFJXV2xpcE54bkV1WjJEcXZzclpaNlJpMlhNT1JrRTE3SE9RVGFraUFjRFJYQVFEOW1NTHNfMmFkU2wwazdMX3U3c21FRVRMQXJDN2trU1hsRTJZM0N4SW5lczgxMHVPQ3MyMWNldHpCUjdQZjZWN1Z6SGZyRmg0aVk4cDc1ajVXVjVkYnI2Z0hMeFBhZw?oc=5"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Avanços da China e EUA na IA podem criar “abismo colossal” a nível mundial, diz ONU - Público",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQktQYnN3TUFDaGo1YTdqZ3JmQ1Z3X0x0U3ZsNndSU0pvaEY2WlZEUDdfMDUyNGRMbjFKeFg5YS1MLUxIa2lUZ3lUZVpUc2FwYktodUhPSW5sTHlBSGh5a3FxU1dveE4xbERRUEpGajdtMi0ydVhHejRyd0RPRWZZaHVsZ2UwckMwTU42c3dzVk1uaU5CTlpRLTM4ZGJWeVVGRmhFN0tHTy13bXJvRy1TeDFEVFJidjZMbm9IMmJlNA?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
