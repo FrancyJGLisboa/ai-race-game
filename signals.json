@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-29",
+          "title": "LLaDA3.0-Live vs Kimi K3.1 Pro: Dois pesos abertos, sentidos diferentes - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYaGlpemNlbVd4cllCZVVBN0daUm9fYWQ5MG44UTF3RENtUXkySmlocjRhRDU1NDNFZmRuazY2M0Zzc0RkSHpvLXdVVlVEeFk4QlJYOTIzTFIzem42NWk1RUxCLVBEdllTZy1HSUNRVV9CZlE?oc=5"
+        },
+        {
           "date": "2026-12-28",
           "title": "API do Kimi K3.2 Flash está no ar: US$ 0,30 de entrada, contexto de 1M - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51eEhnN1F5RFAwSVF3NzgzcW9oOVJHWEU3ZGdxRVNaajFnSzRNa3hHclBWSU9DNDNjVTkxeEwxVjhuX1d2ZkpINTJwaFprbmFHelY5NEhzNmNzLUVYc0EydnkzRE1wQzFlR2c?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-12-24",
           "title": "Kimi K3.2 Flash: a nova e rápida IA chinesa pode ser testada de graça, mas é prolixa - Notebookcheck.info",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJ6aTZLU1lvRjlLMkFJYTR0dDJkQkczSlI0OXVzWk9neWRoeUxpS2pQdHRIN3lnWWZRakNRYUJWOG11OXR2aERJekJzSjB5Tms3ZmdkcVAwQVVpQ0RSb1dGRGY4c3V1MHZzYzRESm5nd2xhQTk4Z1RJOGZfa1ZSSUdDWUdtbDRmSGtIZ0VkV0NxQlJzSV9hUkhLR2w2dkg1QUhIVFBIZWdaRGtVZkR1MHlJUVJscnZFbnJySExLX2xBcWtTZk5R?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Kimi K3.2 Flash empata com o K3.1 Pro em 43 no AA: 5 à frente do DeepSeek V4.1 Flash 1214 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaGU5N0I1OEZWY1owQXhPVVJYVlEzQzZhd3picU5zM1ZRdE5MSFBia21SeXN2anRGa0J4RFFXSUQ0eS0wZGxMRFhvamdWcllpWEVOSlM3aFhSazJpVlV2cWRhODk3dw?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -332,6 +332,11 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2liWVBhcG5JS05QaUktOWFMVHBaRUNWenp5Q1ZIWVMwSVh1R0FoVGRLM1ZKLWVQYlpibm1QcXM4Y3RtLUs4c1ByRzFJRFZTT0NZWnd0NUNDTUdmQ1ZUS0Z1RkxqNzNHWElIUVZ2Y0NsdEZudWd1eVVEZ2NLenY2T2l3Y0ZpdHc?oc=5"
         },
         {
+          "date": "2026-12-28",
+          "title": "(Multimídia) Comentário: China promove desenvolvimento inclusivo da IA por meio de esforços sólidos - XINHUA Português",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNenA1aEY0UWduYlF2MTNOMzFtN056d2l1aDBZcFFmM1FkeUlROWc2LTRZc1ozVlZoYzZzRVFSYlA5eVlUQVhuZTNpNTVVTmdxdHZ0WEM4NGVaUW1YVVJWZTdjQnZPaExNdE94ZzJvVjB5NHZYUWpaRkI3ajZxNGpCVw?oc=5"
+        },
+        {
           "date": "2026-12-26",
           "title": "Rússia defenderá soberania tecnológica e acesso universal à IA, diz chancelaria - Tribuna do Sertão",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT1M3YW12TDhwdUxOM2Vqdm5oZzJ2OTdUX2lYcXZhRDRFWkxUdjk2OGxLTzg1UllUZHZBZlJDdGp0LTFLOWhzdFR4OEV3a2JlaERLMy0yZmtsVlNsRWYtbFh5NFF0blZQSFN2RVE3YndDWm01LWJIcl9xMWFmUjNiV21vMDlzY2RzalVmZXJxcHB5ZXE3azFDT0lfbTBOek4yR1NnZWYzWEpmVGcxLTFHZEczYjdIVDNMWlBjTEJFVnlka1dPNlV3OWxYNkd2UGdQZC0tdg?oc=5"
@@ -370,11 +375,6 @@
           "date": "2026-12-17",
           "title": "Tecnologia chinesa ganha espaço nos planos do Brasil para alcançar soberania em inteligência artificial - Diálogo Américas",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeWtsMFhPeGppTWszVzJQQWVJTVF5aml4dU9abjNJbXBIVTdZaUZJZGlLNm82N3daRmMzZ0ZlaGpqRHZCXzQ1dlRRamNBLXVzZThILWVOZzl6YjdKdEdSaEtNY3BDd1hjWlRET1RxZF9rSW1QTHVTOXAtYlkyV3Zadk9jSnJnaHNEdlVkcFVBOGdZbzZiTF9ic1FNYmxEWWVpWTBrTHZvb3RMejNJOHRuc0o2U2cyQXlvclBoWC01bENtNFFRQkdyZE5ISzhqNGxXaV9HbEtuRXUxTTE2cl9IN2Fn?oc=5"
-        },
-        {
-          "date": "2026-12-02",
-          "title": "O Brasil já escolheu um lado. Você soube? - O Tempo",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2dpbEx0UGZTVFJXV2xpcE54bkV1WjJEcXZzclpaNlJpMlhNT1JrRTE3SE9RVGFraUFjRFJYQVFEOW1NTHNfMmFkU2wwazdMX3U3c21FRVRMQXJDN2trU1hsRTJZM0N4SW5lczgxMHVPQ3MyMWNldHpCUjdQZjZWN1Z6SGZyRmg0aVk4cDc1ajVXVjVkYnI2Z0hMeFBhZw?oc=5"
         }
       ],
       "title_en": "WAICO lands concrete adoption commitments",
