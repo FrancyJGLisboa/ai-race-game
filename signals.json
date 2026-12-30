@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,6 +47,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-30",
+          "title": "Preços de LLM: os 15+ principais provedores comparados - AIMultiple",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HWFhHQ1Bwak9EeC0tZWZTeDRnYTRHczk5ZFh0WjJ6Z29jZVFBZGZDWHA0RWpNaGtmT1ROX3BfeDJtVDc4N0x0WnFuNW5zZw?oc=5"
+        },
+        {
           "date": "2026-12-29",
           "title": "LLaDA3.0-Live vs Kimi K3.1 Pro: Dois pesos abertos, sentidos diferentes - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYaGlpemNlbVd4cllCZVVBN0daUm9fYWQ5MG44UTF3RENtUXkySmlocjRhRDU1NDNFZmRuazY2M0Zzc0RkSHpvLXdVVlVEeFk4QlJYOTIzTFIzem42NWk1RUxCLVBEdllTZy1HSUNRVV9CZlE?oc=5"
@@ -90,11 +95,6 @@
           "date": "2026-12-25",
           "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Kimi K3.2 Flash: a nova e rápida IA chinesa pode ser testada de graça, mas é prolixa - Notebookcheck.info",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFJ6aTZLU1lvRjlLMkFJYTR0dDJkQkczSlI0OXVzWk9neWRoeUxpS2pQdHRIN3lnWWZRakNRYUJWOG11OXR2aERJekJzSjB5Tms3ZmdkcVAwQVVpQ0RSb1dGRGY4c3V1MHZzYzRESm5nd2xhQTk4Z1RJOGZfa1ZSSUdDWUdtbDRmSGtIZ0VkV0NxQlJzSV9hUkhLR2w2dkg1QUhIVFBIZWdaRGtVZkR1MHlJUVJscnZFbnJySExLX2xBcWtTZk5R?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -116,6 +116,11 @@
         "Alibaba Qwen 3.8"
       ],
       "evidence": [
+        {
+          "date": "2026-12-30",
+          "title": "Qwen-Audio-4 vs Ming 3.0 Audio Flash: Weights or API - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pY251SkFLZ19UeFZyZjRlYkM4bXlOY2hOTW9pYkM2SHVfdWdpOVkzenlEUWFzcDVYbVNFMFpwZGxQaTZLQWRrcDFYWlpfeXVfVEQxc3Zmcl9GamNqUzQ0Vld1RjVVUjdlaFB4T2pHaDlhWTJoSDVyUFJR?oc=5"
+        },
         {
           "date": "2026-12-25",
           "title": "Benchmark de voz do Qwen Audio 3.1: resultados - NeoTeo",
@@ -160,11 +165,6 @@
           "date": "2026-12-16",
           "title": "Gemini Titanium vs Qwen 4 Max: 4x Entrada, 6,7x Saída - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SVnA1dDV4ei1KUVlDWXRSMW4td0FpY0ZEaXBMNERYeWkzNS1WbmRaZnJNbm1XT29DOGRRWm9kZlBWbjhPT24tbW10YmpXS2VLMmtfdXo4TGpOdGpUaHpyc0w1Y1NUZzZyLW5YbWx4Zmk?oc=5"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Qwen 4: data de lançamento do Qwen4-Max (16 nov. 2026) - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ORFA3Z0MzRkwwRVAtRENDU3BfbTVlZkdqMTVzYkZRNURodlQ2eHJLc045aHF5NVlnaXJhS0MxbE9vQjNJ?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
