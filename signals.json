@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -47,9 +47,29 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-31",
+          "title": "Xing4.1-Flash vs Kimi K3.2 Flash: 44 vs 33, Open vs Closed - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LVW1SR3pnaXNaaTN0MFBQQk96T2tvR0NxRW1zWmdGMWRWQzg0X3VrVjQyeTRldE41b01OaXpoeWcwU3UxSGtlSXltaVN5cEdHLWVuUzhzbzhlNG1lTTJ4TGw1blhrLTlOcmhCbHpuaWtmdFdl?oc=5"
+        },
+        {
           "date": "2026-12-30",
           "title": "Preços de LLM: os 15+ principais provedores comparados - AIMultiple",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HWFhHQ1Bwak9EeC0tZWZTeDRnYTRHczk5ZFh0WjJ6Z29jZVFBZGZDWHA0RWpNaGtmT1ROX3BfeDJtVDc4N0x0WnFuNW5zZw?oc=5"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Kimi K3.2 Flash: 270 TPS, One-Eighth the Size of K3.1 Pro - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UZmJJRHFhYnFha0pUUWY2ckp1R0xTWEhYel9sU01VY1ZQTVU3dHpkbnZRRXR2WHhRM2FMdUZWT2hlTmxnYXlkWlRDYW93NUlhcllDM0VIWmFveHlkVmRuSEhYWWdRTUZiVzVaRkZGQWZ6UQ?oc=5"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Kimi K3.2 Flash 335B: What the Unconfirmed Leak Says - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43cVVqSUlpUkJjUndWUTYzTS1wanZOZGdPY2lJNXlucVVJcUlMZEpDUndyRFlXQmtFVE5iX3RlOUtaZ0VjbW9WdEo3UHNiY2lJcEVISjZtUnV4ZHMtYzF3MEphdkI5TFV0VThnYXlIbFQ1Zm9nUnVtc3d3?oc=5"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI - Exame",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3hCR3ZRUXF0N0FsVUM3VTQwelk2ZVBndHh4cG5KNHlfaEs3RGttWExveFUwVVRxbndKd1IxZVlPYnZxcmRVQzJhLWtlMW54UnhyMHRKSVBQYlpXaUw3QjVoRUVMOUhPUDdndm44d2tNczBUaXdLQUNjWG00U0VKeVY3aDN2M0dJMW5DWi1NN1RIdmxnUU9pTW5NbkMteWFUbGVQNmowMVFKZTdnLWhvdG50YUNnSTNmUUJ5MVVqTlhmbzdXV09XY0xZZHY?oc=5"
         },
         {
           "date": "2026-12-29",
@@ -62,6 +82,11 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51eEhnN1F5RFAwSVF3NzgzcW9oOVJHWEU3ZGdxRVNaajFnSzRNa3hHclBWSU9DNDNjVTkxeEwxVjhuX1d2ZkpINTJwaFprbmFHelY5NEhzNmNzLUVYc0EydnkzRE1wQzFlR2c?oc=5"
         },
         {
+          "date": "2026-12-28",
+          "title": "IA chinesa: os melhores modelos de 2026 comparados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aRnQ3TUxaTFlHRmtUbU1JUDhlZUxWRk55RVh6MFEyZG9ZVU4xX09jcXRJcVg0LVdJQXgxckxEak0xZ3hoWVd4Y3pOcWMxOGo3SzNVcmd0VUs5RlREcFhDOQ?oc=5"
+        },
+        {
           "date": "2026-12-27",
           "title": "Análise do Kimi K3.2 Flash: 44 no AA a $1,64 por tarefa - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pN0RoQmpKcm1nTkNTRWNEMDJBRHFnOU5kRlVIWjBRTW8yN3RlT3BwUUJPcXg1VGdYMnFGUHZocFNfVm1wZ3VHS0VfOWZxRzEyenJqdklTRkZ6M3hHSlYtLUxNVG45WWs?oc=5"
@@ -70,31 +95,6 @@
           "date": "2026-12-27",
           "title": "Como usar o Kimi K3.2 Flash: níveis de esforço, visão e custo - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ya3lrNS1aM0pBd3p6cXNnQW5oTEdkSWtfTGJ2dThfeFhkRm1iR2xvM1RCZnBZYnU3YjJSaUNTc1d3SkFHNXlmc25EaW45QUhGWVhkT1BhNGRMS2xyWW1KcVJCUUgzcVZzVkRZdQ?oc=5"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Benchmarks do Kimi K3.2 Flash: 44 no AA, US$ 1,64 por tarefa - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80VU9hYk9waW94ZXItWHJtVWlNX3BCWE9JWEVWbnctaEU1aEUtRWU3OHhIa0ExQzlZTncxOWJGYklpbkpPeW9ZalN5ZWZxb3hxTF9wc0d0ZGNhekN1QVlibnNHOEFUZC1fQUFZ?oc=5"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "Preços do Kimi em 2026: planos, custos da API e nível gratuito - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRnhpQU13UklUdnNGc1BNelB0cFhkMFc0c2xaM0VnbHppS0h3WDFrRDZTZmhxckxkWHJ1bDlfZ3BFbmt2UUxHbFA3SQ?oc=5"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "Gemini Helium vs Kimi K4: a Moonshot lançou o Flash, não o K4 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTkFWQnBzcXVWY0JqSWNJSW5OZTRmTVNjZjF0a2VHLXdCa2xCRzhJWWJPdnl3dk1MNW9qOXhsOWxqZ2JEY0wxY1pDTHJkMlJBT2RFT2FZUHFWSXpGNTdTdGRYY3JEYnJqWWc?oc=5"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "Agent V vs GPT-Ada no MI355X: Alegação Preliminar da Inferact - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KdEt6TXl6Y3NoWnVmb2dtby1RV3NqWERfWjFZS2diQ2NlWVZrOTAxYWlfVlp2UXZNdmVMLTlMZkFnS0pXd21qTHYwNmRlSDFXX0EwOWFsdWZHZlZHM1A4cjFCMVlhZFdjMlR1alliN3FaZ1ZHSkNwUnFtTQ?oc=5"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -120,6 +120,11 @@
           "date": "2026-12-30",
           "title": "Qwen-Audio-4 vs Ming 3.0 Audio Flash: Weights or API - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pY251SkFLZ19UeFZyZjRlYkM4bXlOY2hOTW9pYkM2SHVfdWdpOVkzenlEUWFzcDVYbVNFMFpwZGxQaTZLQWRrcDFYWlpfeXVfVEQxc3Zmcl9GamNqUzQ0Vld1RjVVUjdlaFB4T2pHaDlhWTJoSDVyUFJR?oc=5"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Qwen 4: data de lançamento do Qwen4-Max (16 nov. 2026) - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ORFA3Z0MzRkwwRVAtRENDU3BfbTVlZkdqMTVzYkZRNURodlQ2eHJLc045aHF5NVlnaXJhS0MxbE9vQjNJ?oc=5"
         },
         {
           "date": "2026-12-25",
@@ -160,11 +165,6 @@
           "date": "2026-12-17",
           "title": "Mistral 5 Flash vs Qwen 3.8 Flash: Teto vs Prova - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15YzZKU1FYT1FXZWoydE5FdllyZ1cyY01LeVRzNFJDbVBod3BaMDFLS3lvMlVxdjlPeXZwVjlRVVc0Umw4WmF6cG9hZUN5M184SE1JWGl5V2NHZHpORHV5bEo0bXNpdEoyTWpfdU5Qb1hUcFhJbXc?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Gemini Titanium vs Qwen 4 Max: 4x Entrada, 6,7x Saída - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SVnA1dDV4ei1KUVlDWXRSMW4td0FpY0ZEaXBMNERYeWkzNS1WbmRaZnJNbm1XT29DOGRRWm9kZlBWbjhPT24tbW10YmpXS2VLMmtfdXo4TGpOdGpUaHpyc0w1Y1NUZzZyLW5YbWx4Zmk?oc=5"
         }
       ],
       "title_en": "Qwen 3.8 benchmarks independently audited",
@@ -186,6 +186,16 @@
         "banimento modelos IA chineses"
       ],
       "evidence": [
+        {
+          "date": "2026-12-31",
+          "title": "‘They Are Out Of Control’ — Congressman Ro Khanna Calls For Removal Of Meta AI Chief Alexandr Wang After AI Remarks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMnFEbWRwMGZnUmNjS3JURkR5QlZhb2tlS0FtaW41b3FWS2lwQThzdnNXdzdWd3RPYVVPYkI5b0xyVGdiNFZ2MWl2QmFtLXdYeS0zdE1MOUpGcWUySDRKLVJqR3JSRjNwcHZuQkNCQnVNTUlJSkplLXBKd0JBYmJmUG5vZVE3SWNucjdjN0JoWEE4emMyZGVxYktvdXpXUERxRUpzb1RmREpoemFlQ1ZiX2Y5VnlrN1VER0NuelVqVWE1MkhVaUhvSmloYTUtV0NMckZGeGFUdEN5U2swa1dmTE44dURSMjZ1bDJ0QjNjQ05RaHdpOV9nUXRsdzA5TnNE?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "A evolução da IA em 2026 mês a mês e o estado da arte - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZGhMTDFGWlVLVWQzRUtIQkYyVng3SF9LNU9UNFlPY3JpZG1vVTJDXzhsejE5c0RObTZaVm90LWJPdWdKUG9OMmtrYThJbjFCcWEtb2MwTFJtVUFGR3pIR3BGZmVtM0t3Rk9JdENGSmF0WkRBdkdsbElKZHFUc1RzX0ZoYzlhQTdaWEpsTEpUSGo4dw?oc=5"
+        },
         {
           "date": "2026-12-25",
           "title": "China avalia banimento de exportação de terras raras enquanto Trump se prepara para sancionar lei sobre chips de IA - CEO Economy",
@@ -225,16 +235,6 @@
           "date": "2026-12-17",
           "title": "Os riscos da estratégia chinesa de IA de baixo custo - DW.com",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3ctQ1dRcjJXVWJpU0R6WmdxZzhJZFFZZ2RXeGlFY2s4aWFxSFJQTEt0cW9XdUIzUkt6WWNyM0sySkQtWURSUUh5RTU1ak5UbW1KQjhOdUowcU82TG5IdEllX1pHQkdfWUJ3RXQ5bFRVeE1ES2pVWUFZSXRoc3FNWDNzYkk4cTQ3SUZtSWFtZ1ZPSjctTi1yQdIBmAFBVV95cUxOTkEyN3R0UXRzcTZQUTQ4dmIxbkhoTHIySDdUUHU0UVViRm1yUDItY1UxUDFoWlRDUWpCZFVoanZ3Y21pSHNiSlJBaVZwWEJTRWJNbXJBdXFZZHZ2SHVDUk9SY0xWYUtlVHY0TFo5TVlTcDVqdnh2U3E4QktzYzBYOXJITjRtcExxMU51VXFGeTU0eEFSSmo1Vg?oc=5"
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Câmara dos EUA aprova banimento de veículos chineses até 2042 - CartaCapital",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1lyQjJWYzRKZU11MkJvaFU2a3JMa2ZGSFMwTzREdmljR09PRlduX1N1bWhXWW12cDJOWmh5UUJuXzdKVXo3RXVFOUo0ODBJd19ubnp4TVY3S01PT2puTkFDdTlRSVFrZ2hvUVExTjR0V1I1cWh3S3RBOExXSWlzUTlWaXFUZGRFeXhlazdtU2xZWHhLLTBXRi05MzZWLThFUlJfRjNR?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "FT: Contrabandistas chineses desviam rota de chips de IA pela Europa - Valor Econômico",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVJ3THpES29MMjNRYXA1N3ZWOHd4THZqODJkbG1kZEt2VUxvbzJvN3lwRjJneXd1c0xqLTBaT3ZzQ1I4Y1o2NWg4bjdQXy1TanFEUmptWnZBa0JxRGpEZFZaUWZONHgyb1Fta3p0WUVNZ1RnYW1BUzV0V0RwZ3k2SXlHTU9DbmFIRlBUNUVLcm80cjNkQXJ0cjc0M2t3bnVfUEk3dFNjRkdJWlNBUVVKS3EyX1NVLTdZLU9qeXMwV1RBZk3SAdIBQVVfeXFMUGYtT3BHdEtvTlJJeXpNTVYzOW96SVJibE92b3NZdklDTjlLSkFDSVd1SGMyR0E3M3d1c0NUN283LTNDcXB1a2ZXSEdQNE15VlBTb3hSTktnN0xoSERhYWR5UVJUaGQwSVUzWjAtN3l4UDFjYk4xWlY3WF9jbkFMQ3d0NHVRNzc2MEhmZjUyMHk2dEgwR01kX0ptMzZTem1zRlRBVnE5ZjJialhiZ0RVZXZfQm9zaHJiRk80czcyUlZCaFpEbjBmSmhCVWVPV0dJRFN3?oc=5"
         }
       ],
       "title_en": "US ban text actually published (not just signaling)",
