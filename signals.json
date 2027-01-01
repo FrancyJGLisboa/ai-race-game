@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "_como_editar": "Edite este arquivo direto no GitHub para atualizar o jogo sem tocar no código. Para adicionar um sinal novo: copie um bloco de 'signals' e mude id (único, sem espaços), title, note, date e L (verossimilhanças P(sinal confirmado | estado), entre 0 e 1 exclusivo, para coord/market/theater). Para resolver oficialmente um sinal quando a notícia sair: mude resolved de null para \"yes\" ou \"no\" — isso trava a resolução para todos os jogadores e pontua as previsões travadas. O campo 'evidence' é preenchido pelo robô diário (Action) a partir de queries — nunca edite resolved via robô; resolved continua manual e é o gabarito.",
   "past": [
     {
@@ -87,14 +87,14 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aRnQ3TUxaTFlHRmtUbU1JUDhlZUxWRk55RVh6MFEyZG9ZVU4xX09jcXRJcVg0LVdJQXgxckxEak0xZ3hoWVd4Y3pOcWMxOGo3SzNVcmd0VUs5RlREcFhDOQ?oc=5"
         },
         {
-          "date": "2026-12-27",
-          "title": "Análise do Kimi K3.2 Flash: 44 no AA a $1,64 por tarefa - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pN0RoQmpKcm1nTkNTRWNEMDJBRHFnOU5kRlVIWjBRTW8yN3RlT3BwUUJPcXg1VGdYMnFGUHZocFNfVm1wZ3VHS0VfOWZxRzEyenJqdklTRkZ6M3hHSlYtLUxNVG45WWs?oc=5"
+          "date": "2026-12-28",
+          "title": "Melhores Modelos de IA Open Source em 2026, Classificados e Comparados - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZXBoQUQ0VDNoMlJOeEYwWG1ZMjRLZDJDUWVadGxPOUlWLVQxaHVYdlpUZzRJQ3k4STRuODdqWmc0Sm5WdEFQTmNKd2hEQjAteVNhSHZsRUdtRWU1SXkwZ25FYS1XeHpOc0E?oc=5"
         },
         {
           "date": "2026-12-27",
-          "title": "Como usar o Kimi K3.2 Flash: níveis de esforço, visão e custo - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ya3lrNS1aM0pBd3p6cXNnQW5oTEdkSWtfTGJ2dThfeFhkRm1iR2xvM1RCZnBZYnU3YjJSaUNTc1d3SkFHNXlmc25EaW45QUhGWVhkT1BhNGRMS2xyWW1KcVJCUUgzcVZzVkRZdQ?oc=5"
+          "title": "Análise do Kimi K3.2 Flash: 44 no AA a $1,64 por tarefa - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pN0RoQmpKcm1nTkNTRWNEMDJBRHFnOU5kRlVIWjBRTW8yN3RlT3BwUUJPcXg1VGdYMnFGUHZocFNfVm1wZ3VHS0VfOWZxRzEyenJqdklTRkZ6M3hHSlYtLUxNVG45WWs?oc=5"
         }
       ],
       "title_en": "K3 weights published on schedule",
@@ -397,6 +397,11 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-31",
+          "title": "Investir na Commonwealth Fusion Systems | Como comprar ações pré-IPO - Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1F1eDRudl9fQ2xrRDFOSmpldjBBSVUyWnBWMTA3MUptZjk4bFlOSVRWMENwSGNjYmt4X3JFUUpmLUZLVWtXanppVEtnOGlSWWtCQU5Tb3lUY1E3SU9mazQ1N0R1R2tHNURjZDlxQXBaMy05ckhJcjB6dTFubXlXU0ZFZzExX1ZNTzNOQV96NjlyMFZlQTJMUS1PdXY?oc=5"
+        },
+        {
           "date": "2026-12-18",
           "title": "Hackers norte-coreanos arrecadam recorde de US$ 8 bilhões; IPOs de IA podem afetar as criptomoedas: Asia Express - Cointelegraph Brasil",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTR1VnUwOTR2SmVUSldwbzFpNTRZb05Ld1R4aTRmVERfTTcwNkpIaDVYSUhnY25YOGY4ZEFTaURpVVNCWXRkRlZxUVdpVjFZY1FPdF8tZ2ZEUDM5TkcxZGxTWmJ3X0xvT1RRcUxmY0gtOWI4dHVqVy1vbVdCeTRwNnZLSkx2b19IbllPbGRhX1BuTE1NWlFSYW5vS0htUWdUSFpWbmEyRzlibTFvRlcwSmpMZw?oc=5"
@@ -440,11 +445,6 @@
           "date": "2026-11-24",
           "title": "Harga Saham Anthropic Turun di Bawah Harga IPO US$ 83 Pasca Melantai di Bursa - TradingView",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9neHQ0UHd0dC02UThHOWcwVlRXMXdYMmpyTllNbzRwVUwtcnF2WXE4U2U2V3U1WlFKMGtxTGhFZ01jcmhZRnlKclYtYm92Wk8tYVhmZEFOTS0wWVkxRlZubDFYbTBHZnM1TXR5LUZKek9leTd5R0RCOGRmaDF3UjA?oc=5"
-        },
-        {
-          "date": "2026-11-19",
-          "title": "Chinesa Moonshot AI cancela acordo de US$ 150 milhões para acessar chips da Nvidia - Exame",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTW1xekZfd2tLbWI4b0dhOFhsd2ZOZmM0aU5iRVpGdVM3MmNyUTNGcy1ydkoxRmZoQ2lwY3c1dkN2dkY2T21SN1hoMVlkbFBXZWNjeDljY0oyTGtTNUZvV3J1TjNnYTJOSFBrTDM5ODRQMUVTVTFIb2hLbDliXzlxbVVIc1dnQVhHTUhmWVZFVThxVWVzbUc3eWhzRkJpRTdnSVNqUmdESjVVR19IbnlxY2NVMkIwaUZlNHFTM0RmcnZ2Zw?oc=5"
         }
       ],
       "title_en": "Moonshot IPO prices at target (~US$30B+)",
